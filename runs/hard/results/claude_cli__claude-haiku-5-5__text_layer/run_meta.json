@@ -1,0 +1,30 @@
+{
+  "blind_dir": "runs/hard/dataset/blind",
+  "concurrency": 4,
+  "condition": "text_layer",
+  "finished_at": "2026-12-05T06:14:18+00:00",
+  "first_started_at": "2026-12-05T06:08:39+00:00",
+  "image_size": null,
+  "is_mock": false,
+  "last_started_at": "2026-12-05T06:08:39+00:00",
+  "max_tokens": 8192,
+  "model_id": "claude-haiku-5-5",
+  "n_errors": 0,
+  "n_items": 151,
+  "n_parse_failures": 0,
+  "n_responses": 151,
+  "prompt_template_sha256": "06da7ff5c9f93d0e2d9585c590984519dcb9070c4c2496deafe08a8c50123e39",
+  "prompt_version": "v1",
+  "provider": "claude_cli",
+  "provider_settings": {
+    "binary": "/home/sankararao.seerapu/.vscode/extensions/anthropic.claude-code-2.1.336-linux-x64/resources/native-binary/claude",
+    "image_instruction": "The dashboard image is the file dashboard.png in the current directory. Open it with the Read tool and examine it carefully, then reply with ONLY the JSON object requested above.",
+    "isolation": "fresh temp dir per call; Read tool only; no MCP/skills/settings",
+    "max_tokens": 8192,
+    "name": "claude_cli",
+    "system_prompt": "You are a careful evaluator. Answer exactly in the format the user requests, with no extra text.",
+    "temperature": -1.0
+  },
+  "python": "3.13.9",
+  "temperature_requested": -1.0
+}

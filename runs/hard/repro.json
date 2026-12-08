@@ -1,0 +1,9 @@
+{
+  "identical": true,
+  "image_hash_mismatches": 0,
+  "n_images": 118,
+  "seed": 20261205,
+  "tasks_sha256_a": "55bc8f997eb1d1941102f29655bd75e8275d33a6d4fcbb655f121f790d0884a4",
+  "tasks_sha256_b": "55bc8f997eb1d1941102f29655bd75e8275d33a6d4fcbb655f121f790d0884a4",
+  "tier": "hard"
+}

@@ -1,0 +1,1454 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 648 404.64" role="img" aria-label="Accuracy heatmap. Text reading: claude-opus-5-5 100%, claude-sonnet-5-5 100%, claude-haiku-5-5 98%, gemini-2.5-flash 43%, gemini-3.1-flash-lite 48%, always says consistent (baseline) 35%, uniform random (baseline) 20%, always faulty (majority class) (baseline) 0%; Table lookup: claude-opus-5-5 100%, claude-sonnet-5-5 100%, claude-haiku-5-5 90%, gemini-2.5-flash 90%, gemini-3.1-flash-lite 100%, always says consistent (baseline) 0%, uniform random (baseline) 10%, always faulty (majority class) (baseline) 10%; Bar height estimation: claude-opus-5-5 100%, claude-sonnet-5-5 100%, claude-haiku-5-5 97%, gemini-2.5-flash 56%, gemini-3.1-flash-lite 44%, always says consistent (baseline) 35%, uniform random (baseline) 29%, always faulty (majority class) (baseline) 12%; Line trend reading: claude-opus-5-5 100%, claude-sonnet-5-5 100%, claude-haiku-5-5 96%, gemini-2.5-flash 28%, gemini-3.1-flash-lite 24%, always says consistent (baseline) 36%, uniform random (baseline) 12%, always faulty (majority class) (baseline) 4%; Legend colour mapping: claude-opus-5-5 100%, claude-sonnet-5-5 100%, claude-haiku-5-5 97%, gemini-2.5-flash 22%, gemini-3.1-flash-lite 16%, always says consistent (baseline) 53%, uniform random (baseline) 28%, always faulty (majority class) (baseline) 6%; Status colour reading: claude-opus-5-5 100%, claude-sonnet-5-5 100%, claude-haiku-5-5 100%, gemini-2.5-flash 46%, gemini-3.1-flash-lite 51%, always says consistent (baseline) 49%, uniform random (baseline) 26%, always faulty (majority class) (baseline) 14%; Cross-widget reconciliation: claude-opus-5-5 100%, claude-sonnet-5-5 100%, claude-haiku-5-5 98%, gemini-2.5-flash 33%, gemini-3.1-flash-lite 28%, always says consistent (baseline) 52%, uniform random (baseline) 26%, always faulty (majority class) (baseline) 0%; Label vs geometry: claude-opus-5-5 100%, claude-sonnet-5-5 100%, claude-haiku-5-5 96%, gemini-2.5-flash 19%, gemini-3.1-flash-lite 0%, always says consistent (baseline) 59%, uniform random (baseline) 37%, always faulty (majority class) (baseline) 0%; Missing-content detection: claude-opus-5-5 100%, claude-sonnet-5-5 100%, claude-haiku-5-5 100%, gemini-2.5-flash 41%, gemini-3.1-flash-lite 37%, always says consistent (baseline) 59%, uniform random (baseline) 26%, always faulty (majority class) (baseline) 0%; Counting: claude-opus-5-5 100%, claude-sonnet-5-5 100%, claude-haiku-5-5 100%, gemini-2.5-flash 75%, gemini-3.1-flash-lite 88%, always says consistent (baseline) 0%, uniform random (baseline) 12%, always faulty (majority class) (baseline) 62%; Comparison: claude-opus-5-5 100%, claude-sonnet-5-5 100%, claude-haiku-5-5 94%, gemini-2.5-flash 94%, gemini-3.1-flash-lite 100%, always says consistent (baseline) 22%, uniform random (baseline) 33%, always faulty (majority class) (baseline) 28%" class="dg-chart"><style>:root{--dg-ink:#191919;--dg-ink2:#666666;--dg-grid:#e7e7e7;--dg-axis:#c2c2c2;--dg-surface:#ffffff;--dg-gray:#a8adb5;--dg-s1:#257de0;--dg-s2:#f47230;--dg-s3:#00b894;--dg-s4:#f2a600;--dg-s5:#ee7fac;--dg-s6:#008a17;--dg-s7:#6a4ce2;--dg-s8:#ec4647;--dg-seq0:#cce3fd;--dg-seq1:#9dc8f7;--dg-seq2:#6aabf1;--dg-seq3:#338ced;--dg-seq4:#2370cd;--dg-seq5:#1757ac;--dg-seq6:#0e3d7e;--dg-seqt0:#191919;--dg-seqt1:#191919;--dg-seqt2:#191919;--dg-seqt3:#ffffff;--dg-seqt4:#ffffff;--dg-seqt5:#ffffff;--dg-seqt6:#ffffff;}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])){--dg-ink:#efefef;--dg-ink2:#9c9c9c;--dg-grid:#303030;--dg-axis:#474747;--dg-surface:#191919;--dg-gray:#6b7280;--dg-s1:#338ced;--dg-s2:#e76624;--dg-s3:#00a888;--dg-s4:#d28e05;--dg-s5:#e24d8b;--dg-s6:#0aac23;--dg-s7:#9887ef;--dg-s8:#eb6263;--dg-seq0:#16324f;--dg-seq1:#0f4a96;--dg-seq2:#1757ac;--dg-seq3:#2370cd;--dg-seq4:#338ced;--dg-seq5:#6aabf1;--dg-seq6:#9dc8f7;--dg-seqt0:#ffffff;--dg-seqt1:#ffffff;--dg-seqt2:#ffffff;--dg-seqt3:#ffffff;--dg-seqt4:#0b0b0b;--dg-seqt5:#0b0b0b;--dg-seqt6:#0b0b0b;}}
+:root[data-theme="dark"]{--dg-ink:#efefef;--dg-ink2:#9c9c9c;--dg-grid:#303030;--dg-axis:#474747;--dg-surface:#191919;--dg-gray:#6b7280;--dg-s1:#338ced;--dg-s2:#e76624;--dg-s3:#00a888;--dg-s4:#d28e05;--dg-s5:#e24d8b;--dg-s6:#0aac23;--dg-s7:#9887ef;--dg-s8:#eb6263;--dg-seq0:#16324f;--dg-seq1:#0f4a96;--dg-seq2:#1757ac;--dg-seq3:#2370cd;--dg-seq4:#338ced;--dg-seq5:#6aabf1;--dg-seq6:#9dc8f7;--dg-seqt0:#ffffff;--dg-seqt1:#ffffff;--dg-seqt2:#ffffff;--dg-seqt3:#ffffff;--dg-seqt4:#0b0b0b;--dg-seqt5:#0b0b0b;--dg-seqt6:#0b0b0b;}
+</style><title>Accuracy heatmap. Text reading: claude-opus-5-5 100%, claude-sonnet-5-5 100%, claude-haiku-5-5 98%, gemini-2.5-flash 43%, gemini-3.1-flash-lite 48%, always says consistent (baseline) 35%, uniform random (baseline) 20%, always faulty (majority class) (baseline) 0%; Table lookup: claude-opus-5-5 100%, claude-sonnet-5-5 100%, claude-haiku-5-5 90%, gemini-2.5-flash 90%, gemini-3.1-flash-lite 100%, always says consistent (baseline) 0%, uniform random (baseline) 10%, always faulty (majority class) (baseline) 10%; Bar height estimation: claude-opus-5-5 100%, claude-sonnet-5-5 100%, claude-haiku-5-5 97%, gemini-2.5-flash 56%, gemini-3.1-flash-lite 44%, always says consistent (baseline) 35%, uniform random (baseline) 29%, always faulty (majority class) (baseline) 12%; Line trend reading: claude-opus-5-5 100%, claude-sonnet-5-5 100%, claude-haiku-5-5 96%, gemini-2.5-flash 28%, gemini-3.1-flash-lite 24%, always says consistent (baseline) 36%, uniform random (baseline) 12%, always faulty (majority class) (baseline) 4%; Legend colour mapping: claude-opus-5-5 100%, claude-sonnet-5-5 100%, claude-haiku-5-5 97%, gemini-2.5-flash 22%, gemini-3.1-flash-lite 16%, always says consistent (baseline) 53%, uniform random (baseline) 28%, always faulty (majority class) (baseline) 6%; Status colour reading: claude-opus-5-5 100%, claude-sonnet-5-5 100%, claude-haiku-5-5 100%, gemini-2.5-flash 46%, gemini-3.1-flash-lite 51%, always says consistent (baseline) 49%, uniform random (baseline) 26%, always faulty (majority class) (baseline) 14%; Cross-widget reconciliation: claude-opus-5-5 100%, claude-sonnet-5-5 100%, claude-haiku-5-5 98%, gemini-2.5-flash 33%, gemini-3.1-flash-lite 28%, always says consistent (baseline) 52%, uniform random (baseline) 26%, always faulty (majority class) (baseline) 0%; Label vs geometry: claude-opus-5-5 100%, claude-sonnet-5-5 100%, claude-haiku-5-5 96%, gemini-2.5-flash 19%, gemini-3.1-flash-lite 0%, always says consistent (baseline) 59%, uniform random (baseline) 37%, always faulty (majority class) (baseline) 0%; Missing-content detection: claude-opus-5-5 100%, claude-sonnet-5-5 100%, claude-haiku-5-5 100%, gemini-2.5-flash 41%, gemini-3.1-flash-lite 37%, always says consistent (baseline) 59%, uniform random (baseline) 26%, always faulty (majority class) (baseline) 0%; Counting: claude-opus-5-5 100%, claude-sonnet-5-5 100%, claude-haiku-5-5 100%, gemini-2.5-flash 75%, gemini-3.1-flash-lite 88%, always says consistent (baseline) 0%, uniform random (baseline) 12%, always faulty (majority class) (baseline) 62%; Comparison: claude-opus-5-5 100%, claude-sonnet-5-5 100%, claude-haiku-5-5 94%, gemini-2.5-flash 94%, gemini-3.1-flash-lite 100%, always says consistent (baseline) 22%, uniform random (baseline) 33%, always faulty (majority class) (baseline) 28%</title>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 404.64 
+L 648 404.64 
+L 648 0 
+L 0 0 
+L 0 404.64 
+z
+" style="fill: none; opacity: 0"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 150.12 361.44 
+L 633.6 361.44 
+L 633.6 44.64 
+L 150.12 44.64 
+L 150.12 361.44 
+z
+" style="fill: none; opacity: 0"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-ink, #191919)" x="180.3375" y="38.934656" transform="rotate(-0 180.3375 38.934656)">claude-opus-5-5</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink, #191919)" transform="translate(210.212766 29.75245)">claude-sonnet-</text>
+      <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink, #191919)" transform="translate(234.076047 38.934656)">5-5</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink, #191919)" transform="translate(269.436984 29.75245)">claude-haiku-5-</text>
+      <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink, #191919)" transform="translate(298.598875 38.934656)">5</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink, #191919)" transform="translate(338.168078 29.75245)">gemini-2.5-</text>
+      <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink, #191919)" transform="translate(351.813391 38.934656)">flash</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink, #191919)" transform="translate(398.603078 29.75245)">gemini-3.1-</text>
+      <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink, #191919)" transform="translate(404.361016 38.934656)">flash-lite</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink, #191919)" transform="translate(457.918906 20.570244)">always says</text>
+      <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink, #191919)" transform="translate(461.404547 29.75245)">consistent</text>
+      <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink, #191919)" transform="translate(462.139984 38.934656)">(baseline)</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink, #191919)" transform="translate(509.847688 29.75245)">uniform random</text>
+      <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink, #191919)" transform="translate(522.574984 38.934656)">(baseline)</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink, #191919)" transform="translate(576.272531 20.570244)">always faulty</text>
+      <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink, #191919)" transform="translate(584.770422 29.75245)">(majority</text>
+      <text style="font-size: 8.2px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; fill: var(--dg-ink, #191919)" transform="translate(587.50525 38.934656)">class)…</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: end; fill: var(--dg-ink, #191919)" x="145.12" y="62.307328" transform="rotate(-0 145.12 62.307328)">Text reading</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_10"/>
+     <g id="text_10">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: end; fill: var(--dg-ink, #191919)" x="145.12" y="91.107328" transform="rotate(-0 145.12 91.107328)">Table lookup</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11"/>
+     <g id="text_11">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: end; fill: var(--dg-ink, #191919)" x="145.12" y="119.907328" transform="rotate(-0 145.12 119.907328)">Bar height estimation</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12"/>
+     <g id="text_12">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: end; fill: var(--dg-ink, #191919)" x="145.12" y="148.707328" transform="rotate(-0 145.12 148.707328)">Line trend reading</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_13"/>
+     <g id="text_13">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: end; fill: var(--dg-ink, #191919)" x="145.12" y="177.507328" transform="rotate(-0 145.12 177.507328)">Legend colour mapping</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_14"/>
+     <g id="text_14">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: end; fill: var(--dg-ink, #191919)" x="145.12" y="206.307328" transform="rotate(-0 145.12 206.307328)">Status colour reading</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_15"/>
+     <g id="text_15">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: end; fill: var(--dg-ink, #191919)" x="145.12" y="235.107328" transform="rotate(-0 145.12 235.107328)">Cross-widget reconciliation</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_16"/>
+     <g id="text_16">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: end; fill: var(--dg-ink, #191919)" x="145.12" y="263.907328" transform="rotate(-0 145.12 263.907328)">Label vs geometry</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_17"/>
+     <g id="text_17">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: end; fill: var(--dg-ink, #191919)" x="145.12" y="292.707328" transform="rotate(-0 145.12 292.707328)">Missing-content detection</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_18"/>
+     <g id="text_18">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: end; fill: var(--dg-ink, #191919)" x="145.12" y="321.507328" transform="rotate(-0 145.12 321.507328)">Counting</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_19"/>
+     <g id="text_19">
+      <text style="font-size: 8.6px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: end; fill: var(--dg-ink, #191919)" x="145.12" y="350.307328" transform="rotate(-0 145.12 350.307328)">Comparison</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 152.5374 45.792 
+L 208.1376 45.792 
+L 208.1376 72.288 
+L 152.5374 72.288 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 212.9724 45.792 
+L 268.5726 45.792 
+L 268.5726 72.288 
+L 212.9724 72.288 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 273.4074 45.792 
+L 329.0076 45.792 
+L 329.0076 72.288 
+L 273.4074 72.288 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 333.8424 45.792 
+L 389.4426 45.792 
+L 389.4426 72.288 
+L 333.8424 72.288 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq3, #338ced)"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 394.2774 45.792 
+L 449.8776 45.792 
+L 449.8776 72.288 
+L 394.2774 72.288 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq3, #338ced)"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 454.7124 45.792 
+L 510.3126 45.792 
+L 510.3126 72.288 
+L 454.7124 72.288 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq2, #6aabf1)"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 515.1474 45.792 
+L 570.7476 45.792 
+L 570.7476 72.288 
+L 515.1474 72.288 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq1, #9dc8f7)"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 575.5824 45.792 
+L 631.1826 45.792 
+L 631.1826 72.288 
+L 575.5824 72.288 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq0, #cce3fd)"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 152.5374 74.592 
+L 208.1376 74.592 
+L 208.1376 101.088 
+L 152.5374 101.088 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 212.9724 74.592 
+L 268.5726 74.592 
+L 268.5726 101.088 
+L 212.9724 101.088 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 273.4074 74.592 
+L 329.0076 74.592 
+L 329.0076 101.088 
+L 273.4074 101.088 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 333.8424 74.592 
+L 389.4426 74.592 
+L 389.4426 101.088 
+L 333.8424 101.088 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 394.2774 74.592 
+L 449.8776 74.592 
+L 449.8776 101.088 
+L 394.2774 101.088 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 454.7124 74.592 
+L 510.3126 74.592 
+L 510.3126 101.088 
+L 454.7124 101.088 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq0, #cce3fd)"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 515.1474 74.592 
+L 570.7476 74.592 
+L 570.7476 101.088 
+L 515.1474 101.088 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq0, #cce3fd)"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 575.5824 74.592 
+L 631.1826 74.592 
+L 631.1826 101.088 
+L 575.5824 101.088 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq0, #cce3fd)"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 152.5374 103.392 
+L 208.1376 103.392 
+L 208.1376 129.888 
+L 152.5374 129.888 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 212.9724 103.392 
+L 268.5726 103.392 
+L 268.5726 129.888 
+L 212.9724 129.888 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 273.4074 103.392 
+L 329.0076 103.392 
+L 329.0076 129.888 
+L 273.4074 129.888 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 333.8424 103.392 
+L 389.4426 103.392 
+L 389.4426 129.888 
+L 333.8424 129.888 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq3, #338ced)"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 394.2774 103.392 
+L 449.8776 103.392 
+L 449.8776 129.888 
+L 394.2774 129.888 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq3, #338ced)"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 454.7124 103.392 
+L 510.3126 103.392 
+L 510.3126 129.888 
+L 454.7124 129.888 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq2, #6aabf1)"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 515.1474 103.392 
+L 570.7476 103.392 
+L 570.7476 129.888 
+L 515.1474 129.888 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq2, #6aabf1)"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 575.5824 103.392 
+L 631.1826 103.392 
+L 631.1826 129.888 
+L 575.5824 129.888 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq0, #cce3fd)"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 152.5374 132.192 
+L 208.1376 132.192 
+L 208.1376 158.688 
+L 152.5374 158.688 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 212.9724 132.192 
+L 268.5726 132.192 
+L 268.5726 158.688 
+L 212.9724 158.688 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 273.4074 132.192 
+L 329.0076 132.192 
+L 329.0076 158.688 
+L 273.4074 158.688 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 333.8424 132.192 
+L 389.4426 132.192 
+L 389.4426 158.688 
+L 333.8424 158.688 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq1, #9dc8f7)"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 394.2774 132.192 
+L 449.8776 132.192 
+L 449.8776 158.688 
+L 394.2774 158.688 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq1, #9dc8f7)"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 454.7124 132.192 
+L 510.3126 132.192 
+L 510.3126 158.688 
+L 454.7124 158.688 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq2, #6aabf1)"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 515.1474 132.192 
+L 570.7476 132.192 
+L 570.7476 158.688 
+L 515.1474 158.688 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq0, #cce3fd)"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 575.5824 132.192 
+L 631.1826 132.192 
+L 631.1826 158.688 
+L 575.5824 158.688 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq0, #cce3fd)"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 152.5374 160.992 
+L 208.1376 160.992 
+L 208.1376 187.488 
+L 152.5374 187.488 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 212.9724 160.992 
+L 268.5726 160.992 
+L 268.5726 187.488 
+L 212.9724 187.488 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_37">
+    <path d="M 273.4074 160.992 
+L 329.0076 160.992 
+L 329.0076 187.488 
+L 273.4074 187.488 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_38">
+    <path d="M 333.8424 160.992 
+L 389.4426 160.992 
+L 389.4426 187.488 
+L 333.8424 187.488 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq1, #9dc8f7)"/>
+   </g>
+   <g id="patch_39">
+    <path d="M 394.2774 160.992 
+L 449.8776 160.992 
+L 449.8776 187.488 
+L 394.2774 187.488 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq1, #9dc8f7)"/>
+   </g>
+   <g id="patch_40">
+    <path d="M 454.7124 160.992 
+L 510.3126 160.992 
+L 510.3126 187.488 
+L 454.7124 187.488 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq3, #338ced)"/>
+   </g>
+   <g id="patch_41">
+    <path d="M 515.1474 160.992 
+L 570.7476 160.992 
+L 570.7476 187.488 
+L 515.1474 187.488 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq1, #9dc8f7)"/>
+   </g>
+   <g id="patch_42">
+    <path d="M 575.5824 160.992 
+L 631.1826 160.992 
+L 631.1826 187.488 
+L 575.5824 187.488 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq0, #cce3fd)"/>
+   </g>
+   <g id="patch_43">
+    <path d="M 152.5374 189.792 
+L 208.1376 189.792 
+L 208.1376 216.288 
+L 152.5374 216.288 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_44">
+    <path d="M 212.9724 189.792 
+L 268.5726 189.792 
+L 268.5726 216.288 
+L 212.9724 216.288 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_45">
+    <path d="M 273.4074 189.792 
+L 329.0076 189.792 
+L 329.0076 216.288 
+L 273.4074 216.288 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_46">
+    <path d="M 333.8424 189.792 
+L 389.4426 189.792 
+L 389.4426 216.288 
+L 333.8424 216.288 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq3, #338ced)"/>
+   </g>
+   <g id="patch_47">
+    <path d="M 394.2774 189.792 
+L 449.8776 189.792 
+L 449.8776 216.288 
+L 394.2774 216.288 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq3, #338ced)"/>
+   </g>
+   <g id="patch_48">
+    <path d="M 454.7124 189.792 
+L 510.3126 189.792 
+L 510.3126 216.288 
+L 454.7124 216.288 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq3, #338ced)"/>
+   </g>
+   <g id="patch_49">
+    <path d="M 515.1474 189.792 
+L 570.7476 189.792 
+L 570.7476 216.288 
+L 515.1474 216.288 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq1, #9dc8f7)"/>
+   </g>
+   <g id="patch_50">
+    <path d="M 575.5824 189.792 
+L 631.1826 189.792 
+L 631.1826 216.288 
+L 575.5824 216.288 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq1, #9dc8f7)"/>
+   </g>
+   <g id="patch_51">
+    <path d="M 152.5374 218.592 
+L 208.1376 218.592 
+L 208.1376 245.088 
+L 152.5374 245.088 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_52">
+    <path d="M 212.9724 218.592 
+L 268.5726 218.592 
+L 268.5726 245.088 
+L 212.9724 245.088 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_53">
+    <path d="M 273.4074 218.592 
+L 329.0076 218.592 
+L 329.0076 245.088 
+L 273.4074 245.088 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_54">
+    <path d="M 333.8424 218.592 
+L 389.4426 218.592 
+L 389.4426 245.088 
+L 333.8424 245.088 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq2, #6aabf1)"/>
+   </g>
+   <g id="patch_55">
+    <path d="M 394.2774 218.592 
+L 449.8776 218.592 
+L 449.8776 245.088 
+L 394.2774 245.088 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq1, #9dc8f7)"/>
+   </g>
+   <g id="patch_56">
+    <path d="M 454.7124 218.592 
+L 510.3126 218.592 
+L 510.3126 245.088 
+L 454.7124 245.088 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq3, #338ced)"/>
+   </g>
+   <g id="patch_57">
+    <path d="M 515.1474 218.592 
+L 570.7476 218.592 
+L 570.7476 245.088 
+L 515.1474 245.088 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq1, #9dc8f7)"/>
+   </g>
+   <g id="patch_58">
+    <path d="M 575.5824 218.592 
+L 631.1826 218.592 
+L 631.1826 245.088 
+L 575.5824 245.088 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq0, #cce3fd)"/>
+   </g>
+   <g id="patch_59">
+    <path d="M 152.5374 247.392 
+L 208.1376 247.392 
+L 208.1376 273.888 
+L 152.5374 273.888 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_60">
+    <path d="M 212.9724 247.392 
+L 268.5726 247.392 
+L 268.5726 273.888 
+L 212.9724 273.888 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_61">
+    <path d="M 273.4074 247.392 
+L 329.0076 247.392 
+L 329.0076 273.888 
+L 273.4074 273.888 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_62">
+    <path d="M 333.8424 247.392 
+L 389.4426 247.392 
+L 389.4426 273.888 
+L 333.8424 273.888 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq1, #9dc8f7)"/>
+   </g>
+   <g id="patch_63">
+    <path d="M 394.2774 247.392 
+L 449.8776 247.392 
+L 449.8776 273.888 
+L 394.2774 273.888 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq0, #cce3fd)"/>
+   </g>
+   <g id="patch_64">
+    <path d="M 454.7124 247.392 
+L 510.3126 247.392 
+L 510.3126 273.888 
+L 454.7124 273.888 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq4, #2370cd)"/>
+   </g>
+   <g id="patch_65">
+    <path d="M 515.1474 247.392 
+L 570.7476 247.392 
+L 570.7476 273.888 
+L 515.1474 273.888 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq2, #6aabf1)"/>
+   </g>
+   <g id="patch_66">
+    <path d="M 575.5824 247.392 
+L 631.1826 247.392 
+L 631.1826 273.888 
+L 575.5824 273.888 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq0, #cce3fd)"/>
+   </g>
+   <g id="patch_67">
+    <path d="M 152.5374 276.192 
+L 208.1376 276.192 
+L 208.1376 302.688 
+L 152.5374 302.688 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_68">
+    <path d="M 212.9724 276.192 
+L 268.5726 276.192 
+L 268.5726 302.688 
+L 212.9724 302.688 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_69">
+    <path d="M 273.4074 276.192 
+L 329.0076 276.192 
+L 329.0076 302.688 
+L 273.4074 302.688 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_70">
+    <path d="M 333.8424 276.192 
+L 389.4426 276.192 
+L 389.4426 302.688 
+L 333.8424 302.688 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq2, #6aabf1)"/>
+   </g>
+   <g id="patch_71">
+    <path d="M 394.2774 276.192 
+L 449.8776 276.192 
+L 449.8776 302.688 
+L 394.2774 302.688 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq2, #6aabf1)"/>
+   </g>
+   <g id="patch_72">
+    <path d="M 454.7124 276.192 
+L 510.3126 276.192 
+L 510.3126 302.688 
+L 454.7124 302.688 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq4, #2370cd)"/>
+   </g>
+   <g id="patch_73">
+    <path d="M 515.1474 276.192 
+L 570.7476 276.192 
+L 570.7476 302.688 
+L 515.1474 302.688 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq1, #9dc8f7)"/>
+   </g>
+   <g id="patch_74">
+    <path d="M 575.5824 276.192 
+L 631.1826 276.192 
+L 631.1826 302.688 
+L 575.5824 302.688 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq0, #cce3fd)"/>
+   </g>
+   <g id="patch_75">
+    <path d="M 152.5374 304.992 
+L 208.1376 304.992 
+L 208.1376 331.488 
+L 152.5374 331.488 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_76">
+    <path d="M 212.9724 304.992 
+L 268.5726 304.992 
+L 268.5726 331.488 
+L 212.9724 331.488 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_77">
+    <path d="M 273.4074 304.992 
+L 329.0076 304.992 
+L 329.0076 331.488 
+L 273.4074 331.488 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_78">
+    <path d="M 333.8424 304.992 
+L 389.4426 304.992 
+L 389.4426 331.488 
+L 333.8424 331.488 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq5, #1757ac)"/>
+   </g>
+   <g id="patch_79">
+    <path d="M 394.2774 304.992 
+L 449.8776 304.992 
+L 449.8776 331.488 
+L 394.2774 331.488 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_80">
+    <path d="M 454.7124 304.992 
+L 510.3126 304.992 
+L 510.3126 331.488 
+L 454.7124 331.488 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq0, #cce3fd)"/>
+   </g>
+   <g id="patch_81">
+    <path d="M 515.1474 304.992 
+L 570.7476 304.992 
+L 570.7476 331.488 
+L 515.1474 331.488 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq0, #cce3fd)"/>
+   </g>
+   <g id="patch_82">
+    <path d="M 575.5824 304.992 
+L 631.1826 304.992 
+L 631.1826 331.488 
+L 575.5824 331.488 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq4, #2370cd)"/>
+   </g>
+   <g id="patch_83">
+    <path d="M 152.5374 333.792 
+L 208.1376 333.792 
+L 208.1376 360.288 
+L 152.5374 360.288 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_84">
+    <path d="M 212.9724 333.792 
+L 268.5726 333.792 
+L 268.5726 360.288 
+L 212.9724 360.288 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_85">
+    <path d="M 273.4074 333.792 
+L 329.0076 333.792 
+L 329.0076 360.288 
+L 273.4074 360.288 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_86">
+    <path d="M 333.8424 333.792 
+L 389.4426 333.792 
+L 389.4426 360.288 
+L 333.8424 360.288 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_87">
+    <path d="M 394.2774 333.792 
+L 449.8776 333.792 
+L 449.8776 360.288 
+L 394.2774 360.288 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq6, #0e3d7e)"/>
+   </g>
+   <g id="patch_88">
+    <path d="M 454.7124 333.792 
+L 510.3126 333.792 
+L 510.3126 360.288 
+L 454.7124 360.288 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq1, #9dc8f7)"/>
+   </g>
+   <g id="patch_89">
+    <path d="M 515.1474 333.792 
+L 570.7476 333.792 
+L 570.7476 360.288 
+L 515.1474 360.288 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq2, #6aabf1)"/>
+   </g>
+   <g id="patch_90">
+    <path d="M 575.5824 333.792 
+L 631.1826 333.792 
+L 631.1826 360.288 
+L 575.5824 360.288 
+z
+" clip-path="url(#p21e54be494)" style="fill: var(--dg-seq1, #9dc8f7)"/>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="180.3375" y="59.219437" transform="rotate(-0 180.3375 59.219437)">100%</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="180.3375" y="68.980375" transform="rotate(-0 180.3375 68.980375)">n=46</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="240.7725" y="59.219437" transform="rotate(-0 240.7725 59.219437)">100%</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="240.7725" y="68.980375" transform="rotate(-0 240.7725 68.980375)">n=46</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="301.2075" y="59.219437" transform="rotate(-0 301.2075 59.219437)">98%</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="301.2075" y="68.980375" transform="rotate(-0 301.2075 68.980375)">n=46</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt3, #ffffff)" x="361.6425" y="59.219437" transform="rotate(-0 361.6425 59.219437)">43%</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt3, #ffffff)" x="361.6425" y="68.980375" transform="rotate(-0 361.6425 68.980375)">n=46</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt3, #ffffff)" x="422.0775" y="59.219437" transform="rotate(-0 422.0775 59.219437)">48%</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt3, #ffffff)" x="422.0775" y="68.980375" transform="rotate(-0 422.0775 68.980375)">n=46</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt2, #191919)" x="482.5125" y="59.219437" transform="rotate(-0 482.5125 59.219437)">35%</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt2, #191919)" x="482.5125" y="68.980375" transform="rotate(-0 482.5125 68.980375)">n=46</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="542.9475" y="59.219437" transform="rotate(-0 542.9475 59.219437)">20%</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="542.9475" y="68.980375" transform="rotate(-0 542.9475 68.980375)">n=46</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="603.3825" y="59.219437" transform="rotate(-0 603.3825 59.219437)">0%</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="603.3825" y="68.980375" transform="rotate(-0 603.3825 68.980375)">n=46</text>
+   </g>
+   <g id="text_36">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="180.3375" y="88.019437" transform="rotate(-0 180.3375 88.019437)">100%</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="180.3375" y="97.780375" transform="rotate(-0 180.3375 97.780375)">n=10</text>
+   </g>
+   <g id="text_38">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="240.7725" y="88.019437" transform="rotate(-0 240.7725 88.019437)">100%</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="240.7725" y="97.780375" transform="rotate(-0 240.7725 97.780375)">n=10</text>
+   </g>
+   <g id="text_40">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="301.2075" y="88.019437" transform="rotate(-0 301.2075 88.019437)">90%</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="301.2075" y="97.780375" transform="rotate(-0 301.2075 97.780375)">n=10</text>
+   </g>
+   <g id="text_42">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="361.6425" y="88.019437" transform="rotate(-0 361.6425 88.019437)">90%</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="361.6425" y="97.780375" transform="rotate(-0 361.6425 97.780375)">n=10</text>
+   </g>
+   <g id="text_44">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="422.0775" y="88.019437" transform="rotate(-0 422.0775 88.019437)">100%</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="422.0775" y="97.780375" transform="rotate(-0 422.0775 97.780375)">n=10</text>
+   </g>
+   <g id="text_46">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="482.5125" y="88.019437" transform="rotate(-0 482.5125 88.019437)">0%</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="482.5125" y="97.780375" transform="rotate(-0 482.5125 97.780375)">n=10</text>
+   </g>
+   <g id="text_48">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="542.9475" y="88.019437" transform="rotate(-0 542.9475 88.019437)">10%</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="542.9475" y="97.780375" transform="rotate(-0 542.9475 97.780375)">n=10</text>
+   </g>
+   <g id="text_50">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="603.3825" y="88.019437" transform="rotate(-0 603.3825 88.019437)">10%</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="603.3825" y="97.780375" transform="rotate(-0 603.3825 97.780375)">n=10</text>
+   </g>
+   <g id="text_52">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="180.3375" y="116.819437" transform="rotate(-0 180.3375 116.819437)">100%</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="180.3375" y="126.580375" transform="rotate(-0 180.3375 126.580375)">n=34</text>
+   </g>
+   <g id="text_54">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="240.7725" y="116.819437" transform="rotate(-0 240.7725 116.819437)">100%</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="240.7725" y="126.580375" transform="rotate(-0 240.7725 126.580375)">n=34</text>
+   </g>
+   <g id="text_56">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="301.2075" y="116.819437" transform="rotate(-0 301.2075 116.819437)">97%</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="301.2075" y="126.580375" transform="rotate(-0 301.2075 126.580375)">n=34</text>
+   </g>
+   <g id="text_58">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt3, #ffffff)" x="361.6425" y="116.819437" transform="rotate(-0 361.6425 116.819437)">56%</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt3, #ffffff)" x="361.6425" y="126.580375" transform="rotate(-0 361.6425 126.580375)">n=34</text>
+   </g>
+   <g id="text_60">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt3, #ffffff)" x="422.0775" y="116.819437" transform="rotate(-0 422.0775 116.819437)">44%</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt3, #ffffff)" x="422.0775" y="126.580375" transform="rotate(-0 422.0775 126.580375)">n=34</text>
+   </g>
+   <g id="text_62">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt2, #191919)" x="482.5125" y="116.819437" transform="rotate(-0 482.5125 116.819437)">35%</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt2, #191919)" x="482.5125" y="126.580375" transform="rotate(-0 482.5125 126.580375)">n=34</text>
+   </g>
+   <g id="text_64">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt2, #191919)" x="542.9475" y="116.819437" transform="rotate(-0 542.9475 116.819437)">29%</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt2, #191919)" x="542.9475" y="126.580375" transform="rotate(-0 542.9475 126.580375)">n=34</text>
+   </g>
+   <g id="text_66">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="603.3825" y="116.819437" transform="rotate(-0 603.3825 116.819437)">12%</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="603.3825" y="126.580375" transform="rotate(-0 603.3825 126.580375)">n=34</text>
+   </g>
+   <g id="text_68">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="180.3375" y="145.619437" transform="rotate(-0 180.3375 145.619437)">100%</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="180.3375" y="155.380375" transform="rotate(-0 180.3375 155.380375)">n=25</text>
+   </g>
+   <g id="text_70">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="240.7725" y="145.619437" transform="rotate(-0 240.7725 145.619437)">100%</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="240.7725" y="155.380375" transform="rotate(-0 240.7725 155.380375)">n=25</text>
+   </g>
+   <g id="text_72">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="301.2075" y="145.619437" transform="rotate(-0 301.2075 145.619437)">96%</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="301.2075" y="155.380375" transform="rotate(-0 301.2075 155.380375)">n=25</text>
+   </g>
+   <g id="text_74">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="361.6425" y="145.619437" transform="rotate(-0 361.6425 145.619437)">28%</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="361.6425" y="155.380375" transform="rotate(-0 361.6425 155.380375)">n=25</text>
+   </g>
+   <g id="text_76">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="422.0775" y="145.619437" transform="rotate(-0 422.0775 145.619437)">24%</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="422.0775" y="155.380375" transform="rotate(-0 422.0775 155.380375)">n=25</text>
+   </g>
+   <g id="text_78">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt2, #191919)" x="482.5125" y="145.619437" transform="rotate(-0 482.5125 145.619437)">36%</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt2, #191919)" x="482.5125" y="155.380375" transform="rotate(-0 482.5125 155.380375)">n=25</text>
+   </g>
+   <g id="text_80">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="542.9475" y="145.619437" transform="rotate(-0 542.9475 145.619437)">12%</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="542.9475" y="155.380375" transform="rotate(-0 542.9475 155.380375)">n=25</text>
+   </g>
+   <g id="text_82">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="603.3825" y="145.619437" transform="rotate(-0 603.3825 145.619437)">4%</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="603.3825" y="155.380375" transform="rotate(-0 603.3825 155.380375)">n=25</text>
+   </g>
+   <g id="text_84">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="180.3375" y="174.419437" transform="rotate(-0 180.3375 174.419437)">100%</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="180.3375" y="184.180375" transform="rotate(-0 180.3375 184.180375)">n=32</text>
+   </g>
+   <g id="text_86">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="240.7725" y="174.419437" transform="rotate(-0 240.7725 174.419437)">100%</text>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="240.7725" y="184.180375" transform="rotate(-0 240.7725 184.180375)">n=32</text>
+   </g>
+   <g id="text_88">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="301.2075" y="174.419437" transform="rotate(-0 301.2075 174.419437)">97%</text>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="301.2075" y="184.180375" transform="rotate(-0 301.2075 184.180375)">n=32</text>
+   </g>
+   <g id="text_90">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="361.6425" y="174.419437" transform="rotate(-0 361.6425 174.419437)">22%</text>
+   </g>
+   <g id="text_91">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="361.6425" y="184.180375" transform="rotate(-0 361.6425 184.180375)">n=32</text>
+   </g>
+   <g id="text_92">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="422.0775" y="174.419437" transform="rotate(-0 422.0775 174.419437)">16%</text>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="422.0775" y="184.180375" transform="rotate(-0 422.0775 184.180375)">n=32</text>
+   </g>
+   <g id="text_94">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt3, #ffffff)" x="482.5125" y="174.419437" transform="rotate(-0 482.5125 174.419437)">53%</text>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt3, #ffffff)" x="482.5125" y="184.180375" transform="rotate(-0 482.5125 184.180375)">n=32</text>
+   </g>
+   <g id="text_96">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="542.9475" y="174.419437" transform="rotate(-0 542.9475 174.419437)">28%</text>
+   </g>
+   <g id="text_97">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="542.9475" y="184.180375" transform="rotate(-0 542.9475 184.180375)">n=32</text>
+   </g>
+   <g id="text_98">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="603.3825" y="174.419437" transform="rotate(-0 603.3825 174.419437)">6%</text>
+   </g>
+   <g id="text_99">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="603.3825" y="184.180375" transform="rotate(-0 603.3825 184.180375)">n=32</text>
+   </g>
+   <g id="text_100">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="180.3375" y="203.219437" transform="rotate(-0 180.3375 203.219437)">100%</text>
+   </g>
+   <g id="text_101">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="180.3375" y="212.980375" transform="rotate(-0 180.3375 212.980375)">n=35</text>
+   </g>
+   <g id="text_102">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="240.7725" y="203.219437" transform="rotate(-0 240.7725 203.219437)">100%</text>
+   </g>
+   <g id="text_103">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="240.7725" y="212.980375" transform="rotate(-0 240.7725 212.980375)">n=35</text>
+   </g>
+   <g id="text_104">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="301.2075" y="203.219437" transform="rotate(-0 301.2075 203.219437)">100%</text>
+   </g>
+   <g id="text_105">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="301.2075" y="212.980375" transform="rotate(-0 301.2075 212.980375)">n=35</text>
+   </g>
+   <g id="text_106">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt3, #ffffff)" x="361.6425" y="203.219437" transform="rotate(-0 361.6425 203.219437)">46%</text>
+   </g>
+   <g id="text_107">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt3, #ffffff)" x="361.6425" y="212.980375" transform="rotate(-0 361.6425 212.980375)">n=35</text>
+   </g>
+   <g id="text_108">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt3, #ffffff)" x="422.0775" y="203.219437" transform="rotate(-0 422.0775 203.219437)">51%</text>
+   </g>
+   <g id="text_109">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt3, #ffffff)" x="422.0775" y="212.980375" transform="rotate(-0 422.0775 212.980375)">n=35</text>
+   </g>
+   <g id="text_110">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt3, #ffffff)" x="482.5125" y="203.219437" transform="rotate(-0 482.5125 203.219437)">49%</text>
+   </g>
+   <g id="text_111">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt3, #ffffff)" x="482.5125" y="212.980375" transform="rotate(-0 482.5125 212.980375)">n=35</text>
+   </g>
+   <g id="text_112">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="542.9475" y="203.219437" transform="rotate(-0 542.9475 203.219437)">26%</text>
+   </g>
+   <g id="text_113">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="542.9475" y="212.980375" transform="rotate(-0 542.9475 212.980375)">n=35</text>
+   </g>
+   <g id="text_114">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="603.3825" y="203.219437" transform="rotate(-0 603.3825 203.219437)">14%</text>
+   </g>
+   <g id="text_115">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="603.3825" y="212.980375" transform="rotate(-0 603.3825 212.980375)">n=35</text>
+   </g>
+   <g id="text_116">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="180.3375" y="232.019438" transform="rotate(-0 180.3375 232.019438)">100%</text>
+   </g>
+   <g id="text_117">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="180.3375" y="241.780375" transform="rotate(-0 180.3375 241.780375)">n=46</text>
+   </g>
+   <g id="text_118">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="240.7725" y="232.019438" transform="rotate(-0 240.7725 232.019438)">100%</text>
+   </g>
+   <g id="text_119">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="240.7725" y="241.780375" transform="rotate(-0 240.7725 241.780375)">n=46</text>
+   </g>
+   <g id="text_120">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="301.2075" y="232.019438" transform="rotate(-0 301.2075 232.019438)">98%</text>
+   </g>
+   <g id="text_121">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="301.2075" y="241.780375" transform="rotate(-0 301.2075 241.780375)">n=46</text>
+   </g>
+   <g id="text_122">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt2, #191919)" x="361.6425" y="232.019438" transform="rotate(-0 361.6425 232.019438)">33%</text>
+   </g>
+   <g id="text_123">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt2, #191919)" x="361.6425" y="241.780375" transform="rotate(-0 361.6425 241.780375)">n=46</text>
+   </g>
+   <g id="text_124">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="422.0775" y="232.019438" transform="rotate(-0 422.0775 232.019438)">28%</text>
+   </g>
+   <g id="text_125">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="422.0775" y="241.780375" transform="rotate(-0 422.0775 241.780375)">n=46</text>
+   </g>
+   <g id="text_126">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt3, #ffffff)" x="482.5125" y="232.019438" transform="rotate(-0 482.5125 232.019438)">52%</text>
+   </g>
+   <g id="text_127">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt3, #ffffff)" x="482.5125" y="241.780375" transform="rotate(-0 482.5125 241.780375)">n=46</text>
+   </g>
+   <g id="text_128">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="542.9475" y="232.019438" transform="rotate(-0 542.9475 232.019438)">26%</text>
+   </g>
+   <g id="text_129">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="542.9475" y="241.780375" transform="rotate(-0 542.9475 241.780375)">n=46</text>
+   </g>
+   <g id="text_130">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="603.3825" y="232.019438" transform="rotate(-0 603.3825 232.019438)">0%</text>
+   </g>
+   <g id="text_131">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="603.3825" y="241.780375" transform="rotate(-0 603.3825 241.780375)">n=46</text>
+   </g>
+   <g id="text_132">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="180.3375" y="260.819437" transform="rotate(-0 180.3375 260.819437)">100%</text>
+   </g>
+   <g id="text_133">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="180.3375" y="270.580375" transform="rotate(-0 180.3375 270.580375)">n=27</text>
+   </g>
+   <g id="text_134">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="240.7725" y="260.819437" transform="rotate(-0 240.7725 260.819437)">100%</text>
+   </g>
+   <g id="text_135">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="240.7725" y="270.580375" transform="rotate(-0 240.7725 270.580375)">n=27</text>
+   </g>
+   <g id="text_136">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="301.2075" y="260.819437" transform="rotate(-0 301.2075 260.819437)">96%</text>
+   </g>
+   <g id="text_137">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="301.2075" y="270.580375" transform="rotate(-0 301.2075 270.580375)">n=27</text>
+   </g>
+   <g id="text_138">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="361.6425" y="260.819437" transform="rotate(-0 361.6425 260.819437)">19%</text>
+   </g>
+   <g id="text_139">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="361.6425" y="270.580375" transform="rotate(-0 361.6425 270.580375)">n=27</text>
+   </g>
+   <g id="text_140">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="422.0775" y="260.819437" transform="rotate(-0 422.0775 260.819437)">0%</text>
+   </g>
+   <g id="text_141">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="422.0775" y="270.580375" transform="rotate(-0 422.0775 270.580375)">n=27</text>
+   </g>
+   <g id="text_142">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt4, #ffffff)" x="482.5125" y="260.819437" transform="rotate(-0 482.5125 260.819437)">59%</text>
+   </g>
+   <g id="text_143">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt4, #ffffff)" x="482.5125" y="270.580375" transform="rotate(-0 482.5125 270.580375)">n=27</text>
+   </g>
+   <g id="text_144">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt2, #191919)" x="542.9475" y="260.819437" transform="rotate(-0 542.9475 260.819437)">37%</text>
+   </g>
+   <g id="text_145">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt2, #191919)" x="542.9475" y="270.580375" transform="rotate(-0 542.9475 270.580375)">n=27</text>
+   </g>
+   <g id="text_146">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="603.3825" y="260.819437" transform="rotate(-0 603.3825 260.819437)">0%</text>
+   </g>
+   <g id="text_147">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="603.3825" y="270.580375" transform="rotate(-0 603.3825 270.580375)">n=27</text>
+   </g>
+   <g id="text_148">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="180.3375" y="289.619438" transform="rotate(-0 180.3375 289.619438)">100%</text>
+   </g>
+   <g id="text_149">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="180.3375" y="299.380375" transform="rotate(-0 180.3375 299.380375)">n=27</text>
+   </g>
+   <g id="text_150">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="240.7725" y="289.619438" transform="rotate(-0 240.7725 289.619438)">100%</text>
+   </g>
+   <g id="text_151">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="240.7725" y="299.380375" transform="rotate(-0 240.7725 299.380375)">n=27</text>
+   </g>
+   <g id="text_152">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="301.2075" y="289.619438" transform="rotate(-0 301.2075 289.619438)">100%</text>
+   </g>
+   <g id="text_153">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="301.2075" y="299.380375" transform="rotate(-0 301.2075 299.380375)">n=27</text>
+   </g>
+   <g id="text_154">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt2, #191919)" x="361.6425" y="289.619438" transform="rotate(-0 361.6425 289.619438)">41%</text>
+   </g>
+   <g id="text_155">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt2, #191919)" x="361.6425" y="299.380375" transform="rotate(-0 361.6425 299.380375)">n=27</text>
+   </g>
+   <g id="text_156">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt2, #191919)" x="422.0775" y="289.619438" transform="rotate(-0 422.0775 289.619438)">37%</text>
+   </g>
+   <g id="text_157">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt2, #191919)" x="422.0775" y="299.380375" transform="rotate(-0 422.0775 299.380375)">n=27</text>
+   </g>
+   <g id="text_158">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt4, #ffffff)" x="482.5125" y="289.619438" transform="rotate(-0 482.5125 289.619438)">59%</text>
+   </g>
+   <g id="text_159">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt4, #ffffff)" x="482.5125" y="299.380375" transform="rotate(-0 482.5125 299.380375)">n=27</text>
+   </g>
+   <g id="text_160">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="542.9475" y="289.619438" transform="rotate(-0 542.9475 289.619438)">26%</text>
+   </g>
+   <g id="text_161">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="542.9475" y="299.380375" transform="rotate(-0 542.9475 299.380375)">n=27</text>
+   </g>
+   <g id="text_162">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="603.3825" y="289.619438" transform="rotate(-0 603.3825 289.619438)">0%</text>
+   </g>
+   <g id="text_163">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="603.3825" y="299.380375" transform="rotate(-0 603.3825 299.380375)">n=27</text>
+   </g>
+   <g id="text_164">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="180.3375" y="318.419437" transform="rotate(-0 180.3375 318.419437)">100%</text>
+   </g>
+   <g id="text_165">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="180.3375" y="328.180375" transform="rotate(-0 180.3375 328.180375)">n=8</text>
+   </g>
+   <g id="text_166">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="240.7725" y="318.419437" transform="rotate(-0 240.7725 318.419437)">100%</text>
+   </g>
+   <g id="text_167">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="240.7725" y="328.180375" transform="rotate(-0 240.7725 328.180375)">n=8</text>
+   </g>
+   <g id="text_168">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="301.2075" y="318.419437" transform="rotate(-0 301.2075 318.419437)">100%</text>
+   </g>
+   <g id="text_169">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="301.2075" y="328.180375" transform="rotate(-0 301.2075 328.180375)">n=8</text>
+   </g>
+   <g id="text_170">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt5, #ffffff)" x="361.6425" y="318.419437" transform="rotate(-0 361.6425 318.419437)">75%</text>
+   </g>
+   <g id="text_171">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt5, #ffffff)" x="361.6425" y="328.180375" transform="rotate(-0 361.6425 328.180375)">n=8</text>
+   </g>
+   <g id="text_172">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="422.0775" y="318.419437" transform="rotate(-0 422.0775 318.419437)">88%</text>
+   </g>
+   <g id="text_173">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="422.0775" y="328.180375" transform="rotate(-0 422.0775 328.180375)">n=8</text>
+   </g>
+   <g id="text_174">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="482.5125" y="318.419437" transform="rotate(-0 482.5125 318.419437)">0%</text>
+   </g>
+   <g id="text_175">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="482.5125" y="328.180375" transform="rotate(-0 482.5125 328.180375)">n=8</text>
+   </g>
+   <g id="text_176">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="542.9475" y="318.419437" transform="rotate(-0 542.9475 318.419437)">12%</text>
+   </g>
+   <g id="text_177">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt0, #191919)" x="542.9475" y="328.180375" transform="rotate(-0 542.9475 328.180375)">n=8</text>
+   </g>
+   <g id="text_178">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt4, #ffffff)" x="603.3825" y="318.419437" transform="rotate(-0 603.3825 318.419437)">62%</text>
+   </g>
+   <g id="text_179">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt4, #ffffff)" x="603.3825" y="328.180375" transform="rotate(-0 603.3825 328.180375)">n=8</text>
+   </g>
+   <g id="text_180">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="180.3375" y="347.219437" transform="rotate(-0 180.3375 347.219437)">100%</text>
+   </g>
+   <g id="text_181">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="180.3375" y="356.980375" transform="rotate(-0 180.3375 356.980375)">n=18</text>
+   </g>
+   <g id="text_182">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="240.7725" y="347.219437" transform="rotate(-0 240.7725 347.219437)">100%</text>
+   </g>
+   <g id="text_183">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="240.7725" y="356.980375" transform="rotate(-0 240.7725 356.980375)">n=18</text>
+   </g>
+   <g id="text_184">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="301.2075" y="347.219437" transform="rotate(-0 301.2075 347.219437)">94%</text>
+   </g>
+   <g id="text_185">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="301.2075" y="356.980375" transform="rotate(-0 301.2075 356.980375)">n=18</text>
+   </g>
+   <g id="text_186">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="361.6425" y="347.219437" transform="rotate(-0 361.6425 347.219437)">94%</text>
+   </g>
+   <g id="text_187">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="361.6425" y="356.980375" transform="rotate(-0 361.6425 356.980375)">n=18</text>
+   </g>
+   <g id="text_188">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="422.0775" y="347.219437" transform="rotate(-0 422.0775 347.219437)">100%</text>
+   </g>
+   <g id="text_189">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt6, #ffffff)" x="422.0775" y="356.980375" transform="rotate(-0 422.0775 356.980375)">n=18</text>
+   </g>
+   <g id="text_190">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="482.5125" y="347.219437" transform="rotate(-0 482.5125 347.219437)">22%</text>
+   </g>
+   <g id="text_191">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="482.5125" y="356.980375" transform="rotate(-0 482.5125 356.980375)">n=18</text>
+   </g>
+   <g id="text_192">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt2, #191919)" x="542.9475" y="347.219437" transform="rotate(-0 542.9475 347.219437)">33%</text>
+   </g>
+   <g id="text_193">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt2, #191919)" x="542.9475" y="356.980375" transform="rotate(-0 542.9475 356.980375)">n=18</text>
+   </g>
+   <g id="text_194">
+    <text style="font-weight: 700; font-size: 9px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="603.3825" y="347.219437" transform="rotate(-0 603.3825 347.219437)">28%</text>
+   </g>
+   <g id="text_195">
+    <text style="font-size: 6.8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: middle; fill: var(--dg-seqt1, #191919)" x="603.3825" y="356.980375" transform="rotate(-0 603.3825 356.980375)">n=18</text>
+   </g>
+  </g>
+  <g id="patch_91">
+   <path d="M 150.12 385.92 
+L 183.24 385.92 
+L 183.24 375.84 
+L 150.12 375.84 
+z
+" style="fill: var(--dg-seq0, #cce3fd)"/>
+  </g>
+  <g id="patch_92">
+   <path d="M 186.12 385.92 
+L 219.24 385.92 
+L 219.24 375.84 
+L 186.12 375.84 
+z
+" style="fill: var(--dg-seq1, #9dc8f7)"/>
+  </g>
+  <g id="patch_93">
+   <path d="M 222.12 385.92 
+L 255.24 385.92 
+L 255.24 375.84 
+L 222.12 375.84 
+z
+" style="fill: var(--dg-seq2, #6aabf1)"/>
+  </g>
+  <g id="patch_94">
+   <path d="M 258.12 385.92 
+L 291.24 385.92 
+L 291.24 375.84 
+L 258.12 375.84 
+z
+" style="fill: var(--dg-seq3, #338ced)"/>
+  </g>
+  <g id="patch_95">
+   <path d="M 294.12 385.92 
+L 327.24 385.92 
+L 327.24 375.84 
+L 294.12 375.84 
+z
+" style="fill: var(--dg-seq4, #2370cd)"/>
+  </g>
+  <g id="patch_96">
+   <path d="M 330.12 385.92 
+L 363.24 385.92 
+L 363.24 375.84 
+L 330.12 375.84 
+z
+" style="fill: var(--dg-seq5, #1757ac)"/>
+  </g>
+  <g id="patch_97">
+   <path d="M 366.12 385.92 
+L 399.24 385.92 
+L 399.24 375.84 
+L 366.12 375.84 
+z
+" style="fill: var(--dg-seq6, #0e3d7e)"/>
+  </g>
+  <g id="text_196">
+   <text style="font-size: 8px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'DejaVu Sans', sans-serif; text-anchor: start; fill: var(--dg-ink2, #666666)" x="409.32" y="383.0875" transform="rotate(-0 409.32 383.0875)">accuracy 0% (left) to 100% (right); n = tasks in the cell</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p21e54be494">
+   <rect x="150.12" y="44.64" width="483.48" height="316.8"/>
+  </clipPath>
+ </defs>
+</svg>

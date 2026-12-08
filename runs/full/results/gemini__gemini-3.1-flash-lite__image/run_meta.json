@@ -1,0 +1,32 @@
+{
+  "blind_dir": "runs/full/dataset/blind",
+  "concurrency": 1,
+  "condition": "image",
+  "finished_at": "2026-12-05T20:23:00+00:00",
+  "first_started_at": "2026-12-05T19:59:54+00:00",
+  "image_size": [
+    1600,
+    1000
+  ],
+  "is_mock": false,
+  "last_started_at": "2026-12-05T20:22:42+00:00",
+  "max_tokens": 8192,
+  "model_id": "gemini-3.1-flash-lite",
+  "n_errors": 0,
+  "n_items": 296,
+  "n_parse_failures": 3,
+  "n_responses": 296,
+  "prompt_template_sha256": "06da7ff5c9f93d0e2d9585c590984519dcb9070c4c2496deafe08a8c50123e39",
+  "prompt_version": "v1",
+  "provider": "gemini",
+  "provider_settings": {
+    "max_attempts": 5,
+    "max_tokens": 8192,
+    "name": "gemini",
+    "temperature": 0.0,
+    "temperature_sent": true,
+    "timeout_s": 180.0
+  },
+  "python": "3.13.9",
+  "temperature_requested": 0.0
+}

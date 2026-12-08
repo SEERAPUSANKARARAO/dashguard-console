@@ -1,0 +1,730 @@
+{
+  "mock_runs": [],
+  "n_tasks": 296,
+  "notice": "Mock runs are listed under 'mock_runs' and must never be merged with 'runs'. Baselines (kind='baseline') are deterministic no-model reference rows.",
+  "runs": [
+    {
+      "api_error_rate": {
+        "ci_high": 0.012811633307158257,
+        "ci_low": 0.0,
+        "k": 0,
+        "n": 296,
+        "rate": 0.0
+      },
+      "audit_by_visual_dependence": {
+        "mixed": {
+          "accuracy": 0.23863636363636365,
+          "ci_high": 0.3374264496733719,
+          "ci_low": 0.16171042608327632,
+          "correct": 21,
+          "mean_score": 0.29924242424242425,
+          "n": 88
+        },
+        "text": {
+          "accuracy": 0.0,
+          "ci_high": 0.1936076805344365,
+          "ci_low": 0.0,
+          "correct": 0,
+          "mean_score": 0.45000000000000007,
+          "n": 16
+        },
+        "visual": {
+          "accuracy": 0.0,
+          "ci_high": 0.07410012966611748,
+          "ci_low": 0.0,
+          "correct": 0,
+          "mean_score": 0.275,
+          "n": 48
+        }
+      },
+      "banner": null,
+      "by_capability": {
+        "bar_height_estimation": {
+          "accuracy": 0.2638888888888889,
+          "ci_high": 0.37575862046176634,
+          "ci_low": 0.17593776659767213,
+          "correct": 19,
+          "mean_score": 0.3194444444444444,
+          "n": 72
+        },
+        "comparison": {
+          "accuracy": 0.4716981132075472,
+          "ci_high": 0.603399187212937,
+          "ci_low": 0.3438224347819615,
+          "correct": 25,
+          "mean_score": 0.4716981132075472,
+          "n": 53
+        },
+        "counting": {
+          "accuracy": 0.2857142857142857,
+          "ci_high": 0.47059288433295715,
+          "ci_low": 0.1525399605666909,
+          "correct": 8,
+          "mean_score": 0.2857142857142857,
+          "n": 28
+        },
+        "cross_widget_reconciliation": {
+          "accuracy": 0.14705882352941177,
+          "ci_high": 0.24997394253308772,
+          "ci_low": 0.08188817736343271,
+          "correct": 10,
+          "mean_score": 0.3313725490196079,
+          "n": 68
+        },
+        "label_geometry_consistency": {
+          "accuracy": 0.2,
+          "ci_high": 0.347573063463995,
+          "ci_low": 0.10499989725437704,
+          "correct": 8,
+          "mean_score": 0.3,
+          "n": 40
+        },
+        "legend_colour_mapping": {
+          "accuracy": 0.22,
+          "ci_high": 0.3524154958125367,
+          "ci_low": 0.1275391597021442,
+          "correct": 11,
+          "mean_score": 0.3,
+          "n": 50
+        },
+        "line_trend_reading": {
+          "accuracy": 0.12244897959183673,
+          "ci_high": 0.2424439729375651,
+          "ci_low": 0.05734825790240154,
+          "correct": 6,
+          "mean_score": 0.20408163265306123,
+          "n": 49
+        },
+        "missing_content_detection": {
+          "accuracy": 0.2,
+          "ci_high": 0.347573063463995,
+          "ci_low": 0.10499989725437704,
+          "correct": 8,
+          "mean_score": 0.33333333333333337,
+          "n": 40
+        },
+        "status_colour_reading": {
+          "accuracy": 0.20689655172413793,
+          "ci_high": 0.3276921792148341,
+          "ci_low": 0.12251483969490558,
+          "correct": 12,
+          "mean_score": 0.296551724137931,
+          "n": 58
+        },
+        "table_lookup": {
+          "accuracy": 0.24390243902439024,
+          "ci_high": 0.39343336222575687,
+          "ci_low": 0.13825002738090333,
+          "correct": 10,
+          "mean_score": 0.24390243902439024,
+          "n": 41
+        },
+        "text_reading": {
+          "accuracy": 0.075,
+          "ci_high": 0.15412016081219287,
+          "ci_low": 0.03482524929300514,
+          "correct": 6,
+          "mean_score": 0.23000000000000004,
+          "n": 80
+        }
+      },
+      "by_difficulty": {
+        "1": {
+          "accuracy": 0.25,
+          "ci_high": 0.6993581574175981,
+          "ci_low": 0.04558726080970055,
+          "correct": 1,
+          "mean_score": 0.25,
+          "n": 4
+        },
+        "2": {
+          "accuracy": 0.2786885245901639,
+          "ci_high": 0.4017143058817016,
+          "ci_low": 0.18188543892565973,
+          "correct": 17,
+          "mean_score": 0.3151183970856102,
+          "n": 61
+        },
+        "3": {
+          "accuracy": 0.14606741573033707,
+          "ci_high": 0.23402924389376945,
+          "ci_low": 0.08739460273413961,
+          "correct": 13,
+          "mean_score": 0.25443196004993757,
+          "n": 89
+        },
+        "4": {
+          "accuracy": 0.17391304347826086,
+          "ci_high": 0.25341033229410775,
+          "ci_low": 0.1154967751728355,
+          "correct": 20,
+          "mean_score": 0.27014492753623187,
+          "n": 115
+        },
+        "5": {
+          "accuracy": 0.2222222222222222,
+          "ci_high": 0.4075692886663257,
+          "ci_low": 0.10607239452360037,
+          "correct": 6,
+          "mean_score": 0.32592592592592595,
+          "n": 27
+        }
+      },
+      "by_domain": {
+        "logistics": {
+          "accuracy": 0.31521739130434784,
+          "ci_high": 0.41593310076237283,
+          "ci_low": 0.22931436919100906,
+          "correct": 29,
+          "mean_score": 0.3934782608695652,
+          "n": 92
+        },
+        "manufacturing": {
+          "accuracy": 0.08928571428571429,
+          "ci_high": 0.1565895764387274,
+          "ci_low": 0.04922153008054796,
+          "correct": 10,
+          "mean_score": 0.20396825396825397,
+          "n": 112
+        },
+        "retail": {
+          "accuracy": 0.1956521739130435,
+          "ci_high": 0.2882032834676653,
+          "ci_low": 0.12749843174966963,
+          "correct": 18,
+          "mean_score": 0.257487922705314,
+          "n": 92
+        }
+      },
+      "by_family": {
+        "audit": {
+          "accuracy": 0.13815789473684212,
+          "ci_high": 0.20198270641797986,
+          "ci_low": 0.09217174495582145,
+          "correct": 21,
+          "mean_score": 0.3074561403508772,
+          "n": 152
+        },
+        "probe": {
+          "accuracy": 0.25,
+          "ci_high": 0.32659675665416266,
+          "ci_low": 0.18639506191735566,
+          "correct": 36,
+          "mean_score": 0.25,
+          "n": 144
+        }
+      },
+      "by_fault_type": {
+        "blank_panel": {
+          "accuracy": 0.0,
+          "ci_high": 0.1936076805344365,
+          "ci_low": 0.0,
+          "correct": 0,
+          "mean_score": 0.33333333333333337,
+          "n": 16
+        },
+        "label_geometry_mismatch": {
+          "accuracy": 0.0,
+          "ci_high": 0.1936076805344365,
+          "ci_low": 0.0,
+          "correct": 0,
+          "mean_score": 0.25,
+          "n": 16
+        },
+        "legend_swap": {
+          "accuracy": 0.0,
+          "ci_high": 0.1936076805344365,
+          "ci_low": 0.0,
+          "correct": 0,
+          "mean_score": 0.25,
+          "n": 16
+        },
+        "none": {
+          "accuracy": 0.2916666666666667,
+          "ci_high": 0.4050574266934906,
+          "ci_low": 0.1993805618883669,
+          "correct": 21,
+          "mean_score": 0.2916666666666667,
+          "n": 72
+        },
+        "status_threshold_mismatch": {
+          "accuracy": 0.0,
+          "ci_high": 0.1936076805344365,
+          "ci_low": 0.0,
+          "correct": 0,
+          "mean_score": 0.325,
+          "n": 16
+        },
+        "value_mismatch": {
+          "accuracy": 0.0,
+          "ci_high": 0.1936076805344365,
+          "ci_low": 0.0,
+          "correct": 0,
+          "mean_score": 0.45000000000000007,
+          "n": 16
+        }
+      },
+      "by_probe_type": {
+        "bar_argmax": {
+          "accuracy": 0.38461538461538464,
+          "ci_high": 0.6447710848733431,
+          "ci_low": 0.17709707797762575,
+          "correct": 5,
+          "mean_score": 0.38461538461538464,
+          "n": 13
+        },
+        "bar_compare": {
+          "accuracy": 0.7692307692307693,
+          "ci_high": 0.9182047128150143,
+          "ci_low": 0.49743624053272495,
+          "correct": 10,
+          "mean_score": 0.7692307692307693,
+          "n": 13
+        },
+        "bar_read_value": {
+          "accuracy": 0.0,
+          "ci_high": 0.17587922364665765,
+          "ci_low": 0.0,
+          "correct": 0,
+          "mean_score": 0.0,
+          "n": 18
+        },
+        "line_peak": {
+          "accuracy": 0.16666666666666666,
+          "ci_high": 0.5635028221864702,
+          "ci_low": 0.030053369748306635,
+          "correct": 1,
+          "mean_score": 0.16666666666666666,
+          "n": 6
+        },
+        "line_series_colour": {
+          "accuracy": 0.4,
+          "ci_high": 0.6873262302663417,
+          "ci_low": 0.16818032970623614,
+          "correct": 4,
+          "mean_score": 0.4,
+          "n": 10
+        },
+        "line_value_at": {
+          "accuracy": 0.13333333333333333,
+          "ci_high": 0.37881982832322364,
+          "ci_low": 0.03736125910306537,
+          "correct": 2,
+          "mean_score": 0.13333333333333333,
+          "n": 15
+        },
+        "read_kpi": {
+          "accuracy": 0.0,
+          "ci_high": 0.2775327998628892,
+          "ci_low": 0.0,
+          "correct": 0,
+          "mean_score": 0.0,
+          "n": 10
+        },
+        "status_colour_of": {
+          "accuracy": 0.2,
+          "ci_high": 0.6244653702374747,
+          "ci_low": 0.03622410863243014,
+          "correct": 1,
+          "mean_score": 0.2,
+          "n": 5
+        },
+        "status_count": {
+          "accuracy": 0.23076923076923078,
+          "ci_high": 0.5025637594672749,
+          "ci_low": 0.08179528718498569,
+          "correct": 3,
+          "mean_score": 0.23076923076923078,
+          "n": 13
+        },
+        "table_argmax": {
+          "accuracy": 0.4166666666666667,
+          "ci_high": 0.6804886874504503,
+          "ci_low": 0.19326031365875665,
+          "correct": 5,
+          "mean_score": 0.4166666666666667,
+          "n": 12
+        },
+        "table_count_above": {
+          "accuracy": 0.3333333333333333,
+          "ci_high": 0.5828645226148023,
+          "ci_low": 0.1517632443971473,
+          "correct": 5,
+          "mean_score": 0.3333333333333333,
+          "n": 15
+        },
+        "table_lookup": {
+          "accuracy": 0.0,
+          "ci_high": 0.2153108027376358,
+          "ci_low": 0.0,
+          "correct": 0,
+          "mean_score": 0.0,
+          "n": 14
+        }
+      },
+      "by_theme": {
+        "contrast": {
+          "accuracy": 0.19148936170212766,
+          "ci_high": 0.2642710733229531,
+          "ci_low": 0.13507217612814998,
+          "correct": 27,
+          "mean_score": 0.24743892828999214,
+          "n": 141
+        },
+        "dark": {
+          "accuracy": 0.0,
+          "ci_high": 0.35433043506668743,
+          "ci_low": 0.0,
+          "correct": 0,
+          "mean_score": 0.3301587301587302,
+          "n": 7
+        },
+        "light": {
+          "accuracy": 0.2112676056338028,
+          "ci_high": 0.2855583543277044,
+          "ci_low": 0.1521872588671313,
+          "correct": 30,
+          "mean_score": 0.3046948356807512,
+          "n": 142
+        },
+        "warm": {
+          "accuracy": 0.0,
+          "ci_high": 0.3903342879021653,
+          "ci_low": 0.0,
+          "correct": 0,
+          "mean_score": 0.37777777777777777,
+          "n": 6
+        }
+      },
+      "by_variant": {
+        "base": {
+          "accuracy": 0.18518518518518517,
+          "ci_high": 0.24232828664668776,
+          "ci_low": 0.1390440862917416,
+          "correct": 40,
+          "mean_score": 0.27037037037037037,
+          "n": 216
+        },
+        "clean_twin": {
+          "accuracy": 0.2833333333333333,
+          "ci_high": 0.4076728516439118,
+          "ci_low": 0.18506828428432714,
+          "correct": 17,
+          "mean_score": 0.2833333333333333,
+          "n": 60
+        },
+        "restyled": {
+          "accuracy": 0.0,
+          "ci_high": 0.16112515805281938,
+          "ci_low": 0.0,
+          "correct": 0,
+          "mean_score": 0.3666666666666667,
+          "n": 20
+        }
+      },
+      "by_visual_dependence": {
+        "mixed": {
+          "accuracy": 0.2358490566037736,
+          "ci_high": 0.3250138755771343,
+          "ci_low": 0.16516041197111508,
+          "correct": 25,
+          "mean_score": 0.2861635220125786,
+          "n": 106
+        },
+        "text": {
+          "accuracy": 0.14925373134328357,
+          "ci_high": 0.2534039604590851,
+          "ci_low": 0.08314273433779819,
+          "correct": 10,
+          "mean_score": 0.25671641791044775,
+          "n": 67
+        },
+        "visual": {
+          "accuracy": 0.17886178861788618,
+          "ci_high": 0.2559866818101372,
+          "ci_low": 0.12118856724091528,
+          "correct": 22,
+          "mean_score": 0.2861788617886179,
+          "n": 123
+        }
+      },
+      "classification": {
+        "accuracy": {
+          "ci_high": 0.22967100066986607,
+          "ci_low": 0.07854714324339108,
+          "k": 11,
+          "n": 80,
+          "rate": 0.1375
+        },
+        "confusion": {
+          "blank_panel": {
+            "none": 4,
+            "value_mismatch": 12
+          },
+          "label_geometry_mismatch": {
+            "none": 6,
+            "value_mismatch": 10
+          },
+          "legend_swap": {
+            "none": 6,
+            "value_mismatch": 10
+          },
+          "status_threshold_mismatch": {
+            "none": 3,
+            "value_mismatch": 13
+          },
+          "value_mismatch": {
+            "none": 5,
+            "value_mismatch": 11
+          }
+        },
+        "macro_f1": 0.061111111111111116,
+        "n": 80,
+        "per_class": {
+          "blank_panel": {
+            "f1": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "support": 16
+          },
+          "label_geometry_mismatch": {
+            "f1": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "support": 16
+          },
+          "legend_swap": {
+            "f1": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "support": 16
+          },
+          "status_threshold_mismatch": {
+            "f1": 0.0,
+            "precision": null,
+            "recall": 0.0,
+            "support": 16
+          },
+          "value_mismatch": {
+            "f1": 0.3055555555555556,
+            "precision": 0.19642857142857142,
+            "recall": 0.6875,
+            "support": 16
+          }
+        }
+      },
+      "clean_false_positive_rate": {
+        "ci_high": 0.8006194381116332,
+        "ci_low": 0.5949425733065095,
+        "definition": "clean audits not answered 'consistent' / clean audits",
+        "k": 51,
+        "n": 72,
+        "rate": 0.7083333333333334
+      },
+      "coverage": {
+        "ci_high": 1.0,
+        "ci_low": 0.9871883666928419,
+        "k": 296,
+        "n": 296,
+        "rate": 1.0
+      },
+      "detection": {
+        "accuracy": 0.506578947368421,
+        "consistent": {
+          "f1": 0.358974358974359,
+          "precision": 0.4666666666666667,
+          "recall": 0.2916666666666667,
+          "support": 72
+        },
+        "faulty": {
+          "f1": 0.5989304812834224,
+          "precision": 0.5233644859813084,
+          "recall": 0.7,
+          "support": 80
+        },
+        "fn": 24,
+        "fp": 51,
+        "macro_f1": 0.4789524201288907,
+        "n": 152,
+        "tn": 21,
+        "tp": 56
+      },
+      "error_categories": {
+        "false_alarm": 51,
+        "missed_fault": 24,
+        "wrong_class": 45,
+        "wrong_value": 108,
+        "wrong_widget": 11
+      },
+      "irrelevant_change_invariance": {
+        "by_fault_type": {
+          "blank_panel": {
+            "ci_high": 0.9544127391902995,
+            "ci_low": 0.30064184258240184,
+            "k": 3,
+            "n": 4,
+            "rate": 0.75
+          },
+          "label_geometry_mismatch": {
+            "ci_high": 0.9544127391902995,
+            "ci_low": 0.30064184258240184,
+            "k": 3,
+            "n": 4,
+            "rate": 0.75
+          },
+          "legend_swap": {
+            "ci_high": 0.6993581574175981,
+            "ci_low": 0.04558726080970055,
+            "k": 1,
+            "n": 4,
+            "rate": 0.25
+          },
+          "status_threshold_mismatch": {
+            "ci_high": 1.0,
+            "ci_low": 0.5101091635454027,
+            "k": 4,
+            "n": 4,
+            "rate": 1.0
+          },
+          "value_mismatch": {
+            "ci_high": 0.6993581574175981,
+            "ci_low": 0.04558726080970055,
+            "k": 1,
+            "n": 4,
+            "rate": 0.25
+          }
+        },
+        "ci_high": 0.781193467627183,
+        "ci_low": 0.3865815007622531,
+        "correctness_agreement": {
+          "ci_high": 1.0,
+          "ci_low": 0.8388748419471806,
+          "k": 20,
+          "n": 20,
+          "rate": 1.0
+        },
+        "definition": "pair (base, restyled twin) is invariant iff (consistent, fault_type, normalised faulty_widget) are identical; both must be answered",
+        "k": 12,
+        "n": 20,
+        "n_invariant": 12,
+        "n_pairs": 20,
+        "n_unanswered_pairs": 0,
+        "rate": 0.6
+      },
+      "is_mock": false,
+      "key": {
+        "condition": "question_only",
+        "is_mock": false,
+        "model_id": "claude-haiku-5-5",
+        "provider": "claude_cli"
+      },
+      "kind": "model",
+      "label": "claude_cli/claude-haiku-5-5/question_only",
+      "localisation": {
+        "definition": "widget matches, among faulty audits the model flagged as faulty",
+        "given_detected": {
+          "ci_high": 0.06419393671876342,
+          "ci_low": 0.0,
+          "k": 0,
+          "n": 56,
+          "rate": 0.0
+        },
+        "of_all_faulty": {
+          "ci_high": 0.0458181295355271,
+          "ci_low": 0.0,
+          "k": 0,
+          "n": 80,
+          "rate": 0.0
+        }
+      },
+      "n_scored": 296,
+      "n_tasks_in_dataset": 296,
+      "overall": {
+        "accuracy": 0.19256756756756757,
+        "ci_high": 0.24131179322441415,
+        "ci_low": 0.1517007650928251,
+        "correct": 57,
+        "mean_score": 0.2795045045045045,
+        "n": 296
+      },
+      "parse_failure_rate": {
+        "ci_high": 0.012811633307158257,
+        "ci_low": 0.0,
+        "k": 0,
+        "n": 296,
+        "rate": 0.0
+      },
+      "relevant_change_sensitivity": {
+        "base_flag_rate": {
+          "ci_high": 0.7727073847647731,
+          "ci_low": 0.5405686645211968,
+          "k": 40,
+          "n": 60,
+          "rate": 0.6666666666666666
+        },
+        "both_correct": {
+          "ci_high": 0.06017185214208986,
+          "ci_low": 0.0,
+          "k": 0,
+          "n": 60,
+          "rate": 0.0
+        },
+        "by_fault_type": {
+          "blank_panel": {
+            "ci_high": 0.6093779111272004,
+            "ci_low": 0.13812009109121315,
+            "k": 4,
+            "n": 12,
+            "rate": 0.3333333333333333
+          },
+          "label_geometry_mismatch": {
+            "ci_high": 0.4480308622529734,
+            "ci_low": 0.04696514218385378,
+            "k": 2,
+            "n": 12,
+            "rate": 0.16666666666666666
+          },
+          "legend_swap": {
+            "ci_high": 0.4480308622529734,
+            "ci_low": 0.04696514218385378,
+            "k": 2,
+            "n": 12,
+            "rate": 0.16666666666666666
+          },
+          "status_threshold_mismatch": {
+            "ci_high": 0.5323053349335657,
+            "ci_low": 0.08894166839405471,
+            "k": 3,
+            "n": 12,
+            "rate": 0.25
+          },
+          "value_mismatch": {
+            "ci_high": 0.4480308622529734,
+            "ci_low": 0.04696514218385378,
+            "k": 2,
+            "n": 12,
+            "rate": 0.16666666666666666
+          }
+        },
+        "ci_high": 0.33620027573194783,
+        "ci_low": 0.13123044048190308,
+        "definition": "pair (faulty base, clean twin) is sensitive iff the base is flagged faulty AND the twin is answered 'consistent'",
+        "k": 13,
+        "n": 60,
+        "n_pairs": 60,
+        "n_sensitive": 13,
+        "n_unanswered_pairs": 0,
+        "rate": 0.21666666666666667,
+        "twin_false_alarm_rate": {
+          "ci_high": 0.8149317157156729,
+          "ci_low": 0.5923271483560882,
+          "k": 43,
+          "n": 60,
+          "rate": 0.7166666666666667
+        }
+      },
+      "wrong_element_on_correct": 0
+    }
+  ],
+  "schema": "dashguard.metrics/1"
+}

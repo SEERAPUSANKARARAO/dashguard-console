@@ -1,0 +1,620 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261208-value_mismatch",
+ "seed": 20261208,
+ "domain": "manufacturing",
+ "title": "Shop Floor Dashboard",
+ "subtitle": "Eastgate Factory | Feb 2025 - Jan 2026 | Updated 23 Jan 2026 10:00",
+ "theme": {
+  "name": "warm",
+  "font_scale": 1.0,
+  "style_seed": 9635
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "units_produced",
+   "name": "Units produced",
+   "unit": "units",
+   "value": 39016.0
+  },
+  {
+   "id": "defects",
+   "name": "Defective units",
+   "unit": "units",
+   "value": 1102.0
+  },
+  {
+   "id": "oee",
+   "name": "OEE",
+   "unit": "%",
+   "value": 62.9
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Units produced",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "units_produced",
+   "value": 39845.0,
+   "unit": "units",
+   "printed_text": "39,845",
+   "caption": "Period total",
+   "delta_text": "-8.5% vs prior month"
+  },
+  {
+   "id": "w2",
+   "title": "Defective units",
+   "grid": {
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "defects",
+   "value": 1102.0,
+   "unit": "units",
+   "printed_text": "1,102",
+   "caption": "Period total",
+   "delta_text": "+0.8% vs prior month"
+  },
+  {
+   "id": "w3",
+   "title": "OEE",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 1
+   },
+   "kind": "kpi",
+   "metric_id": "oee",
+   "value": 62.9,
+   "unit": "%",
+   "printed_text": "62.9",
+   "caption": "Period average",
+   "delta_text": null
+  },
+  {
+   "id": "w4",
+   "title": "Line downtime status",
+   "grid": {
+    "row": 0,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "downtime_share",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Line C",
+     "value": 5.6,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 10.0,
+     "higher_is_worse": true,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Line E",
+     "value": 10.3,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 10.0,
+     "higher_is_worse": true,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Line F",
+     "value": 5.6,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 10.0,
+     "higher_is_worse": true,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Line H",
+     "value": 6.2,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 10.0,
+     "higher_is_worse": true,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    }
+   ],
+   "rule_text": "green OK < 6% | amber WARN 6-10% | red ALERT > 10%"
+  },
+  {
+   "id": "w5",
+   "title": "Defects split by machine",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "defects",
+    "content_also_in": [
+     "w2",
+     "w6",
+     "w7"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Press 1",
+    "Press 2",
+    "Lathe 1",
+    "Lathe 2",
+    "Mill 1",
+    "Mill 2",
+    "Welder 1",
+    "Welder 2"
+   ],
+   "drawn_values": [
+    231.0,
+    187.0,
+    162.0,
+    145.0,
+    129.0,
+    118.0,
+    90.0,
+    40.0
+   ],
+   "printed_labels": [
+    "231",
+    "187",
+    "162",
+    "145",
+    "129",
+    "118",
+    "90",
+    "40"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Defects (units)",
+   "unit": "units",
+   "y_max": 300.0,
+   "y_ticks": [
+    0.0,
+    50.0,
+    100.0,
+    150.0,
+    200.0,
+    250.0,
+    300.0
+   ],
+   "horizontal": false,
+   "metric_id": "defects",
+   "annotation_text": null,
+   "color_key": "s1"
+  },
+  {
+   "id": "w6",
+   "title": "Defects over time by shift",
+   "grid": {
+    "row": 1,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "defects",
+    "content_also_in": [
+     "w2",
+     "w5",
+     "w7"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec",
+    "Jan"
+   ],
+   "series": [
+    {
+     "name": "Day shift",
+     "color_key": "s4",
+     "drawn_values": [
+      26.0,
+      24.0,
+      22.0,
+      23.0,
+      27.0,
+      32.0,
+      34.0,
+      32.0,
+      29.0,
+      33.0,
+      36.0,
+      44.0
+     ]
+    },
+    {
+     "name": "Evening shift",
+     "color_key": "s2",
+     "drawn_values": [
+      22.0,
+      23.0,
+      20.0,
+      24.0,
+      28.0,
+      34.0,
+      37.0,
+      36.0,
+      35.0,
+      40.0,
+      48.0,
+      56.0
+     ]
+    },
+    {
+     "name": "Night shift",
+     "color_key": "s1",
+     "drawn_values": [
+      17.0,
+      15.0,
+      13.0,
+      13.0,
+      17.0,
+      19.0,
+      19.0,
+      18.0,
+      16.0,
+      18.0,
+      20.0,
+      23.0
+     ]
+    },
+    {
+     "name": "Weekend shift",
+     "color_key": "s3",
+     "drawn_values": [
+      9.0,
+      8.0,
+      8.0,
+      8.0,
+      9.0,
+      12.0,
+      12.0,
+      11.0,
+      11.0,
+      12.0,
+      13.0,
+      16.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "Day shift",
+     "color_key": "s4"
+    },
+    {
+     "name": "Evening shift",
+     "color_key": "s2"
+    },
+    {
+     "name": "Night shift",
+     "color_key": "s1"
+    },
+    {
+     "name": "Weekend shift",
+     "color_key": "s3"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Defects (units)",
+   "unit": "units",
+   "y_min": 0.0,
+   "y_max": 80.0,
+   "y_ticks": [
+    0.0,
+    20.0,
+    40.0,
+    60.0,
+    80.0
+   ],
+   "annotation_text": "Period total: 1,102 units",
+   "metric_id": "defects"
+  },
+  {
+   "id": "w7",
+   "title": "Production and defects by department",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100",
+     "sum"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "metric_ids": [
+     "units_produced",
+     "defects"
+    ],
+    "content_also_in": [
+     "w1",
+     "w2",
+     "w5",
+     "w6",
+     "w8"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Produced (units)",
+    "Defects (units)",
+    "Defect rate (%)",
+    "Quality checks"
+   ],
+   "row_labels": [
+    "Stamping",
+    "Assembly",
+    "Painting",
+    "Packaging",
+    "Machining",
+    "Total"
+   ],
+   "cells": [
+    [
+     "9,164",
+     "211",
+     "2.3",
+     "196"
+    ],
+    [
+     "12,063",
+     "385",
+     "3.2",
+     "292"
+    ],
+    [
+     "3,548",
+     "89",
+     "2.5",
+     "151"
+    ],
+    [
+     "7,533",
+     "180",
+     "2.4",
+     "92"
+    ],
+    [
+     "6,708",
+     "237",
+     "3.5",
+     "234"
+    ],
+    [
+     "39,016",
+     "1,102",
+     "2.8",
+     "965"
+    ]
+   ],
+   "cell_values": [
+    [
+     9164.0,
+     211.0,
+     2.3,
+     196.0
+    ],
+    [
+     12063.0,
+     385.0,
+     3.2,
+     292.0
+    ],
+    [
+     3548.0,
+     89.0,
+     2.5,
+     151.0
+    ],
+    [
+     7533.0,
+     180.0,
+     2.4,
+     92.0
+    ],
+    [
+     6708.0,
+     237.0,
+     3.5,
+     234.0
+    ],
+    [
+     39016.0,
+     1102.0,
+     2.8,
+     965.0
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w8",
+   "title": "Production per line",
+   "grid": {
+    "row": 2,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "units_produced",
+    "content_also_in": [
+     "w1",
+     "w7"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Line A",
+    "Line B",
+    "Line C",
+    "Line D",
+    "Line E",
+    "Line F",
+    "Line G",
+    "Line H"
+   ],
+   "drawn_values": [
+    2806.0,
+    7626.0,
+    5437.0,
+    6367.0,
+    4213.0,
+    3324.0,
+    7251.0,
+    1992.0
+   ],
+   "printed_labels": [
+    "2,806",
+    "7,626",
+    "5,437",
+    "6,367",
+    "4,213",
+    "3,324",
+    "7,251",
+    "1,992"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Production (units)",
+   "unit": "units",
+   "y_max": 10000.0,
+   "y_ticks": [
+    0.0,
+    2000.0,
+    4000.0,
+    6000.0,
+    8000.0,
+    10000.0
+   ],
+   "horizontal": false,
+   "metric_id": "units_produced",
+   "annotation_text": "Total: 39,016 units",
+   "color_key": "s3"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "units_produced",
+   "reps": [
+    {
+     "widget_id": "w7",
+     "slot": "table.cell:5:0",
+     "value": 39016.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w1",
+     "slot": "kpi.value",
+     "value": 39845.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w8",
+     "slot": "chart.annotation",
+     "value": 39016.0,
+     "text_template": "Total: {v} units",
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "metric_id": "defects",
+   "reps": [
+    {
+     "widget_id": "w2",
+     "slot": "kpi.value",
+     "value": 1102.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w6",
+     "slot": "chart.annotation",
+     "value": 1102.0,
+     "text_template": "Period total: {v} units",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w7",
+     "slot": "table.cell:5:1",
+     "value": 1102.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

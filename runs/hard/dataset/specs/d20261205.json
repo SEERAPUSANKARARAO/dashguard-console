@@ -1,0 +1,579 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261205",
+ "seed": 20261205,
+ "domain": "manufacturing",
+ "title": "Shop Floor Dashboard",
+ "subtitle": "Riverside Works | 19 Aug - 30 Aug 2026 | Updated 30 Aug 2026 10:50",
+ "theme": {
+  "name": "light",
+  "font_scale": 1.0,
+  "style_seed": 5771
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "units_produced",
+   "name": "Units produced",
+   "unit": "units",
+   "value": 44490.0
+  },
+  {
+   "id": "defects",
+   "name": "Defective units",
+   "unit": "units",
+   "value": 1075.0
+  },
+  {
+   "id": "open_wo",
+   "name": "Open work orders",
+   "unit": "orders",
+   "value": 21.0
+  },
+  {
+   "id": "cycle_time",
+   "name": "Avg cycle time",
+   "unit": "s",
+   "value": 47.8
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Machine breakdown",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100",
+     "sum"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "metric_ids": [
+     "units_produced",
+     "defects"
+    ],
+    "content_also_in": [
+     "w3",
+     "w4",
+     "w6",
+     "w7"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Produced (units)",
+    "Defects (units)",
+    "Defect rate (%)",
+    "Changeovers"
+   ],
+   "row_labels": [
+    "Press 1",
+    "Press 2",
+    "Lathe 2",
+    "Mill 2",
+    "Welder 2",
+    "Total"
+   ],
+   "cells": [
+    [
+     "12,862",
+     "269",
+     "2.1",
+     "22"
+    ],
+    [
+     "11,574",
+     "384",
+     "3.3",
+     "32"
+    ],
+    [
+     "8,413",
+     "162",
+     "1.9",
+     "28"
+    ],
+    [
+     "6,222",
+     "127",
+     "2.0",
+     "25"
+    ],
+    [
+     "5,419",
+     "133",
+     "2.5",
+     "38"
+    ],
+    [
+     "44,490",
+     "1,075",
+     "2.4",
+     "145"
+    ]
+   ],
+   "cell_values": [
+    [
+     12862.0,
+     269.0,
+     2.1,
+     22.0
+    ],
+    [
+     11574.0,
+     384.0,
+     3.3,
+     32.0
+    ],
+    [
+     8413.0,
+     162.0,
+     1.9,
+     28.0
+    ],
+    [
+     6222.0,
+     127.0,
+     2.0,
+     25.0
+    ],
+    [
+     5419.0,
+     133.0,
+     2.5,
+     38.0
+    ],
+    [
+     44490.0,
+     1075.0,
+     2.4,
+     145.0
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w2",
+   "title": "Machine OEE monitor",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "metric": "oee_status",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Lathe 1",
+     "value": 76.7,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Lathe 2",
+     "value": 66.0,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Mill 2",
+     "value": 63.2,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Welder 2",
+     "value": 72.4,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    }
+   ],
+   "rule_text": "green OK > 75% | amber WARN 65-75% | red ALERT < 65%"
+  },
+  {
+   "id": "w3",
+   "title": "Production split by line",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "units_produced",
+    "content_also_in": [
+     "w1",
+     "w7"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Line A",
+    "Line B",
+    "Line C",
+    "Line D",
+    "Line E",
+    "Line F",
+    "Line G",
+    "Line H"
+   ],
+   "drawn_values": [
+    10187.0,
+    8295.0,
+    7183.0,
+    6036.0,
+    3989.0,
+    3580.0,
+    2995.0,
+    2225.0
+   ],
+   "printed_labels": [
+    "10,187",
+    "8,295",
+    "7,183",
+    "6,036",
+    "3,989",
+    "3,580",
+    "2,995",
+    "2,225"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Production (units)",
+   "unit": "units",
+   "y_max": 12000.0,
+   "y_ticks": [
+    0.0,
+    2000.0,
+    4000.0,
+    6000.0,
+    8000.0,
+    10000.0,
+    12000.0
+   ],
+   "horizontal": false,
+   "metric_id": "units_produced",
+   "annotation_text": "Total: 44,490 units",
+   "color_key": "s4"
+  },
+  {
+   "id": "w4",
+   "title": "Daily defects by shift",
+   "grid": {
+    "row": 1,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "defects",
+    "content_also_in": [
+     "w1",
+     "w6"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "19 Aug",
+    "20 Aug",
+    "21 Aug",
+    "22 Aug",
+    "23 Aug",
+    "24 Aug",
+    "25 Aug",
+    "26 Aug",
+    "27 Aug",
+    "28 Aug",
+    "29 Aug",
+    "30 Aug"
+   ],
+   "series": [
+    {
+     "name": "Day shift",
+     "color_key": "s1",
+     "drawn_values": [
+      37.0,
+      36.0,
+      31.0,
+      32.0,
+      31.0,
+      31.0,
+      31.0,
+      27.0,
+      26.0,
+      27.0,
+      24.0,
+      25.0
+     ]
+    },
+    {
+     "name": "Evening shift",
+     "color_key": "s2",
+     "drawn_values": [
+      31.0,
+      30.0,
+      27.0,
+      26.0,
+      28.0,
+      27.0,
+      26.0,
+      24.0,
+      22.0,
+      24.0,
+      25.0,
+      23.0
+     ]
+    },
+    {
+     "name": "Night shift",
+     "color_key": "s3",
+     "drawn_values": [
+      17.0,
+      15.0,
+      15.0,
+      15.0,
+      16.0,
+      15.0,
+      14.0,
+      13.0,
+      13.0,
+      13.0,
+      13.0,
+      13.0
+     ]
+    },
+    {
+     "name": "Weekend shift",
+     "color_key": "s4",
+     "drawn_values": [
+      24.0,
+      23.0,
+      20.0,
+      21.0,
+      21.0,
+      20.0,
+      19.0,
+      16.0,
+      18.0,
+      17.0,
+      17.0,
+      16.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "Day shift",
+     "color_key": "s1"
+    },
+    {
+     "name": "Evening shift",
+     "color_key": "s2"
+    },
+    {
+     "name": "Night shift",
+     "color_key": "s3"
+    },
+    {
+     "name": "Weekend shift",
+     "color_key": "s4"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Defects (units)",
+   "unit": "units",
+   "y_min": 0.0,
+   "y_max": 50.0,
+   "y_ticks": [
+    0.0,
+    10.0,
+    20.0,
+    30.0,
+    40.0,
+    50.0
+   ],
+   "annotation_text": "Total: 1,075 units",
+   "metric_id": "defects"
+  },
+  {
+   "id": "w5",
+   "title": "Avg cycle time",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 1
+   },
+   "kind": "kpi",
+   "metric_id": "cycle_time",
+   "value": 47.8,
+   "unit": "s",
+   "printed_text": "47.8",
+   "caption": "Period average",
+   "delta_text": "+7.1% vs prior day"
+  },
+  {
+   "id": "w6",
+   "title": "Defective units",
+   "grid": {
+    "row": 2,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "defects",
+   "value": 1075.0,
+   "unit": "units",
+   "printed_text": "1,075",
+   "caption": "Period total",
+   "delta_text": "+6.4% vs prior day"
+  },
+  {
+   "id": "w7",
+   "title": "Units produced",
+   "grid": {
+    "row": 2,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "units_produced",
+   "value": 44490.0,
+   "unit": "units",
+   "printed_text": "44,490",
+   "caption": "Period total",
+   "delta_text": "+2.8% vs prior day"
+  },
+  {
+   "id": "w8",
+   "title": "Open work orders",
+   "grid": {
+    "row": 2,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "open_wo",
+   "value": 21.0,
+   "unit": "orders",
+   "printed_text": "21",
+   "caption": "Latest reading",
+   "delta_text": "-8.5% vs prior day"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "units_produced",
+   "reps": [
+    {
+     "widget_id": "w7",
+     "slot": "kpi.value",
+     "value": 44490.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w1",
+     "slot": "table.cell:5:0",
+     "value": 44490.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w3",
+     "slot": "chart.annotation",
+     "value": 44490.0,
+     "text_template": "Total: {v} units",
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "metric_id": "defects",
+   "reps": [
+    {
+     "widget_id": "w6",
+     "slot": "kpi.value",
+     "value": 1075.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w1",
+     "slot": "table.cell:5:1",
+     "value": 1075.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w4",
+     "slot": "chart.annotation",
+     "value": 1075.0,
+     "text_template": "Total: {v} units",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

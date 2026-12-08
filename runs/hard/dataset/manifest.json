@@ -1,0 +1,94 @@
+{
+  "by_difficulty": {
+    "2": 9,
+    "3": 38,
+    "4": 42,
+    "5": 62
+  },
+  "by_domain": {
+    "logistics": 51,
+    "manufacturing": 52,
+    "retail": 48
+  },
+  "by_family": {
+    "audit": 103,
+    "probe": 48
+  },
+  "by_fault_type_audit_base": {
+    "blank_panel": 8,
+    "label_geometry_mismatch": 8,
+    "legend_swap": 8,
+    "none": 8,
+    "status_threshold_mismatch": 8,
+    "value_mismatch": 8
+  },
+  "by_probe_type": {
+    "-": 103,
+    "bar_argmax": 8,
+    "bar_compare": 4,
+    "bar_read_value": 3,
+    "line_peak": 1,
+    "line_series_colour": 5,
+    "line_value_at": 5,
+    "read_kpi": 4,
+    "status_colour_of": 3,
+    "status_count": 5,
+    "table_argmax": 3,
+    "table_count_above": 3,
+    "table_lookup": 4
+  },
+  "by_theme": {
+    "contrast": 36,
+    "dark": 37,
+    "light": 38,
+    "warm": 40
+  },
+  "by_variant": {
+    "base": 96,
+    "clean_twin": 40,
+    "restyled": 15
+  },
+  "config": {
+    "complexities": [
+      3
+    ],
+    "domains": [
+      "manufacturing",
+      "retail",
+      "logistics"
+    ],
+    "fault_types": [
+      "value_mismatch",
+      "label_geometry_mismatch",
+      "blank_panel",
+      "status_threshold_mismatch",
+      "legend_swap"
+    ],
+    "n_clean": 8,
+    "n_per_fault": 8,
+    "probes_per_group": 1,
+    "restyle_fraction": 0.34,
+    "seed": 20261205,
+    "themes": [
+      "light",
+      "dark",
+      "contrast",
+      "warm"
+    ],
+    "tier": "hard"
+  },
+  "dashguard_version": "0.1.0",
+  "n_build_errors": 0,
+  "n_rejected_by_validation": 0,
+  "n_tasks": 151,
+  "n_unique_images": 118,
+  "tasks_sha256": "55bc8f997eb1d1941102f29655bd75e8275d33a6d4fcbb655f121f790d0884a4",
+  "tier": "hard",
+  "versions": {
+    "matplotlib": "3.10.6",
+    "numpy": "2.3.5",
+    "platform": "Linux-7.0.0-42-generic-x86_64-with-glibc2.39",
+    "pydantic": "2.12.4",
+    "python": "3.13.9"
+  }
+}

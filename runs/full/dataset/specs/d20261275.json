@@ -1,0 +1,227 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261275",
+ "seed": 20261275,
+ "domain": "logistics",
+ "title": "Logistics Control Tower",
+ "subtitle": "Mountain Network | W20-W27 2026 | Updated 02 Jul 2026 10:05",
+ "theme": {
+  "name": "contrast",
+  "font_scale": 1.0,
+  "style_seed": 1289
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 2,
+ "grid_cols": 3,
+ "metrics": [
+  {
+   "id": "pallets",
+   "name": "Pallets received",
+   "unit": "pallets",
+   "value": 11694.0
+  },
+  {
+   "id": "held_pallets",
+   "name": "Pallets on hold",
+   "unit": "pallets",
+   "value": 362.0
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Pallets received",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "pallets",
+   "value": 11694.0,
+   "unit": "pallets",
+   "printed_text": "11,694",
+   "caption": "Period total",
+   "delta_text": "+2.0% vs prior week"
+  },
+  {
+   "id": "w2",
+   "title": "Pallets and holds per lane",
+   "grid": {
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum"
+    ],
+    "col_decimals": [
+     0,
+     0
+    ],
+    "metric_ids": [
+     "pallets",
+     "held_pallets"
+    ],
+    "content_also_in": [
+     "w1",
+     "w3"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Pallets",
+    "On hold"
+   ],
+   "row_labels": [
+    "Chicago-Dallas",
+    "Atlanta-Newark",
+    "Seattle-Denver",
+    "Dallas-Phoenix",
+    "Total"
+   ],
+   "cells": [
+    [
+     "5,059",
+     "150"
+    ],
+    [
+     "2,890",
+     "95"
+    ],
+    [
+     "2,195",
+     "79"
+    ],
+    [
+     "1,550",
+     "38"
+    ],
+    [
+     "11,694",
+     "362"
+    ]
+   ],
+   "cell_values": [
+    [
+     5059.0,
+     150.0
+    ],
+    [
+     2890.0,
+     95.0
+    ],
+    [
+     2195.0,
+     79.0
+    ],
+    [
+     1550.0,
+     38.0
+    ],
+    [
+     11694.0,
+     362.0
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w3",
+   "title": "Pallets split by carrier",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 3
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "pallets",
+    "content_also_in": [
+     "w1",
+     "w2"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Apex Freight",
+    "BlueLine",
+    "Cargo One",
+    "Falcon Cargo",
+    "Harbor Lines"
+   ],
+   "drawn_values": [
+    3093.0,
+    2941.0,
+    2066.0,
+    1887.0,
+    1707.0
+   ],
+   "printed_labels": [
+    "3,093",
+    "2,941",
+    "2,066",
+    "1,887",
+    "1,707"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Pallets",
+   "unit": "pallets",
+   "y_max": 4000.0,
+   "y_ticks": [
+    0.0,
+    1000.0,
+    2000.0,
+    3000.0,
+    4000.0
+   ],
+   "horizontal": false,
+   "metric_id": "pallets",
+   "annotation_text": "Total: 11,694 pallets",
+   "color_key": "s4"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "pallets",
+   "reps": [
+    {
+     "widget_id": "w1",
+     "slot": "kpi.value",
+     "value": 11694.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w2",
+     "slot": "table.cell:4:0",
+     "value": 11694.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w3",
+     "slot": "chart.annotation",
+     "value": 11694.0,
+     "text_template": "Total: {v} pallets",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

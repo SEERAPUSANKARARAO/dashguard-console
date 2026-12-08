@@ -1,0 +1,424 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261230",
+ "seed": 20261230,
+ "domain": "logistics",
+ "title": "Shipment Performance Overview",
+ "subtitle": "Midwest Network | W50-W05 2026 | Updated 29 Jan 2026 15:05",
+ "theme": {
+  "name": "light",
+  "font_scale": 1.0,
+  "style_seed": 9141
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "shipments",
+   "name": "Total shipments",
+   "unit": "shipments",
+   "value": 102646.0
+  },
+  {
+   "id": "delayed",
+   "name": "Delayed shipments",
+   "unit": "shipments",
+   "value": 6414.0
+  },
+  {
+   "id": "fill_rate",
+   "name": "Fill rate",
+   "unit": "%",
+   "value": 95.6
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Total shipments",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "shipments",
+   "value": 102646.0,
+   "unit": "shipments",
+   "printed_text": "102,646",
+   "caption": "Period total",
+   "delta_text": "-7.6% vs prior week"
+  },
+  {
+   "id": "w2",
+   "title": "Fill rate",
+   "grid": {
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 1
+   },
+   "kind": "kpi",
+   "metric_id": "fill_rate",
+   "value": 95.6,
+   "unit": "%",
+   "printed_text": "95.6",
+   "caption": "Period average",
+   "delta_text": "+1.0% vs prior week"
+  },
+  {
+   "id": "w3",
+   "title": "Delays trend by service level",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "delayed",
+    "content_also_in": [
+     "w6"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "W50",
+    "W51",
+    "W52",
+    "W01",
+    "W02",
+    "W03",
+    "W04",
+    "W05"
+   ],
+   "series": [
+    {
+     "name": "Express",
+     "color_key": "s1",
+     "drawn_values": [
+      765.0,
+      636.0,
+      616.0,
+      644.0,
+      597.0,
+      468.0,
+      372.0,
+      313.0
+     ]
+    },
+    {
+     "name": "Same-day",
+     "color_key": "s2",
+     "drawn_values": [
+      339.0,
+      278.0,
+      288.0,
+      286.0,
+      263.0,
+      231.0,
+      170.0,
+      148.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "Express",
+     "color_key": "s1"
+    },
+    {
+     "name": "Same-day",
+     "color_key": "s2"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Delays (shipments)",
+   "unit": "shipments",
+   "y_min": 0.0,
+   "y_max": 1000.0,
+   "y_ticks": [
+    0.0,
+    200.0,
+    400.0,
+    600.0,
+    800.0,
+    1000.0
+   ],
+   "annotation_text": null,
+   "metric_id": "delayed"
+  },
+  {
+   "id": "w4",
+   "title": "Shipments split by lane",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "shipments",
+    "content_also_in": [
+     "w1",
+     "w6"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Chicago-Dallas",
+    "Atlanta-Newark",
+    "Denver-Phoenix",
+    "Memphis-Atlanta",
+    "Dallas-Phoenix",
+    "Newark-Chicago"
+   ],
+   "drawn_values": [
+    16481.0,
+    20700.0,
+    7800.0,
+    10447.0,
+    13818.0,
+    33400.0
+   ],
+   "printed_labels": [
+    "16,481",
+    "20,700",
+    "7,800",
+    "10,447",
+    "13,818",
+    "33,400"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Shipments",
+   "unit": "shipments",
+   "y_max": 40000.0,
+   "y_ticks": [
+    0.0,
+    10000.0,
+    20000.0,
+    30000.0,
+    40000.0
+   ],
+   "horizontal": false,
+   "metric_id": "shipments",
+   "annotation_text": "Period total: 102,646 shipments",
+   "color_key": "s3"
+  },
+  {
+   "id": "w5",
+   "title": "Carrier damage rate status",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "damage_status",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Apex Freight",
+     "value": 0.7,
+     "unit": "%",
+     "threshold_warn": 1.0,
+     "threshold_alert": 2.0,
+     "higher_is_worse": true,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Cargo One",
+     "value": 2.8,
+     "unit": "%",
+     "threshold_warn": 1.0,
+     "threshold_alert": 2.0,
+     "higher_is_worse": true,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Delta Haul",
+     "value": 2.6,
+     "unit": "%",
+     "threshold_warn": 1.0,
+     "threshold_alert": 2.0,
+     "higher_is_worse": true,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Falcon Cargo",
+     "value": 1.4,
+     "unit": "%",
+     "threshold_warn": 1.0,
+     "threshold_alert": 2.0,
+     "higher_is_worse": true,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    }
+   ],
+   "rule_text": "green OK < 1% | amber WARN 1-2% | red ALERT > 2%"
+  },
+  {
+   "id": "w6",
+   "title": "Shipments and delays by carrier",
+   "grid": {
+    "row": 2,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 3
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1
+    ],
+    "metric_ids": [
+     "shipments",
+     "delayed"
+    ],
+    "content_also_in": [
+     "w1",
+     "w3",
+     "w4"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Shipments",
+    "Delayed",
+    "Delay rate (%)"
+   ],
+   "row_labels": [
+    "BlueLine",
+    "Cargo One",
+    "Delta Haul",
+    "Eagle Express",
+    "Harbor Lines",
+    "Total"
+   ],
+   "cells": [
+    [
+     "22,573",
+     "1,259",
+     "5.6"
+    ],
+    [
+     "36,846",
+     "2,236",
+     "6.1"
+    ],
+    [
+     "10,312",
+     "555",
+     "5.4"
+    ],
+    [
+     "18,571",
+     "1,447",
+     "7.8"
+    ],
+    [
+     "14,344",
+     "917",
+     "6.4"
+    ],
+    [
+     "102,646",
+     "6,414",
+     "6.2"
+    ]
+   ],
+   "cell_values": [
+    [
+     22573.0,
+     1259.0,
+     5.6
+    ],
+    [
+     36846.0,
+     2236.0,
+     6.1
+    ],
+    [
+     10312.0,
+     555.0,
+     5.4
+    ],
+    [
+     18571.0,
+     1447.0,
+     7.8
+    ],
+    [
+     14344.0,
+     917.0,
+     6.4
+    ],
+    [
+     102646.0,
+     6414.0,
+     6.2
+    ]
+   ],
+   "total_row": true
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "shipments",
+   "reps": [
+    {
+     "widget_id": "w6",
+     "slot": "table.cell:5:0",
+     "value": 102646.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w1",
+     "slot": "kpi.value",
+     "value": 102646.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w4",
+     "slot": "chart.annotation",
+     "value": 102646.0,
+     "text_template": "Period total: {v} shipments",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

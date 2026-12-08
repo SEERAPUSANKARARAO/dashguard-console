@@ -1,0 +1,593 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261271-nolabels",
+ "seed": 20261271,
+ "domain": "retail",
+ "title": "Store Operations Dashboard",
+ "subtitle": "Metro Region | W09-W20 2026 | Updated 12 May 2026 06:25",
+ "theme": {
+  "name": "contrast",
+  "font_scale": 1.0,
+  "style_seed": 746
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "orders",
+   "name": "Orders placed",
+   "unit": "orders",
+   "value": 33375.0
+  },
+  {
+   "id": "cancelled",
+   "name": "Cancelled orders",
+   "unit": "orders",
+   "value": 998.0
+  },
+  {
+   "id": "margin",
+   "name": "Gross margin",
+   "unit": "%",
+   "value": 39.9
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Orders placed",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "orders",
+   "value": 33375.0,
+   "unit": "orders",
+   "printed_text": "33,375",
+   "caption": "Period total",
+   "delta_text": "+6.3% vs prior week"
+  },
+  {
+   "id": "w2",
+   "title": "Cancelled orders",
+   "grid": {
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "cancelled",
+   "value": 998.0,
+   "unit": "orders",
+   "printed_text": "998",
+   "caption": "Period total",
+   "delta_text": "-1.1% vs prior week"
+  },
+  {
+   "id": "w3",
+   "title": "Gross margin",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 1
+   },
+   "kind": "kpi",
+   "metric_id": "margin",
+   "value": 39.9,
+   "unit": "%",
+   "printed_text": "39.9",
+   "caption": "Period average",
+   "delta_text": "+8.0% vs prior week"
+  },
+  {
+   "id": "w4",
+   "title": "Category sell-through alerts",
+   "grid": {
+    "row": 0,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "sell_through",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Apparel",
+     "value": 48.2,
+     "unit": "%",
+     "threshold_warn": 55.0,
+     "threshold_alert": 40.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Electronics",
+     "value": 26.3,
+     "unit": "%",
+     "threshold_warn": 55.0,
+     "threshold_alert": 40.0,
+     "higher_is_worse": false,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Beauty",
+     "value": 70.1,
+     "unit": "%",
+     "threshold_warn": 55.0,
+     "threshold_alert": 40.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Toys",
+     "value": 58.5,
+     "unit": "%",
+     "threshold_warn": 55.0,
+     "threshold_alert": 40.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    }
+   ],
+   "rule_text": "green OK > 55% | amber WARN 40-55% | red ALERT < 40%"
+  },
+  {
+   "id": "w5",
+   "title": "Cancellations split by category",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "cancelled",
+    "content_also_in": [
+     "w2",
+     "w6",
+     "w8"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Grocery",
+    "Apparel",
+    "Home & Garden",
+    "Beauty",
+    "Toys",
+    "Sports",
+    "Footwear"
+   ],
+   "drawn_values": [
+    248.0,
+    203.0,
+    149.0,
+    135.0,
+    119.0,
+    85.0,
+    59.0
+   ],
+   "printed_labels": [
+    "248",
+    "203",
+    "149",
+    "135",
+    "119",
+    "85",
+    "59"
+   ],
+   "show_value_labels": false,
+   "label_decimals": 0,
+   "y_label": "Cancellations (orders)",
+   "unit": "orders",
+   "y_max": 300.0,
+   "y_ticks": [
+    0.0,
+    50.0,
+    100.0,
+    150.0,
+    200.0,
+    250.0,
+    300.0
+   ],
+   "horizontal": false,
+   "metric_id": "cancelled",
+   "annotation_text": null,
+   "color_key": "s4"
+  },
+  {
+   "id": "w6",
+   "title": "Store breakdown",
+   "grid": {
+    "row": 1,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100",
+     "sum"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "metric_ids": [
+     "orders",
+     "cancelled"
+    ],
+    "content_also_in": [
+     "w1",
+     "w2",
+     "w5",
+     "w7",
+     "w8"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Orders",
+    "Cancelled",
+    "Cancel rate (%)",
+    "Staff hours"
+   ],
+   "row_labels": [
+    "Downtown",
+    "Harbor Mall",
+    "Old Town",
+    "Lakeside",
+    "Hilltop",
+    "Total"
+   ],
+   "cells": [
+    [
+     "12,201",
+     "264",
+     "2.2",
+     "384"
+    ],
+    [
+     "7,014",
+     "233",
+     "3.3",
+     "533"
+    ],
+    [
+     "6,302",
+     "192",
+     "3.0",
+     "328"
+    ],
+    [
+     "4,383",
+     "174",
+     "4.0",
+     "279"
+    ],
+    [
+     "3,475",
+     "135",
+     "3.9",
+     "246"
+    ],
+    [
+     "33,375",
+     "998",
+     "3.0",
+     "1,770"
+    ]
+   ],
+   "cell_values": [
+    [
+     12201.0,
+     264.0,
+     2.2,
+     384.0
+    ],
+    [
+     7014.0,
+     233.0,
+     3.3,
+     533.0
+    ],
+    [
+     6302.0,
+     192.0,
+     3.0,
+     328.0
+    ],
+    [
+     4383.0,
+     174.0,
+     4.0,
+     279.0
+    ],
+    [
+     3475.0,
+     135.0,
+     3.9,
+     246.0
+    ],
+    [
+     33375.0,
+     998.0,
+     3.0,
+     1770.0
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w7",
+   "title": "Orders per region",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "orders",
+    "content_also_in": [
+     "w1",
+     "w6"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "North",
+    "South",
+    "East",
+    "West",
+    "Coastal",
+    "Metro",
+    "Highlands"
+   ],
+   "drawn_values": [
+    5137.0,
+    2475.0,
+    3167.0,
+    4774.0,
+    4107.0,
+    7564.0,
+    6151.0
+   ],
+   "printed_labels": [
+    "5,137",
+    "2,475",
+    "3,167",
+    "4,774",
+    "4,107",
+    "7,564",
+    "6,151"
+   ],
+   "show_value_labels": false,
+   "label_decimals": 0,
+   "y_label": "Orders",
+   "unit": "orders",
+   "y_max": 10000.0,
+   "y_ticks": [
+    0.0,
+    2000.0,
+    4000.0,
+    6000.0,
+    8000.0,
+    10000.0
+   ],
+   "horizontal": false,
+   "metric_id": "orders",
+   "annotation_text": "Period total: 33,375 orders",
+   "color_key": "s1"
+  },
+  {
+   "id": "w8",
+   "title": "Cancellations trend by daypart",
+   "grid": {
+    "row": 2,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "cancelled",
+    "content_also_in": [
+     "w2",
+     "w5",
+     "w6"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "W09",
+    "W10",
+    "W11",
+    "W12",
+    "W13",
+    "W14",
+    "W15",
+    "W16",
+    "W17",
+    "W18",
+    "W19",
+    "W20"
+   ],
+   "series": [
+    {
+     "name": "Morning",
+     "color_key": "s1",
+     "drawn_values": [
+      21.0,
+      20.0,
+      19.0,
+      23.0,
+      20.0,
+      21.0,
+      24.0,
+      22.0,
+      24.0,
+      26.0,
+      22.0,
+      25.0
+     ]
+    },
+    {
+     "name": "Afternoon",
+     "color_key": "s3",
+     "drawn_values": [
+      33.0,
+      28.0,
+      28.0,
+      31.0,
+      28.0,
+      27.0,
+      31.0,
+      27.0,
+      27.0,
+      28.0,
+      25.0,
+      27.0
+     ]
+    },
+    {
+     "name": "Evening",
+     "color_key": "s4",
+     "drawn_values": [
+      30.0,
+      27.0,
+      29.0,
+      34.0,
+      28.0,
+      31.0,
+      36.0,
+      31.0,
+      34.0,
+      37.0,
+      34.0,
+      40.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "Morning",
+     "color_key": "s1"
+    },
+    {
+     "name": "Afternoon",
+     "color_key": "s3"
+    },
+    {
+     "name": "Evening",
+     "color_key": "s4"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Cancellations (orders)",
+   "unit": "orders",
+   "y_min": 0.0,
+   "y_max": 50.0,
+   "y_ticks": [
+    0.0,
+    10.0,
+    20.0,
+    30.0,
+    40.0,
+    50.0
+   ],
+   "annotation_text": "Period total: 998 orders",
+   "metric_id": "cancelled"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "orders",
+   "reps": [
+    {
+     "widget_id": "w1",
+     "slot": "kpi.value",
+     "value": 33375.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w7",
+     "slot": "chart.annotation",
+     "value": 33375.0,
+     "text_template": "Period total: {v} orders",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w6",
+     "slot": "table.cell:5:0",
+     "value": 33375.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "metric_id": "cancelled",
+   "reps": [
+    {
+     "widget_id": "w2",
+     "slot": "kpi.value",
+     "value": 998.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w8",
+     "slot": "chart.annotation",
+     "value": 998.0,
+     "text_template": "Period total: {v} orders",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w6",
+     "slot": "table.cell:5:1",
+     "value": 998.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

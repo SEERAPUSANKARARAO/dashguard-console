@@ -1,0 +1,521 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261207-value_mismatch",
+ "seed": 20261207,
+ "domain": "manufacturing",
+ "title": "Shop Floor Dashboard",
+ "subtitle": "Riverside Works | 18 Jun - 27 Jun 2026 | Updated 27 Jun 2026 19:25",
+ "theme": {
+  "name": "contrast",
+  "font_scale": 1.0,
+  "style_seed": 6173
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "run_hours",
+   "name": "Machine run time",
+   "unit": "h",
+   "value": 9485.0
+  },
+  {
+   "id": "downtime_h",
+   "name": "Unplanned downtime",
+   "unit": "h",
+   "value": 948.0
+  },
+  {
+   "id": "energy_unit",
+   "name": "Energy per unit",
+   "unit": "kWh",
+   "value": 0.99
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Line OEE alerts",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "metric": "oee_status",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Line B",
+     "value": 53.4,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Line C",
+     "value": 49.0,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Line F",
+     "value": 85.5,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Line H",
+     "value": 66.0,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    }
+   ],
+   "rule_text": "green OK > 75% | amber WARN 65-75% | red ALERT < 65%"
+  },
+  {
+   "id": "w2",
+   "title": "Machine run time",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "run_hours",
+   "value": 9485.0,
+   "unit": "h",
+   "printed_text": "9,485",
+   "caption": "Period total",
+   "delta_text": "-2.3% vs prior day"
+  },
+  {
+   "id": "w3",
+   "title": "Unplanned downtime",
+   "grid": {
+    "row": 0,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "downtime_h",
+   "value": 706.0,
+   "unit": "h",
+   "printed_text": "706",
+   "caption": "Period total",
+   "delta_text": "+3.0% vs prior day"
+  },
+  {
+   "id": "w4",
+   "title": "Department breakdown",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100",
+     "sum"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "metric_ids": [
+     "run_hours",
+     "downtime_h"
+    ],
+    "content_also_in": [
+     "w2",
+     "w3",
+     "w5",
+     "w6"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Run time (h)",
+    "Downtime (h)",
+    "Downtime rate (%)",
+    "Headcount"
+   ],
+   "row_labels": [
+    "Assembly",
+    "Painting",
+    "Packaging",
+    "Molding",
+    "Finishing",
+    "Total"
+   ],
+   "cells": [
+    [
+     "2,160",
+     "225",
+     "10.4",
+     "59"
+    ],
+    [
+     "1,812",
+     "152",
+     "8.4",
+     "47"
+    ],
+    [
+     "1,519",
+     "132",
+     "8.7",
+     "39"
+    ],
+    [
+     "2,615",
+     "327",
+     "12.5",
+     "31"
+    ],
+    [
+     "1,379",
+     "112",
+     "8.1",
+     "64"
+    ],
+    [
+     "9,485",
+     "948",
+     "10.0",
+     "240"
+    ]
+   ],
+   "cell_values": [
+    [
+     2160.0,
+     225.0,
+     10.4,
+     59.0
+    ],
+    [
+     1812.0,
+     152.0,
+     8.4,
+     47.0
+    ],
+    [
+     1519.0,
+     132.0,
+     8.7,
+     39.0
+    ],
+    [
+     2615.0,
+     327.0,
+     12.5,
+     31.0
+    ],
+    [
+     1379.0,
+     112.0,
+     8.1,
+     64.0
+    ],
+    [
+     9485.0,
+     948.0,
+     10.0,
+     240.0
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w5",
+   "title": "Downtime over time by hall",
+   "grid": {
+    "row": 1,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "downtime_h",
+    "content_also_in": [
+     "w3",
+     "w4"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "18 Jun",
+    "19 Jun",
+    "20 Jun",
+    "21 Jun",
+    "22 Jun",
+    "23 Jun",
+    "24 Jun",
+    "25 Jun",
+    "26 Jun",
+    "27 Jun"
+   ],
+   "series": [
+    {
+     "name": "South hall",
+     "color_key": "s2",
+     "drawn_values": [
+      13.0,
+      15.0,
+      17.0,
+      19.0,
+      19.0,
+      17.0,
+      17.0,
+      19.0,
+      19.0,
+      22.0
+     ]
+    },
+    {
+     "name": "East hall",
+     "color_key": "s4",
+     "drawn_values": [
+      31.0,
+      32.0,
+      37.0,
+      41.0,
+      38.0,
+      35.0,
+      34.0,
+      33.0,
+      36.0,
+      40.0
+     ]
+    },
+    {
+     "name": "West hall",
+     "color_key": "s1",
+     "drawn_values": [
+      33.0,
+      38.0,
+      40.0,
+      45.0,
+      45.0,
+      44.0,
+      39.0,
+      38.0,
+      44.0,
+      48.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "South hall",
+     "color_key": "s2"
+    },
+    {
+     "name": "East hall",
+     "color_key": "s4"
+    },
+    {
+     "name": "West hall",
+     "color_key": "s1"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Downtime (h)",
+   "unit": "h",
+   "y_min": 0.0,
+   "y_max": 60.0,
+   "y_ticks": [
+    0.0,
+    10.0,
+    20.0,
+    30.0,
+    40.0,
+    50.0,
+    60.0
+   ],
+   "annotation_text": "Period total: 948 h",
+   "metric_id": "downtime_h"
+  },
+  {
+   "id": "w6",
+   "title": "Run time split by line",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 3
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "run_hours",
+    "content_also_in": [
+     "w2",
+     "w4"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Line A",
+    "Line B",
+    "Line C",
+    "Line D",
+    "Line E",
+    "Line F",
+    "Line G",
+    "Line H"
+   ],
+   "drawn_values": [
+    1308.0,
+    1098.0,
+    1577.0,
+    745.0,
+    1438.0,
+    1226.0,
+    1742.0,
+    351.0
+   ],
+   "printed_labels": [
+    "1,308",
+    "1,098",
+    "1,577",
+    "745",
+    "1,438",
+    "1,226",
+    "1,742",
+    "351"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Run time (h)",
+   "unit": "h",
+   "y_max": 2000.0,
+   "y_ticks": [
+    0.0,
+    500.0,
+    1000.0,
+    1500.0,
+    2000.0
+   ],
+   "horizontal": false,
+   "metric_id": "run_hours",
+   "annotation_text": "Period total: 9,485 h",
+   "color_key": "s1"
+  },
+  {
+   "id": "w7",
+   "title": "Energy per unit",
+   "grid": {
+    "row": 2,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 2
+   },
+   "kind": "kpi",
+   "metric_id": "energy_unit",
+   "value": 0.99,
+   "unit": "kWh",
+   "printed_text": "0.99",
+   "caption": "Period average",
+   "delta_text": "-8.3% vs prior day"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "run_hours",
+   "reps": [
+    {
+     "widget_id": "w6",
+     "slot": "chart.annotation",
+     "value": 9485.0,
+     "text_template": "Period total: {v} h",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w4",
+     "slot": "table.cell:5:0",
+     "value": 9485.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w2",
+     "slot": "kpi.value",
+     "value": 9485.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "metric_id": "downtime_h",
+   "reps": [
+    {
+     "widget_id": "w3",
+     "slot": "kpi.value",
+     "value": 706.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w4",
+     "slot": "table.cell:5:1",
+     "value": 948.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w5",
+     "slot": "chart.annotation",
+     "value": 948.0,
+     "text_template": "Period total: {v} h",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

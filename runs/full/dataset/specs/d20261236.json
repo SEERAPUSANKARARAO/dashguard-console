@@ -1,0 +1,389 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261236",
+ "seed": 20261236,
+ "domain": "logistics",
+ "title": "Distribution Network Monitor",
+ "subtitle": "Eastern Corridor | W29-W37 2026 | Updated 08 Sep 2026 07:35",
+ "theme": {
+  "name": "light",
+  "font_scale": 1.0,
+  "style_seed": 3824
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 3,
+ "metrics": [
+  {
+   "id": "pallets",
+   "name": "Pallets received",
+   "unit": "pallets",
+   "value": 12667.0
+  },
+  {
+   "id": "held_pallets",
+   "name": "Pallets on hold",
+   "unit": "pallets",
+   "value": 871.0
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Pallets and holds by lane",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1
+    ],
+    "metric_ids": [
+     "pallets",
+     "held_pallets"
+    ],
+    "content_also_in": [
+     "w2",
+     "w3",
+     "w5"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Pallets",
+    "On hold",
+    "Hold rate (%)"
+   ],
+   "row_labels": [
+    "Chicago-Dallas",
+    "Seattle-Denver",
+    "Dallas-Phoenix",
+    "Newark-Chicago",
+    "Total"
+   ],
+   "cells": [
+    [
+     "4,222",
+     "249",
+     "5.9"
+    ],
+    [
+     "3,416",
+     "307",
+     "9.0"
+    ],
+    [
+     "2,739",
+     "210",
+     "7.7"
+    ],
+    [
+     "2,290",
+     "105",
+     "4.6"
+    ],
+    [
+     "12,667",
+     "871",
+     "6.9"
+    ]
+   ],
+   "cell_values": [
+    [
+     4222.0,
+     249.0,
+     5.9
+    ],
+    [
+     3416.0,
+     307.0,
+     9.0
+    ],
+    [
+     2739.0,
+     210.0,
+     7.7
+    ],
+    [
+     2290.0,
+     105.0,
+     4.6
+    ],
+    [
+     12667.0,
+     871.0,
+     6.9
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w2",
+   "title": "Pallets received",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "pallets",
+   "value": 12667.0,
+   "unit": "pallets",
+   "printed_text": "12,667",
+   "caption": "Period total",
+   "delta_text": "+4.5% vs prior week"
+  },
+  {
+   "id": "w3",
+   "title": "Pallets by carrier",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 3
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "pallets",
+    "content_also_in": [
+     "w1",
+     "w2"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Cargo One",
+    "Delta Haul",
+    "Eagle Express",
+    "Falcon Cargo",
+    "Globe Ship",
+    "Harbor Lines"
+   ],
+   "drawn_values": [
+    3228.0,
+    2952.0,
+    2309.0,
+    1659.0,
+    1345.0,
+    1174.0
+   ],
+   "printed_labels": [
+    "3,228",
+    "2,952",
+    "2,309",
+    "1,659",
+    "1,345",
+    "1,174"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Pallets",
+   "unit": "pallets",
+   "y_max": 4000.0,
+   "y_ticks": [
+    0.0,
+    1000.0,
+    2000.0,
+    3000.0,
+    4000.0
+   ],
+   "horizontal": false,
+   "metric_id": "pallets",
+   "annotation_text": "Total: 12,667 pallets",
+   "color_key": "s2"
+  },
+  {
+   "id": "w4",
+   "title": "Carrier damage rate monitor",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "damage_status",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Apex Freight",
+     "value": 3.4,
+     "unit": "%",
+     "threshold_warn": 1.0,
+     "threshold_alert": 2.0,
+     "higher_is_worse": true,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Cargo One",
+     "value": 1.8,
+     "unit": "%",
+     "threshold_warn": 1.0,
+     "threshold_alert": 2.0,
+     "higher_is_worse": true,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Delta Haul",
+     "value": 1.8,
+     "unit": "%",
+     "threshold_warn": 1.0,
+     "threshold_alert": 2.0,
+     "higher_is_worse": true,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Eagle Express",
+     "value": 0.5,
+     "unit": "%",
+     "threshold_warn": 1.0,
+     "threshold_alert": 2.0,
+     "higher_is_worse": true,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    }
+   ],
+   "rule_text": "green OK < 1% | amber WARN 1-2% | red ALERT > 2%"
+  },
+  {
+   "id": "w5",
+   "title": "Holds trend by mode",
+   "grid": {
+    "row": 2,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "held_pallets",
+    "content_also_in": [
+     "w1"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "W29",
+    "W30",
+    "W31",
+    "W32",
+    "W33",
+    "W34",
+    "W35",
+    "W36",
+    "W37"
+   ],
+   "series": [
+    {
+     "name": "Road",
+     "color_key": "s4",
+     "drawn_values": [
+      72.0,
+      74.0,
+      74.0,
+      60.0,
+      60.0,
+      70.0,
+      77.0,
+      72.0,
+      61.0
+     ]
+    },
+    {
+     "name": "Rail",
+     "color_key": "s2",
+     "drawn_values": [
+      27.0,
+      31.0,
+      26.0,
+      24.0,
+      24.0,
+      29.0,
+      32.0,
+      31.0,
+      27.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "Road",
+     "color_key": "s4"
+    },
+    {
+     "name": "Rail",
+     "color_key": "s2"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Holds (pallets)",
+   "unit": "pallets",
+   "y_min": 0.0,
+   "y_max": 100.0,
+   "y_ticks": [
+    0.0,
+    20.0,
+    40.0,
+    60.0,
+    80.0,
+    100.0
+   ],
+   "annotation_text": null,
+   "metric_id": "held_pallets"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "pallets",
+   "reps": [
+    {
+     "widget_id": "w3",
+     "slot": "chart.annotation",
+     "value": 12667.0,
+     "text_template": "Total: {v} pallets",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w2",
+     "slot": "kpi.value",
+     "value": 12667.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w1",
+     "slot": "table.cell:4:0",
+     "value": 12667.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

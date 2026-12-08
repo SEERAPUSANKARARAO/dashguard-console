@@ -1,0 +1,460 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261259",
+ "seed": 20261259,
+ "domain": "retail",
+ "title": "Retail Performance Overview",
+ "subtitle": "Valley Stores | 03 Oct - 12 Oct 2026 | Updated 12 Oct 2026 11:40",
+ "theme": {
+  "name": "contrast",
+  "font_scale": 1.0,
+  "style_seed": 6296
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "units_sold",
+   "name": "Units sold",
+   "unit": "units",
+   "value": 112014.0
+  },
+  {
+   "id": "returns",
+   "name": "Returned units",
+   "unit": "units",
+   "value": 7168.0
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Units sold",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "units_sold",
+   "value": 112014.0,
+   "unit": "units",
+   "printed_text": "112,014",
+   "caption": "Period total",
+   "delta_text": "-0.5% vs prior day"
+  },
+  {
+   "id": "w2",
+   "title": "Category sell-through monitor",
+   "grid": {
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "sell_through",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Grocery",
+     "value": 30.8,
+     "unit": "%",
+     "threshold_warn": 55.0,
+     "threshold_alert": 40.0,
+     "higher_is_worse": false,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Beauty",
+     "value": 75.3,
+     "unit": "%",
+     "threshold_warn": 55.0,
+     "threshold_alert": 40.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Sports",
+     "value": 52.5,
+     "unit": "%",
+     "threshold_warn": 55.0,
+     "threshold_alert": 40.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Footwear",
+     "value": 52.8,
+     "unit": "%",
+     "threshold_warn": 55.0,
+     "threshold_alert": 40.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    }
+   ],
+   "rule_text": "green OK > 55% | amber WARN 40-55% | red ALERT < 40%"
+  },
+  {
+   "id": "w3",
+   "title": "Returns trend by channel",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "returns",
+    "content_also_in": [
+     "w4",
+     "w5"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "03 Oct",
+    "04 Oct",
+    "05 Oct",
+    "06 Oct",
+    "07 Oct",
+    "08 Oct",
+    "09 Oct",
+    "10 Oct",
+    "11 Oct",
+    "12 Oct"
+   ],
+   "series": [
+    {
+     "name": "In-store",
+     "color_key": "s2",
+     "drawn_values": [
+      293.0,
+      344.0,
+      382.0,
+      424.0,
+      403.0,
+      416.0,
+      427.0,
+      465.0,
+      523.0,
+      550.0
+     ]
+    },
+    {
+     "name": "Online",
+     "color_key": "s4",
+     "drawn_values": [
+      180.0,
+      191.0,
+      222.0,
+      217.0,
+      231.0,
+      209.0,
+      202.0,
+      214.0,
+      234.0,
+      245.0
+     ]
+    },
+    {
+     "name": "Marketplace",
+     "color_key": "s3",
+     "drawn_values": [
+      60.0,
+      66.0,
+      74.0,
+      77.0,
+      82.0,
+      79.0,
+      75.0,
+      86.0,
+      95.0,
+      102.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "In-store",
+     "color_key": "s2"
+    },
+    {
+     "name": "Online",
+     "color_key": "s4"
+    },
+    {
+     "name": "Marketplace",
+     "color_key": "s3"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Returns (units)",
+   "unit": "units",
+   "y_min": 0.0,
+   "y_max": 800.0,
+   "y_ticks": [
+    0.0,
+    200.0,
+    400.0,
+    600.0,
+    800.0
+   ],
+   "annotation_text": "Total: 7,168 units",
+   "metric_id": "returns"
+  },
+  {
+   "id": "w4",
+   "title": "Returned units",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "returns",
+   "value": 7168.0,
+   "unit": "units",
+   "printed_text": "7,168",
+   "caption": "Period total",
+   "delta_text": "+2.9% vs prior day"
+  },
+  {
+   "id": "w5",
+   "title": "Category breakdown",
+   "grid": {
+    "row": 1,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 3
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1
+    ],
+    "metric_ids": [
+     "units_sold",
+     "returns"
+    ],
+    "content_also_in": [
+     "w1",
+     "w3",
+     "w4",
+     "w6"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Units sold",
+    "Returns (units)",
+    "Return rate (%)"
+   ],
+   "row_labels": [
+    "Grocery",
+    "Electronics",
+    "Toys",
+    "Footwear",
+    "Total"
+   ],
+   "cells": [
+    [
+     "36,488",
+     "2,203",
+     "6.0"
+    ],
+    [
+     "31,688",
+     "1,813",
+     "5.7"
+    ],
+    [
+     "27,044",
+     "1,840",
+     "6.8"
+    ],
+    [
+     "16,794",
+     "1,312",
+     "7.8"
+    ],
+    [
+     "112,014",
+     "7,168",
+     "6.4"
+    ]
+   ],
+   "cell_values": [
+    [
+     36488.0,
+     2203.0,
+     6.0
+    ],
+    [
+     31688.0,
+     1813.0,
+     5.7
+    ],
+    [
+     27044.0,
+     1840.0,
+     6.8
+    ],
+    [
+     16794.0,
+     1312.0,
+     7.8
+    ],
+    [
+     112014.0,
+     7168.0,
+     6.4
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w6",
+   "title": "Units sold per region",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "units_sold",
+    "content_also_in": [
+     "w1",
+     "w5"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "East",
+    "West",
+    "Central",
+    "Coastal",
+    "Metro",
+    "Highlands"
+   ],
+   "drawn_values": [
+    24210.0,
+    28518.0,
+    12375.0,
+    16656.0,
+    20370.0,
+    9885.0
+   ],
+   "printed_labels": [
+    "24,210",
+    "28,518",
+    "12,375",
+    "16,656",
+    "20,370",
+    "9,885"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Units sold",
+   "unit": "units",
+   "y_max": 40000.0,
+   "y_ticks": [
+    0.0,
+    10000.0,
+    20000.0,
+    30000.0,
+    40000.0
+   ],
+   "horizontal": false,
+   "metric_id": "units_sold",
+   "annotation_text": "Total: 112,014 units",
+   "color_key": "s2"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "units_sold",
+   "reps": [
+    {
+     "widget_id": "w5",
+     "slot": "table.cell:4:0",
+     "value": 112014.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w1",
+     "slot": "kpi.value",
+     "value": 112014.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w6",
+     "slot": "chart.annotation",
+     "value": 112014.0,
+     "text_template": "Total: {v} units",
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "metric_id": "returns",
+   "reps": [
+    {
+     "widget_id": "w5",
+     "slot": "table.cell:4:1",
+     "value": 7168.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w3",
+     "slot": "chart.annotation",
+     "value": 7168.0,
+     "text_template": "Total: {v} units",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w4",
+     "slot": "kpi.value",
+     "value": 7168.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,538 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261208",
+ "seed": 20261208,
+ "domain": "retail",
+ "title": "Sales and Inventory Monitor",
+ "subtitle": "Central Region | Mar 2025 - Jan 2026 | Updated 23 Jan 2026 10:00",
+ "theme": {
+  "name": "light",
+  "font_scale": 1.0,
+  "style_seed": 9635
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "net_sales",
+   "name": "Net sales",
+   "unit": "USD",
+   "value": 111201.0
+  },
+  {
+   "id": "markdown_sales",
+   "name": "Markdown sales",
+   "unit": "USD",
+   "value": 12531.0
+  },
+  {
+   "id": "conversion",
+   "name": "Conversion rate",
+   "unit": "%",
+   "value": 1.9
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Store sell-through monitor",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "sell_through",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Riverside",
+     "value": 49.5,
+     "unit": "%",
+     "threshold_warn": 55.0,
+     "threshold_alert": 40.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Airport",
+     "value": 34.5,
+     "unit": "%",
+     "threshold_warn": 55.0,
+     "threshold_alert": 40.0,
+     "higher_is_worse": false,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Harbor Mall",
+     "value": 74.1,
+     "unit": "%",
+     "threshold_warn": 55.0,
+     "threshold_alert": 40.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Old Town",
+     "value": 59.5,
+     "unit": "%",
+     "threshold_warn": 55.0,
+     "threshold_alert": 40.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Lakeside",
+     "value": 62.7,
+     "unit": "%",
+     "threshold_warn": 55.0,
+     "threshold_alert": 40.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Hilltop",
+     "value": 36.5,
+     "unit": "%",
+     "threshold_warn": 55.0,
+     "threshold_alert": 40.0,
+     "higher_is_worse": false,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    }
+   ],
+   "rule_text": "green OK > 55% | amber WARN 40-55% | red ALERT < 40%"
+  },
+  {
+   "id": "w2",
+   "title": "Conversion rate",
+   "grid": {
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 1
+   },
+   "kind": "kpi",
+   "metric_id": "conversion",
+   "value": 1.9,
+   "unit": "%",
+   "printed_text": "1.9",
+   "caption": "Period average",
+   "delta_text": null
+  },
+  {
+   "id": "w3",
+   "title": "Monthly markdowns by channel",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "markdown_sales",
+    "content_also_in": [
+     "w4",
+     "w6"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec",
+    "Jan"
+   ],
+   "series": [
+    {
+     "name": "In-store",
+     "color_key": "s1",
+     "drawn_values": [
+      311.0,
+      332.0,
+      364.0,
+      327.0,
+      383.0,
+      414.0,
+      365.0,
+      463.0,
+      424.0,
+      439.0,
+      526.0
+     ]
+    },
+    {
+     "name": "Online",
+     "color_key": "s2",
+     "drawn_values": [
+      495.0,
+      558.0,
+      535.0,
+      491.0,
+      480.0,
+      486.0,
+      435.0,
+      527.0,
+      473.0,
+      411.0,
+      488.0
+     ]
+    },
+    {
+     "name": "Marketplace",
+     "color_key": "s3",
+     "drawn_values": [
+      210.0,
+      240.0,
+      228.0,
+      248.0,
+      254.0,
+      248.0,
+      230.0,
+      286.0,
+      286.0,
+      270.0,
+      304.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "In-store",
+     "color_key": "s1"
+    },
+    {
+     "name": "Online",
+     "color_key": "s2"
+    },
+    {
+     "name": "Marketplace",
+     "color_key": "s3"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Markdowns (USD)",
+   "unit": "USD",
+   "y_min": 0.0,
+   "y_max": 800.0,
+   "y_ticks": [
+    0.0,
+    200.0,
+    400.0,
+    600.0,
+    800.0
+   ],
+   "annotation_text": "Period total: 12,531 USD",
+   "metric_id": "markdown_sales"
+  },
+  {
+   "id": "w4",
+   "title": "Net sales and markdowns per region",
+   "grid": {
+    "row": 1,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100",
+     "sum"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "metric_ids": [
+     "net_sales",
+     "markdown_sales"
+    ],
+    "content_also_in": [
+     "w3",
+     "w5",
+     "w6",
+     "w7"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Net sales (USD)",
+    "Markdowns (USD)",
+    "Markdown share (%)",
+    "Loyalty signups"
+   ],
+   "row_labels": [
+    "North",
+    "East",
+    "West",
+    "Central",
+    "Coastal",
+    "Total"
+   ],
+   "cells": [
+    [
+     "26,119",
+     "3,921",
+     "15.0",
+     "79"
+    ],
+    [
+     "34,381",
+     "2,583",
+     "7.5",
+     "133"
+    ],
+    [
+     "10,113",
+     "1,489",
+     "14.7",
+     "91"
+    ],
+    [
+     "21,471",
+     "2,714",
+     "12.6",
+     "84"
+    ],
+    [
+     "19,117",
+     "1,824",
+     "9.5",
+     "158"
+    ],
+    [
+     "111,201",
+     "12,531",
+     "11.3",
+     "545"
+    ]
+   ],
+   "cell_values": [
+    [
+     26119.0,
+     3921.0,
+     15.0,
+     79.0
+    ],
+    [
+     34381.0,
+     2583.0,
+     7.5,
+     133.0
+    ],
+    [
+     10113.0,
+     1489.0,
+     14.7,
+     91.0
+    ],
+    [
+     21471.0,
+     2714.0,
+     12.6,
+     84.0
+    ],
+    [
+     19117.0,
+     1824.0,
+     9.5,
+     158.0
+    ],
+    [
+     111201.0,
+     12531.0,
+     11.3,
+     545.0
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w5",
+   "title": "Net sales",
+   "grid": {
+    "row": 1,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "net_sales",
+   "value": 111201.0,
+   "unit": "USD",
+   "printed_text": "111,201",
+   "caption": "Period total",
+   "delta_text": "-8.5% vs prior month"
+  },
+  {
+   "id": "w6",
+   "title": "Markdown sales",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "markdown_sales",
+   "value": 12531.0,
+   "unit": "USD",
+   "printed_text": "12,531",
+   "caption": "Period total",
+   "delta_text": "+0.8% vs prior month"
+  },
+  {
+   "id": "w7",
+   "title": "Net sales per store",
+   "grid": {
+    "row": 2,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 3
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "net_sales",
+    "content_also_in": [
+     "w4",
+     "w5"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Downtown",
+    "Riverside",
+    "Airport",
+    "Harbor Mall",
+    "Westfield",
+    "Hilltop"
+   ],
+   "drawn_values": [
+    44637.0,
+    24518.0,
+    14990.0,
+    11839.0,
+    9736.0,
+    5481.0
+   ],
+   "printed_labels": [
+    "44,637",
+    "24,518",
+    "14,990",
+    "11,839",
+    "9,736",
+    "5,481"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Net sales (USD)",
+   "unit": "USD",
+   "y_max": 50000.0,
+   "y_ticks": [
+    0.0,
+    10000.0,
+    20000.0,
+    30000.0,
+    40000.0,
+    50000.0
+   ],
+   "horizontal": false,
+   "metric_id": "net_sales",
+   "annotation_text": "Period total: 111,201 USD",
+   "color_key": "s2"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "net_sales",
+   "reps": [
+    {
+     "widget_id": "w4",
+     "slot": "table.cell:5:0",
+     "value": 111201.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w5",
+     "slot": "kpi.value",
+     "value": 111201.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w7",
+     "slot": "chart.annotation",
+     "value": 111201.0,
+     "text_template": "Period total: {v} USD",
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "metric_id": "markdown_sales",
+   "reps": [
+    {
+     "widget_id": "w6",
+     "slot": "kpi.value",
+     "value": 12531.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w3",
+     "slot": "chart.annotation",
+     "value": 12531.0,
+     "text_template": "Period total: {v} USD",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w4",
+     "slot": "table.cell:5:1",
+     "value": 12531.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,446 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261246-nolabels",
+ "seed": 20261246,
+ "domain": "manufacturing",
+ "title": "Production Performance",
+ "subtitle": "Northfield Plant | W13-W21 2026 | Updated 21 May 2026 15:25",
+ "theme": {
+  "name": "light",
+  "font_scale": 1.0,
+  "style_seed": 4298
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 3,
+ "metrics": [
+  {
+   "id": "units_produced",
+   "name": "Units produced",
+   "unit": "units",
+   "value": 34807.0
+  },
+  {
+   "id": "defects",
+   "name": "Defective units",
+   "unit": "units",
+   "value": 1289.0
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Production by machine",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "units_produced",
+    "content_also_in": [
+     "w4",
+     "w5"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Press 1",
+    "Lathe 1",
+    "Mill 1",
+    "Mill 2",
+    "Welder 2"
+   ],
+   "drawn_values": [
+    10455.0,
+    10000.0,
+    6115.0,
+    5540.0,
+    2697.0
+   ],
+   "printed_labels": [
+    "10,455",
+    "10,000",
+    "6,115",
+    "5,540",
+    "2,697"
+   ],
+   "show_value_labels": false,
+   "label_decimals": 0,
+   "y_label": "Production (units)",
+   "unit": "units",
+   "y_max": 12000.0,
+   "y_ticks": [
+    0.0,
+    2000.0,
+    4000.0,
+    6000.0,
+    8000.0,
+    10000.0,
+    12000.0
+   ],
+   "horizontal": false,
+   "metric_id": "units_produced",
+   "annotation_text": "Total: 34,807 units",
+   "color_key": "s4"
+  },
+  {
+   "id": "w2",
+   "title": "Department downtime monitor",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "downtime_share",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Welding",
+     "value": 2.8,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 10.0,
+     "higher_is_worse": true,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Assembly",
+     "value": 8.2,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 10.0,
+     "higher_is_worse": true,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Painting",
+     "value": 13.7,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 10.0,
+     "higher_is_worse": true,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Finishing",
+     "value": 6.6,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 10.0,
+     "higher_is_worse": true,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    }
+   ],
+   "rule_text": "green OK < 6% | amber WARN 6-10% | red ALERT > 10%"
+  },
+  {
+   "id": "w3",
+   "title": "Defects over time by hall",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "defects",
+    "content_also_in": [
+     "w5",
+     "w6"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "W13",
+    "W14",
+    "W15",
+    "W16",
+    "W17",
+    "W18",
+    "W19",
+    "W20",
+    "W21"
+   ],
+   "series": [
+    {
+     "name": "South hall",
+     "color_key": "s2",
+     "drawn_values": [
+      127.0,
+      132.0,
+      111.0,
+      116.0,
+      119.0,
+      120.0,
+      88.0,
+      93.0,
+      96.0
+     ]
+    },
+    {
+     "name": "East hall",
+     "color_key": "s4",
+     "drawn_values": [
+      44.0,
+      37.0,
+      32.0,
+      33.0,
+      33.0,
+      32.0,
+      25.0,
+      24.0,
+      27.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "South hall",
+     "color_key": "s2"
+    },
+    {
+     "name": "East hall",
+     "color_key": "s4"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Defects (units)",
+   "unit": "units",
+   "y_min": 0.0,
+   "y_max": 150.0,
+   "y_ticks": [
+    0.0,
+    50.0,
+    100.0,
+    150.0
+   ],
+   "annotation_text": "Period total: 1,289 units",
+   "metric_id": "defects"
+  },
+  {
+   "id": "w4",
+   "title": "Units produced",
+   "grid": {
+    "row": 1,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "units_produced",
+   "value": 34807.0,
+   "unit": "units",
+   "printed_text": "34,807",
+   "caption": "Period total",
+   "delta_text": "-4.5% vs prior week"
+  },
+  {
+   "id": "w5",
+   "title": "Department summary",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1
+    ],
+    "metric_ids": [
+     "units_produced",
+     "defects"
+    ],
+    "content_also_in": [
+     "w1",
+     "w3",
+     "w4",
+     "w6"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Produced (units)",
+    "Defects (units)",
+    "Defect rate (%)"
+   ],
+   "row_labels": [
+    "Assembly",
+    "Painting",
+    "Packaging",
+    "Machining",
+    "Finishing",
+    "Total"
+   ],
+   "cells": [
+    [
+     "10,126",
+     "436",
+     "4.3"
+    ],
+    [
+     "8,820",
+     "255",
+     "2.9"
+    ],
+    [
+     "7,505",
+     "367",
+     "4.9"
+    ],
+    [
+     "4,672",
+     "132",
+     "2.8"
+    ],
+    [
+     "3,684",
+     "99",
+     "2.7"
+    ],
+    [
+     "34,807",
+     "1,289",
+     "3.7"
+    ]
+   ],
+   "cell_values": [
+    [
+     10126.0,
+     436.0,
+     4.3
+    ],
+    [
+     8820.0,
+     255.0,
+     2.9
+    ],
+    [
+     7505.0,
+     367.0,
+     4.9
+    ],
+    [
+     4672.0,
+     132.0,
+     2.8
+    ],
+    [
+     3684.0,
+     99.0,
+     2.7
+    ],
+    [
+     34807.0,
+     1289.0,
+     3.7
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w6",
+   "title": "Defective units",
+   "grid": {
+    "row": 2,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "defects",
+   "value": 1289.0,
+   "unit": "units",
+   "printed_text": "1,289",
+   "caption": "Period total",
+   "delta_text": "-4.8% vs prior week"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "units_produced",
+   "reps": [
+    {
+     "widget_id": "w4",
+     "slot": "kpi.value",
+     "value": 34807.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w1",
+     "slot": "chart.annotation",
+     "value": 34807.0,
+     "text_template": "Total: {v} units",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w5",
+     "slot": "table.cell:5:0",
+     "value": 34807.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "metric_id": "defects",
+   "reps": [
+    {
+     "widget_id": "w5",
+     "slot": "table.cell:5:1",
+     "value": 1289.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w3",
+     "slot": "chart.annotation",
+     "value": 1289.0,
+     "text_template": "Period total: {v} units",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w6",
+     "slot": "kpi.value",
+     "value": 1289.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

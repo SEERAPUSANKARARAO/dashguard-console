@@ -1,0 +1,235 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261264",
+ "seed": 20261264,
+ "domain": "manufacturing",
+ "title": "Shop Floor Dashboard",
+ "subtitle": "Westfield Works | 28 Jan - 03 Feb 2026 | Updated 03 Feb 2026 20:45",
+ "theme": {
+  "name": "light",
+  "font_scale": 0.95,
+  "style_seed": 3266
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 2,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "production",
+   "name": "Total production",
+   "unit": "units",
+   "value": 60661.0
+  },
+  {
+   "id": "scrap",
+   "name": "Scrap units",
+   "unit": "units",
+   "value": 2218.0
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Output per line",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 3
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "production",
+    "content_also_in": [
+     "w2",
+     "w3"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Line A",
+    "Line D",
+    "Line E",
+    "Line G"
+   ],
+   "drawn_values": [
+    26399.0,
+    16847.0,
+    12733.0,
+    4682.0
+   ],
+   "printed_labels": [
+    "26,399",
+    "16,847",
+    "12,733",
+    "4,682"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Output (units)",
+   "unit": "units",
+   "y_max": 30000.0,
+   "y_ticks": [
+    0.0,
+    5000.0,
+    10000.0,
+    15000.0,
+    20000.0,
+    25000.0,
+    30000.0
+   ],
+   "horizontal": false,
+   "metric_id": "production",
+   "annotation_text": "Total: 60,661 units",
+   "color_key": "s1"
+  },
+  {
+   "id": "w2",
+   "title": "Total production",
+   "grid": {
+    "row": 0,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "production",
+   "value": 60661.0,
+   "unit": "units",
+   "printed_text": "60,661",
+   "caption": "Period total",
+   "delta_text": "-0.5% vs prior day"
+  },
+  {
+   "id": "w3",
+   "title": "Output and scrap by department",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum"
+    ],
+    "col_decimals": [
+     0,
+     0
+    ],
+    "metric_ids": [
+     "production",
+     "scrap"
+    ],
+    "content_also_in": [
+     "w1",
+     "w2"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Output (units)",
+    "Scrap (units)"
+   ],
+   "row_labels": [
+    "Welding",
+    "Assembly",
+    "Packaging",
+    "Molding",
+    "Finishing",
+    "Total"
+   ],
+   "cells": [
+    [
+     "21,949",
+     "888"
+    ],
+    [
+     "12,526",
+     "474"
+    ],
+    [
+     "10,855",
+     "424"
+    ],
+    [
+     "8,491",
+     "237"
+    ],
+    [
+     "6,840",
+     "195"
+    ],
+    [
+     "60,661",
+     "2,218"
+    ]
+   ],
+   "cell_values": [
+    [
+     21949.0,
+     888.0
+    ],
+    [
+     12526.0,
+     474.0
+    ],
+    [
+     10855.0,
+     424.0
+    ],
+    [
+     8491.0,
+     237.0
+    ],
+    [
+     6840.0,
+     195.0
+    ],
+    [
+     60661.0,
+     2218.0
+    ]
+   ],
+   "total_row": true
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "production",
+   "reps": [
+    {
+     "widget_id": "w2",
+     "slot": "kpi.value",
+     "value": 60661.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w3",
+     "slot": "table.cell:5:0",
+     "value": 60661.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w1",
+     "slot": "chart.annotation",
+     "value": 60661.0,
+     "text_template": "Total: {v} units",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

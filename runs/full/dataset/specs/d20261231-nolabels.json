@@ -1,0 +1,601 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261231-nolabels",
+ "seed": 20261231,
+ "domain": "manufacturing",
+ "title": "Plant Operations Overview",
+ "subtitle": "Harbor Foundry | W37-W47 2026 | Updated 21 Nov 2026 11:35",
+ "theme": {
+  "name": "contrast",
+  "font_scale": 1.0,
+  "style_seed": 520
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "units_produced",
+   "name": "Units produced",
+   "unit": "units",
+   "value": 46826.0
+  },
+  {
+   "id": "defects",
+   "name": "Defective units",
+   "unit": "units",
+   "value": 1177.0
+  },
+  {
+   "id": "cycle_time",
+   "name": "Avg cycle time",
+   "unit": "s",
+   "value": 72.4
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Machine OEE alerts",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "oee_status",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Press 1",
+     "value": 83.1,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Lathe 2",
+     "value": 53.1,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Mill 1",
+     "value": 71.2,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Welder 1",
+     "value": 51.9,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    }
+   ],
+   "rule_text": "green OK > 75% | amber WARN 65-75% | red ALERT < 65%"
+  },
+  {
+   "id": "w2",
+   "title": "Units produced",
+   "grid": {
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "units_produced",
+   "value": 46826.0,
+   "unit": "units",
+   "printed_text": "46,826",
+   "caption": "Period total",
+   "delta_text": "+8.9% vs prior week"
+  },
+  {
+   "id": "w3",
+   "title": "Defective units",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "defects",
+   "value": 1177.0,
+   "unit": "units",
+   "printed_text": "1,177",
+   "caption": "Period total",
+   "delta_text": "-5.2% vs prior week"
+  },
+  {
+   "id": "w4",
+   "title": "Avg cycle time",
+   "grid": {
+    "row": 0,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 1
+   },
+   "kind": "kpi",
+   "metric_id": "cycle_time",
+   "value": 72.4,
+   "unit": "s",
+   "printed_text": "72.4",
+   "caption": "Period average",
+   "delta_text": "+5.9% vs prior week"
+  },
+  {
+   "id": "w5",
+   "title": "Product family summary",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100",
+     "sum"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "metric_ids": [
+     "units_produced",
+     "defects"
+    ],
+    "content_also_in": [
+     "w2",
+     "w3",
+     "w6",
+     "w7",
+     "w8"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Produced (units)",
+    "Defects (units)",
+    "Defect rate (%)",
+    "Headcount"
+   ],
+   "row_labels": [
+    "Housings",
+    "Valves",
+    "Shafts",
+    "Fasteners",
+    "Connectors",
+    "Total"
+   ],
+   "cells": [
+    [
+     "13,743",
+     "380",
+     "2.8",
+     "79"
+    ],
+    [
+     "9,954",
+     "181",
+     "1.8",
+     "72"
+    ],
+    [
+     "8,910",
+     "204",
+     "2.3",
+     "107"
+    ],
+    [
+     "8,141",
+     "282",
+     "3.5",
+     "142"
+    ],
+    [
+     "6,078",
+     "130",
+     "2.1",
+     "50"
+    ],
+    [
+     "46,826",
+     "1,177",
+     "2.5",
+     "450"
+    ]
+   ],
+   "cell_values": [
+    [
+     13743.0,
+     380.0,
+     2.8,
+     79.0
+    ],
+    [
+     9954.0,
+     181.0,
+     1.8,
+     72.0
+    ],
+    [
+     8910.0,
+     204.0,
+     2.3,
+     107.0
+    ],
+    [
+     8141.0,
+     282.0,
+     3.5,
+     142.0
+    ],
+    [
+     6078.0,
+     130.0,
+     2.1,
+     50.0
+    ],
+    [
+     46826.0,
+     1177.0,
+     2.5,
+     450.0
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w6",
+   "title": "Defects split by line",
+   "grid": {
+    "row": 1,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "defects",
+    "content_also_in": [
+     "w3",
+     "w5",
+     "w7"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Line A",
+    "Line B",
+    "Line D",
+    "Line E",
+    "Line G",
+    "Line H"
+   ],
+   "drawn_values": [
+    178.0,
+    88.0,
+    229.0,
+    134.0,
+    107.0,
+    441.0
+   ],
+   "printed_labels": [
+    "178",
+    "88",
+    "229",
+    "134",
+    "107",
+    "441"
+   ],
+   "show_value_labels": false,
+   "label_decimals": 0,
+   "y_label": "Defects (units)",
+   "unit": "units",
+   "y_max": 500.0,
+   "y_ticks": [
+    0.0,
+    100.0,
+    200.0,
+    300.0,
+    400.0,
+    500.0
+   ],
+   "horizontal": false,
+   "metric_id": "defects",
+   "annotation_text": null,
+   "color_key": "s3"
+  },
+  {
+   "id": "w7",
+   "title": "Weekly defects by hall",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "defects",
+    "content_also_in": [
+     "w3",
+     "w5",
+     "w6"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "W37",
+    "W38",
+    "W39",
+    "W40",
+    "W41",
+    "W42",
+    "W43",
+    "W44",
+    "W45",
+    "W46",
+    "W47"
+   ],
+   "series": [
+    {
+     "name": "North hall",
+     "color_key": "s4",
+     "drawn_values": [
+      28.0,
+      25.0,
+      28.0,
+      32.0,
+      29.0,
+      30.0,
+      34.0,
+      28.0,
+      34.0,
+      35.0,
+      31.0
+     ]
+    },
+    {
+     "name": "South hall",
+     "color_key": "s1",
+     "drawn_values": [
+      28.0,
+      27.0,
+      29.0,
+      32.0,
+      33.0,
+      35.0,
+      42.0,
+      36.0,
+      42.0,
+      45.0,
+      44.0
+     ]
+    },
+    {
+     "name": "East hall",
+     "color_key": "s2",
+     "drawn_values": [
+      22.0,
+      19.0,
+      19.0,
+      24.0,
+      22.0,
+      22.0,
+      26.0,
+      24.0,
+      26.0,
+      27.0,
+      26.0
+     ]
+    },
+    {
+     "name": "West hall",
+     "color_key": "s3",
+     "drawn_values": [
+      15.0,
+      15.0,
+      14.0,
+      19.0,
+      16.0,
+      16.0,
+      20.0,
+      18.0,
+      18.0,
+      22.0,
+      20.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "North hall",
+     "color_key": "s4"
+    },
+    {
+     "name": "South hall",
+     "color_key": "s1"
+    },
+    {
+     "name": "East hall",
+     "color_key": "s2"
+    },
+    {
+     "name": "West hall",
+     "color_key": "s3"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Defects (units)",
+   "unit": "units",
+   "y_min": 0.0,
+   "y_max": 50.0,
+   "y_ticks": [
+    0.0,
+    10.0,
+    20.0,
+    30.0,
+    40.0,
+    50.0
+   ],
+   "annotation_text": "Total: 1,177 units",
+   "metric_id": "defects"
+  },
+  {
+   "id": "w8",
+   "title": "Production by machine",
+   "grid": {
+    "row": 2,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "units_produced",
+    "content_also_in": [
+     "w2",
+     "w5"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Press 1",
+    "Press 2",
+    "Mill 1",
+    "Mill 2",
+    "Welder 1",
+    "Welder 2"
+   ],
+   "drawn_values": [
+    7463.0,
+    4302.0,
+    12587.0,
+    6538.0,
+    5142.0,
+    10794.0
+   ],
+   "printed_labels": [
+    "7,463",
+    "4,302",
+    "12,587",
+    "6,538",
+    "5,142",
+    "10,794"
+   ],
+   "show_value_labels": false,
+   "label_decimals": 0,
+   "y_label": "Production (units)",
+   "unit": "units",
+   "y_max": 15000.0,
+   "y_ticks": [
+    0.0,
+    5000.0,
+    10000.0,
+    15000.0
+   ],
+   "horizontal": false,
+   "metric_id": "units_produced",
+   "annotation_text": "Period total: 46,826 units",
+   "color_key": "s2"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "units_produced",
+   "reps": [
+    {
+     "widget_id": "w2",
+     "slot": "kpi.value",
+     "value": 46826.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w8",
+     "slot": "chart.annotation",
+     "value": 46826.0,
+     "text_template": "Period total: {v} units",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w5",
+     "slot": "table.cell:5:0",
+     "value": 46826.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "metric_id": "defects",
+   "reps": [
+    {
+     "widget_id": "w5",
+     "slot": "table.cell:5:1",
+     "value": 1177.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w7",
+     "slot": "chart.annotation",
+     "value": 1177.0,
+     "text_template": "Total: {v} units",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w3",
+     "slot": "kpi.value",
+     "value": 1177.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

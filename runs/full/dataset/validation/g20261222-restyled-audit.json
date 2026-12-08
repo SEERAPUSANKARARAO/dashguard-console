@@ -1,0 +1,66 @@
+{
+  "task_id": "g20261222-restyled-audit",
+  "passed": true,
+  "checks": [
+    {
+      "name": "spec_valid",
+      "passed": true,
+      "severity": "error",
+      "detail": "spec = clean + declared label_geometry_mismatch (3 violations, all of that kind)"
+    },
+    {
+      "name": "image_integrity",
+      "passed": true,
+      "severity": "error",
+      "detail": "sha256, pixel hash, size and content ok"
+    },
+    {
+      "name": "layout_legibility",
+      "passed": true,
+      "severity": "error",
+      "detail": "85 text items: inside canvas and panels, no overlaps, height >= 8 px, ink present, contrast >= 3:1"
+    },
+    {
+      "name": "text_layer_rederivation",
+      "passed": true,
+      "severity": "error",
+      "detail": "no value_mismatch/blank_panel found in the artifacts, as the answer implies"
+    },
+    {
+      "name": "pixel_rederivation",
+      "passed": true,
+      "severity": "error",
+      "detail": "re-derived label_geometry_mismatch on 'Output by product family': bar 'Brackets': printed 21920 but drawn height reads 31237 (44 px, 23% of the labelled axis); spec geometry (bar heights, light states, legend and line colours, line points) matches the pixels"
+    },
+    {
+      "name": "evidence_sufficiency",
+      "passed": true,
+      "severity": "error",
+      "detail": "label/bar gap 44 px (23% of the axis)"
+    },
+    {
+      "name": "answer_format",
+      "passed": true,
+      "severity": "error",
+      "detail": "answer of kind audit is well-formed and consistent with the fault record"
+    },
+    {
+      "name": "blind_safety",
+      "passed": true,
+      "severity": "error",
+      "detail": "blind item shows only question, options and answer kind; no fault names, answer, metadata or variant words in them"
+    },
+    {
+      "name": "meta_consistency",
+      "passed": true,
+      "severity": "warn",
+      "detail": "meta axes, bars, lights, swatches and end-label colours match the pixels"
+    },
+    {
+      "name": "visual_dependence",
+      "passed": true,
+      "severity": "warn",
+      "detail": "bar labels are consistent with all printed totals: only the bar height reveals the defect"
+    }
+  ]
+}

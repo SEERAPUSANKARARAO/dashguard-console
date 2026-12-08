@@ -1,0 +1,537 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261255-legend_swap",
+ "seed": 20261255,
+ "domain": "manufacturing",
+ "title": "Factory Control Room",
+ "subtitle": "Summit Plant | Oct 2025 - Jul 2026 | Updated 10 Jul 2026 16:50",
+ "theme": {
+  "name": "contrast",
+  "font_scale": 1.05,
+  "style_seed": 2418
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "production",
+   "name": "Total production",
+   "unit": "units",
+   "value": 28556.0
+  },
+  {
+   "id": "scrap",
+   "name": "Scrap units",
+   "unit": "units",
+   "value": 1222.0
+  },
+  {
+   "id": "energy_unit",
+   "name": "Energy per unit",
+   "unit": "kWh",
+   "value": 3.49
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Total production",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "production",
+   "value": 28556.0,
+   "unit": "units",
+   "printed_text": "28,556",
+   "caption": "Period total",
+   "delta_text": "+0.8% vs prior month"
+  },
+  {
+   "id": "w2",
+   "title": "Department downtime monitor",
+   "grid": {
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "downtime_share",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Stamping",
+     "value": 8.0,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 10.0,
+     "higher_is_worse": true,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Assembly",
+     "value": 3.6,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 10.0,
+     "higher_is_worse": true,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Packaging",
+     "value": 13.6,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 10.0,
+     "higher_is_worse": true,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Finishing",
+     "value": 2.0,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 10.0,
+     "higher_is_worse": true,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    }
+   ],
+   "rule_text": "green OK < 6% | amber WARN 6-10% | red ALERT > 10%"
+  },
+  {
+   "id": "w3",
+   "title": "Output and scrap per product family",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100",
+     "sum"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "metric_ids": [
+     "production",
+     "scrap"
+    ],
+    "content_also_in": [
+     "w1",
+     "w4",
+     "w5",
+     "w7"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Output (units)",
+    "Scrap (units)",
+    "Scrap rate (%)",
+    "Headcount"
+   ],
+   "row_labels": [
+    "Brackets",
+    "Housings",
+    "Pumps",
+    "Shafts",
+    "Connectors",
+    "Total"
+   ],
+   "cells": [
+    [
+     "7,669",
+     "436",
+     "5.7",
+     "128"
+    ],
+    [
+     "7,082",
+     "191",
+     "2.7",
+     "219"
+    ],
+    [
+     "5,190",
+     "220",
+     "4.2",
+     "133"
+    ],
+    [
+     "4,543",
+     "222",
+     "4.9",
+     "111"
+    ],
+    [
+     "4,072",
+     "153",
+     "3.8",
+     "169"
+    ],
+    [
+     "28,556",
+     "1,222",
+     "4.3",
+     "760"
+    ]
+   ],
+   "cell_values": [
+    [
+     7669.0,
+     436.0,
+     5.7,
+     128.0
+    ],
+    [
+     7082.0,
+     191.0,
+     2.7,
+     219.0
+    ],
+    [
+     5190.0,
+     220.0,
+     4.2,
+     133.0
+    ],
+    [
+     4543.0,
+     222.0,
+     4.9,
+     111.0
+    ],
+    [
+     4072.0,
+     153.0,
+     3.8,
+     169.0
+    ],
+    [
+     28556.0,
+     1222.0,
+     4.3,
+     760.0
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w4",
+   "title": "Scrap units",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "scrap",
+   "value": 1222.0,
+   "unit": "units",
+   "printed_text": "1,222",
+   "caption": "Period total",
+   "delta_text": "-3.4% vs prior month"
+  },
+  {
+   "id": "w5",
+   "title": "Scrap trend by shift",
+   "grid": {
+    "row": 1,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 3
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "scrap",
+    "content_also_in": [
+     "w3",
+     "w4"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "Oct",
+    "Nov",
+    "Dec",
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul"
+   ],
+   "series": [
+    {
+     "name": "Day shift",
+     "color_key": "s2",
+     "drawn_values": [
+      28.0,
+      35.0,
+      36.0,
+      43.0,
+      48.0,
+      50.0,
+      60.0,
+      62.0,
+      68.0,
+      79.0
+     ]
+    },
+    {
+     "name": "Evening shift",
+     "color_key": "s1",
+     "drawn_values": [
+      27.0,
+      33.0,
+      32.0,
+      36.0,
+      42.0,
+      38.0,
+      45.0,
+      46.0,
+      45.0,
+      55.0
+     ]
+    },
+    {
+     "name": "Night shift",
+     "color_key": "s4",
+     "drawn_values": [
+      16.0,
+      19.0,
+      18.0,
+      19.0,
+      21.0,
+      19.0,
+      22.0,
+      22.0,
+      21.0,
+      24.0
+     ]
+    },
+    {
+     "name": "Weekend shift",
+     "color_key": "s3",
+     "drawn_values": [
+      9.0,
+      10.0,
+      10.0,
+      11.0,
+      12.0,
+      11.0,
+      12.0,
+      12.0,
+      12.0,
+      14.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "Day shift",
+     "color_key": "s2"
+    },
+    {
+     "name": "Evening shift",
+     "color_key": "s3"
+    },
+    {
+     "name": "Night shift",
+     "color_key": "s4"
+    },
+    {
+     "name": "Weekend shift",
+     "color_key": "s1"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Scrap (units)",
+   "unit": "units",
+   "y_min": 0.0,
+   "y_max": 100.0,
+   "y_ticks": [
+    0.0,
+    20.0,
+    40.0,
+    60.0,
+    80.0,
+    100.0
+   ],
+   "annotation_text": "Period total: 1,222 units",
+   "metric_id": "scrap"
+  },
+  {
+   "id": "w6",
+   "title": "Energy per unit",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 2
+   },
+   "kind": "kpi",
+   "metric_id": "energy_unit",
+   "value": 3.49,
+   "unit": "kWh",
+   "printed_text": "3.49",
+   "caption": "Period average",
+   "delta_text": "-5.1% vs prior month"
+  },
+  {
+   "id": "w7",
+   "title": "Output by department",
+   "grid": {
+    "row": 2,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 3
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "production",
+    "content_also_in": [
+     "w1",
+     "w3"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Stamping",
+    "Welding",
+    "Assembly",
+    "Painting",
+    "Packaging",
+    "Machining",
+    "Finishing"
+   ],
+   "drawn_values": [
+    3160.0,
+    3454.0,
+    6571.0,
+    2567.0,
+    2242.0,
+    5425.0,
+    5137.0
+   ],
+   "printed_labels": [
+    "3,160",
+    "3,454",
+    "6,571",
+    "2,567",
+    "2,242",
+    "5,425",
+    "5,137"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Output (units)",
+   "unit": "units",
+   "y_max": 8000.0,
+   "y_ticks": [
+    0.0,
+    2000.0,
+    4000.0,
+    6000.0,
+    8000.0
+   ],
+   "horizontal": false,
+   "metric_id": "production",
+   "annotation_text": "Period total: 28,556 units",
+   "color_key": "s2"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "production",
+   "reps": [
+    {
+     "widget_id": "w7",
+     "slot": "chart.annotation",
+     "value": 28556.0,
+     "text_template": "Period total: {v} units",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w1",
+     "slot": "kpi.value",
+     "value": 28556.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w3",
+     "slot": "table.cell:5:0",
+     "value": 28556.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "metric_id": "scrap",
+   "reps": [
+    {
+     "widget_id": "w4",
+     "slot": "kpi.value",
+     "value": 1222.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w5",
+     "slot": "chart.annotation",
+     "value": 1222.0,
+     "text_template": "Period total: {v} units",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w3",
+     "slot": "table.cell:5:1",
+     "value": 1222.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

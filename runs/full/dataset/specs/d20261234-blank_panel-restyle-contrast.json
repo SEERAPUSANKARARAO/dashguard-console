@@ -1,0 +1,410 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261234-blank_panel-restyle-contrast",
+ "seed": 20261234,
+ "domain": "manufacturing",
+ "title": "Shop Floor Dashboard",
+ "subtitle": "Westfield Works | Nov 2025 - Jul 2026 | Updated 29 Jul 2026 14:05",
+ "theme": {
+  "name": "contrast",
+  "font_scale": 1.05,
+  "style_seed": 3957
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 3,
+ "metrics": [
+  {
+   "id": "run_hours",
+   "name": "Machine run time",
+   "unit": "h",
+   "value": 18847.0
+  },
+  {
+   "id": "downtime_h",
+   "name": "Unplanned downtime",
+   "unit": "h",
+   "value": 986.0
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Department breakdown",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": true,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:0:1:100"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1
+    ],
+    "metric_ids": [
+     "run_hours",
+     "downtime_h"
+    ],
+    "content_also_in": [
+     "w3",
+     "w4",
+     "w5"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Downtime (h)",
+    "Run time (h)",
+    "Downtime rate (%)"
+   ],
+   "row_labels": [
+    "Welding",
+    "Assembly",
+    "Packaging",
+    "Machining",
+    "Molding",
+    "Total"
+   ],
+   "cells": [
+    [
+     "175",
+     "4,327",
+     "4.0"
+    ],
+    [
+     "365",
+     "5,143",
+     "7.1"
+    ],
+    [
+     "128",
+     "3,152",
+     "4.1"
+    ],
+    [
+     "103",
+     "1,496",
+     "6.9"
+    ],
+    [
+     "215",
+     "4,729",
+     "4.5"
+    ],
+    [
+     "986",
+     "18,847",
+     "5.2"
+    ]
+   ],
+   "cell_values": [
+    [
+     175.0,
+     4327.0,
+     4.0
+    ],
+    [
+     365.0,
+     5143.0,
+     7.1
+    ],
+    [
+     128.0,
+     3152.0,
+     4.1
+    ],
+    [
+     103.0,
+     1496.0,
+     6.9
+    ],
+    [
+     215.0,
+     4729.0,
+     4.5
+    ],
+    [
+     986.0,
+     18847.0,
+     5.2
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w2",
+   "title": "Line OEE alerts",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 2,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "oee_status",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Line A",
+     "value": 68.5,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Line B",
+     "value": 59.7,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Line C",
+     "value": 71.9,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Line E",
+     "value": 80.3,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Line G",
+     "value": 81.7,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    }
+   ],
+   "rule_text": "green OK > 75% | amber WARN 65-75% | red ALERT < 65%"
+  },
+  {
+   "id": "w3",
+   "title": "Monthly downtime by shift",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "downtime_h",
+    "content_also_in": [
+     "w1"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "Nov",
+    "Dec",
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul"
+   ],
+   "series": [
+    {
+     "name": "Evening shift",
+     "color_key": "s2",
+     "drawn_values": [
+      30.0,
+      37.0,
+      46.0,
+      52.0,
+      55.0,
+      66.0,
+      76.0,
+      87.0,
+      94.0
+     ]
+    },
+    {
+     "name": "Weekend shift",
+     "color_key": "s1",
+     "drawn_values": [
+      33.0,
+      37.0,
+      43.0,
+      45.0,
+      49.0,
+      50.0,
+      58.0,
+      62.0,
+      66.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "Evening shift",
+     "color_key": "s2"
+    },
+    {
+     "name": "Weekend shift",
+     "color_key": "s1"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Downtime (h)",
+   "unit": "h",
+   "y_min": 0.0,
+   "y_max": 120.0,
+   "y_ticks": [
+    0.0,
+    20.0,
+    40.0,
+    60.0,
+    80.0,
+    100.0,
+    120.0
+   ],
+   "annotation_text": null,
+   "metric_id": "downtime_h"
+  },
+  {
+   "id": "w4",
+   "title": "Machine run time",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "run_hours",
+   "value": 18847.0,
+   "unit": "h",
+   "printed_text": "18,847",
+   "caption": "Period total",
+   "delta_text": "-7.6% vs prior month"
+  },
+  {
+   "id": "w5",
+   "title": "Run time split by machine",
+   "grid": {
+    "row": 2,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "run_hours",
+    "content_also_in": [
+     "w1",
+     "w4"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Press 2",
+    "Lathe 2",
+    "Mill 1",
+    "Mill 2",
+    "Welder 2"
+   ],
+   "drawn_values": [
+    4723.0,
+    2710.0,
+    2164.0,
+    5378.0,
+    3872.0
+   ],
+   "printed_labels": [
+    "4,723",
+    "2,710",
+    "2,164",
+    "5,378",
+    "3,872"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Run time (h)",
+   "unit": "h",
+   "y_max": 6000.0,
+   "y_ticks": [
+    0.0,
+    1000.0,
+    2000.0,
+    3000.0,
+    4000.0,
+    5000.0,
+    6000.0
+   ],
+   "horizontal": false,
+   "metric_id": "run_hours",
+   "annotation_text": "Period total: 18,847 h",
+   "color_key": "s1"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "run_hours",
+   "reps": [
+    {
+     "widget_id": "w4",
+     "slot": "kpi.value",
+     "value": 18847.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w5",
+     "slot": "chart.annotation",
+     "value": 18847.0,
+     "text_template": "Period total: {v} h",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w1",
+     "slot": "table.cell:5:1",
+     "value": 18847.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

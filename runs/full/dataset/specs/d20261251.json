@@ -1,0 +1,593 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261251",
+ "seed": 20261251,
+ "domain": "logistics",
+ "title": "Logistics Control Tower",
+ "subtitle": "Eastern Corridor | 29 Aug - 08 Sep 2026 | Updated 08 Sep 2026 05:55",
+ "theme": {
+  "name": "contrast",
+  "font_scale": 0.95,
+  "style_seed": 9952
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "shipments",
+   "name": "Total shipments",
+   "unit": "shipments",
+   "value": 14017.0
+  },
+  {
+   "id": "delayed",
+   "name": "Delayed shipments",
+   "unit": "shipments",
+   "value": 1614.0
+  },
+  {
+   "id": "backlog",
+   "name": "Orders in backlog",
+   "unit": "orders",
+   "value": 909.0
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Lane damage rate alerts",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "damage_status",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Chicago-Dallas",
+     "value": 1.7,
+     "unit": "%",
+     "threshold_warn": 1.0,
+     "threshold_alert": 2.0,
+     "higher_is_worse": true,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Seattle-Denver",
+     "value": 1.6,
+     "unit": "%",
+     "threshold_warn": 1.0,
+     "threshold_alert": 2.0,
+     "higher_is_worse": true,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Dallas-Phoenix",
+     "value": 3.5,
+     "unit": "%",
+     "threshold_warn": 1.0,
+     "threshold_alert": 2.0,
+     "higher_is_worse": true,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Memphis-Dallas",
+     "value": 0.5,
+     "unit": "%",
+     "threshold_warn": 1.0,
+     "threshold_alert": 2.0,
+     "higher_is_worse": true,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    }
+   ],
+   "rule_text": "green OK < 1% | amber WARN 1-2% | red ALERT > 2%"
+  },
+  {
+   "id": "w2",
+   "title": "Total shipments",
+   "grid": {
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "shipments",
+   "value": 14017.0,
+   "unit": "shipments",
+   "printed_text": "14,017",
+   "caption": "Period total",
+   "delta_text": "-7.3% vs prior day"
+  },
+  {
+   "id": "w3",
+   "title": "Delayed shipments",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "delayed",
+   "value": 1614.0,
+   "unit": "shipments",
+   "printed_text": "1,614",
+   "caption": "Period total",
+   "delta_text": "+1.4% vs prior day"
+  },
+  {
+   "id": "w4",
+   "title": "Orders in backlog",
+   "grid": {
+    "row": 0,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "backlog",
+   "value": 909.0,
+   "unit": "orders",
+   "printed_text": "909",
+   "caption": "Latest reading",
+   "delta_text": "+4.3% vs prior day"
+  },
+  {
+   "id": "w5",
+   "title": "Shipments split by warehouse",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "shipments",
+    "content_also_in": [
+     "w2",
+     "w8"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Memphis Hub",
+    "Dallas DC",
+    "Chicago Hub",
+    "Atlanta DC",
+    "Denver DC",
+    "Phoenix DC",
+    "Seattle DC",
+    "Newark Hub"
+   ],
+   "drawn_values": [
+    575.0,
+    851.0,
+    2106.0,
+    3096.0,
+    1936.0,
+    2651.0,
+    1540.0,
+    1262.0
+   ],
+   "printed_labels": [
+    "575",
+    "851",
+    "2,106",
+    "3,096",
+    "1,936",
+    "2,651",
+    "1,540",
+    "1,262"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Shipments",
+   "unit": "shipments",
+   "y_max": 4000.0,
+   "y_ticks": [
+    0.0,
+    1000.0,
+    2000.0,
+    3000.0,
+    4000.0
+   ],
+   "horizontal": false,
+   "metric_id": "shipments",
+   "annotation_text": "Total: 14,017 shipments",
+   "color_key": "s3"
+  },
+  {
+   "id": "w6",
+   "title": "Daily delays by service level",
+   "grid": {
+    "row": 1,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "delayed",
+    "content_also_in": [
+     "w3",
+     "w7",
+     "w8"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "29 Aug",
+    "30 Aug",
+    "31 Aug",
+    "01 Sep",
+    "02 Sep",
+    "03 Sep",
+    "04 Sep",
+    "05 Sep",
+    "06 Sep",
+    "07 Sep",
+    "08 Sep"
+   ],
+   "series": [
+    {
+     "name": "Standard",
+     "color_key": "s3",
+     "drawn_values": [
+      90.0,
+      95.0,
+      94.0,
+      85.0,
+      92.0,
+      80.0,
+      83.0,
+      90.0,
+      101.0,
+      97.0,
+      94.0
+     ]
+    },
+    {
+     "name": "Express",
+     "color_key": "s1",
+     "drawn_values": [
+      40.0,
+      43.0,
+      39.0,
+      40.0,
+      34.0,
+      40.0,
+      38.0,
+      40.0,
+      42.0,
+      36.0,
+      40.0
+     ]
+    },
+    {
+     "name": "Same-day",
+     "color_key": "s2",
+     "drawn_values": [
+      17.0,
+      18.0,
+      17.0,
+      15.0,
+      17.0,
+      16.0,
+      16.0,
+      17.0,
+      16.0,
+      17.0,
+      15.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "Standard",
+     "color_key": "s3"
+    },
+    {
+     "name": "Express",
+     "color_key": "s1"
+    },
+    {
+     "name": "Same-day",
+     "color_key": "s2"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Delays (shipments)",
+   "unit": "shipments",
+   "y_min": 0.0,
+   "y_max": 120.0,
+   "y_ticks": [
+    0.0,
+    20.0,
+    40.0,
+    60.0,
+    80.0,
+    100.0,
+    120.0
+   ],
+   "annotation_text": "Total: 1,614 shipments",
+   "metric_id": "delayed"
+  },
+  {
+   "id": "w7",
+   "title": "Delays per carrier",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "delayed",
+    "content_also_in": [
+     "w3",
+     "w6",
+     "w8"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Apex Freight",
+    "BlueLine",
+    "Cargo One",
+    "Delta Haul",
+    "Eagle Express",
+    "Falcon Cargo",
+    "Globe Ship",
+    "Harbor Lines"
+   ],
+   "drawn_values": [
+    225.0,
+    92.0,
+    274.0,
+    288.0,
+    124.0,
+    187.0,
+    315.0,
+    109.0
+   ],
+   "printed_labels": [
+    "225",
+    "92",
+    "274",
+    "288",
+    "124",
+    "187",
+    "315",
+    "109"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Delays (shipments)",
+   "unit": "shipments",
+   "y_max": 400.0,
+   "y_ticks": [
+    0.0,
+    100.0,
+    200.0,
+    300.0,
+    400.0
+   ],
+   "horizontal": false,
+   "metric_id": "delayed",
+   "annotation_text": null,
+   "color_key": "s2"
+  },
+  {
+   "id": "w8",
+   "title": "Lane breakdown",
+   "grid": {
+    "row": 2,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100",
+     "sum"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "metric_ids": [
+     "shipments",
+     "delayed"
+    ],
+    "content_also_in": [
+     "w2",
+     "w3",
+     "w5",
+     "w6",
+     "w7"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Shipments",
+    "Delayed",
+    "Delay rate (%)",
+    "Dock appointments"
+   ],
+   "row_labels": [
+    "Chicago-Dallas",
+    "Seattle-Denver",
+    "Memphis-Atlanta",
+    "Newark-Chicago",
+    "Memphis-Dallas",
+    "Total"
+   ],
+   "cells": [
+    [
+     "2,304",
+     "222",
+     "9.6",
+     "270"
+    ],
+    [
+     "3,950",
+     "476",
+     "12.1",
+     "369"
+    ],
+    [
+     "2,776",
+     "236",
+     "8.5",
+     "359"
+    ],
+    [
+     "1,422",
+     "240",
+     "16.9",
+     "280"
+    ],
+    [
+     "3,565",
+     "440",
+     "12.3",
+     "152"
+    ],
+    [
+     "14,017",
+     "1,614",
+     "11.5",
+     "1,430"
+    ]
+   ],
+   "cell_values": [
+    [
+     2304.0,
+     222.0,
+     9.6,
+     270.0
+    ],
+    [
+     3950.0,
+     476.0,
+     12.1,
+     369.0
+    ],
+    [
+     2776.0,
+     236.0,
+     8.5,
+     359.0
+    ],
+    [
+     1422.0,
+     240.0,
+     16.9,
+     280.0
+    ],
+    [
+     3565.0,
+     440.0,
+     12.3,
+     152.0
+    ],
+    [
+     14017.0,
+     1614.0,
+     11.5,
+     1430.0
+    ]
+   ],
+   "total_row": true
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "shipments",
+   "reps": [
+    {
+     "widget_id": "w2",
+     "slot": "kpi.value",
+     "value": 14017.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w5",
+     "slot": "chart.annotation",
+     "value": 14017.0,
+     "text_template": "Total: {v} shipments",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w8",
+     "slot": "table.cell:5:0",
+     "value": 14017.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "metric_id": "delayed",
+   "reps": [
+    {
+     "widget_id": "w8",
+     "slot": "table.cell:5:1",
+     "value": 1614.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w6",
+     "slot": "chart.annotation",
+     "value": 1614.0,
+     "text_template": "Total: {v} shipments",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w3",
+     "slot": "kpi.value",
+     "value": 1614.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

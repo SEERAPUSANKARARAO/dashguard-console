@@ -1,0 +1,412 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261211-value_mismatch",
+ "seed": 20261211,
+ "domain": "retail",
+ "title": "Merchandising Dashboard",
+ "subtitle": "Central Region | Jan 2026 - Sep 2026 | Updated 19 Sep 2026 08:30",
+ "theme": {
+  "name": "contrast",
+  "font_scale": 1.05,
+  "style_seed": 6291
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 3,
+ "metrics": [
+  {
+   "id": "net_sales",
+   "name": "Net sales",
+   "unit": "USD",
+   "value": 143134.0
+  },
+  {
+   "id": "markdown_sales",
+   "name": "Markdown sales",
+   "unit": "USD",
+   "value": 21148.0
+  },
+  {
+   "id": "promos",
+   "name": "Active promotions",
+   "unit": "promos",
+   "value": 16.0
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Net sales",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "net_sales",
+   "value": 143134.0,
+   "unit": "USD",
+   "printed_text": "143,134",
+   "caption": "Period total",
+   "delta_text": "+3.7% vs prior month"
+  },
+  {
+   "id": "w2",
+   "title": "Net sales split by region",
+   "grid": {
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "net_sales",
+    "content_also_in": [
+     "w1",
+     "w4"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "South",
+    "West",
+    "Central",
+    "Coastal",
+    "Metro"
+   ],
+   "drawn_values": [
+    22104.0,
+    58910.0,
+    29814.0,
+    18090.0,
+    14216.0
+   ],
+   "printed_labels": [
+    "22,104",
+    "58,910",
+    "29,814",
+    "18,090",
+    "14,216"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Net sales (USD)",
+   "unit": "USD",
+   "y_max": 80000.0,
+   "y_ticks": [
+    0.0,
+    20000.0,
+    40000.0,
+    60000.0,
+    80000.0
+   ],
+   "horizontal": false,
+   "metric_id": "net_sales",
+   "annotation_text": "Total: 190,956 USD",
+   "color_key": "s2"
+  },
+  {
+   "id": "w3",
+   "title": "Active promotions",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "promos",
+   "value": 16.0,
+   "unit": "promos",
+   "printed_text": "16",
+   "caption": "Latest reading",
+   "delta_text": "+0.5% vs prior month"
+  },
+  {
+   "id": "w4",
+   "title": "Net sales and markdowns per category",
+   "grid": {
+    "row": 1,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1
+    ],
+    "metric_ids": [
+     "net_sales",
+     "markdown_sales"
+    ],
+    "content_also_in": [
+     "w1",
+     "w2",
+     "w6"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Net sales (USD)",
+    "Markdowns (USD)",
+    "Markdown share (%)"
+   ],
+   "row_labels": [
+    "Grocery",
+    "Apparel",
+    "Home & Garden",
+    "Beauty",
+    "Total"
+   ],
+   "cells": [
+    [
+     "40,387",
+     "3,850",
+     "9.5"
+    ],
+    [
+     "53,948",
+     "8,441",
+     "15.6"
+    ],
+    [
+     "30,888",
+     "5,921",
+     "19.2"
+    ],
+    [
+     "17,911",
+     "2,936",
+     "16.4"
+    ],
+    [
+     "143,134",
+     "21,148",
+     "14.8"
+    ]
+   ],
+   "cell_values": [
+    [
+     40387.0,
+     3850.0,
+     9.5
+    ],
+    [
+     53948.0,
+     8441.0,
+     15.6
+    ],
+    [
+     30888.0,
+     5921.0,
+     19.2
+    ],
+    [
+     17911.0,
+     2936.0,
+     16.4
+    ],
+    [
+     143134.0,
+     21148.0,
+     14.8
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w5",
+   "title": "Store return rate status",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "return_rate",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Downtown",
+     "value": 13.0,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 9.0,
+     "higher_is_worse": true,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Airport",
+     "value": 6.3,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 9.0,
+     "higher_is_worse": true,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Harbor Mall",
+     "value": 6.9,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 9.0,
+     "higher_is_worse": true,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Old Town",
+     "value": 1.8,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 9.0,
+     "higher_is_worse": true,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    }
+   ],
+   "rule_text": "green OK < 6% | amber WARN 6-9% | red ALERT > 9%"
+  },
+  {
+   "id": "w6",
+   "title": "Markdowns trend by daypart",
+   "grid": {
+    "row": 2,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "markdown_sales",
+    "content_also_in": [
+     "w4"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep"
+   ],
+   "series": [
+    {
+     "name": "Morning",
+     "color_key": "s1",
+     "drawn_values": [
+      852.0,
+      886.0,
+      870.0,
+      1029.0,
+      1048.0,
+      969.0,
+      1147.0,
+      1206.0,
+      1278.0
+     ]
+    },
+    {
+     "name": "Evening",
+     "color_key": "s2",
+     "drawn_values": [
+      1157.0,
+      1085.0,
+      1282.0,
+      1342.0,
+      1427.0,
+      1306.0,
+      1234.0,
+      1489.0,
+      1541.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "Morning",
+     "color_key": "s1"
+    },
+    {
+     "name": "Evening",
+     "color_key": "s2"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Markdowns (USD)",
+   "unit": "USD",
+   "y_min": 0.0,
+   "y_max": 2000.0,
+   "y_ticks": [
+    0.0,
+    500.0,
+    1000.0,
+    1500.0,
+    2000.0
+   ],
+   "annotation_text": null,
+   "metric_id": "markdown_sales"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "net_sales",
+   "reps": [
+    {
+     "widget_id": "w1",
+     "slot": "kpi.value",
+     "value": 143134.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w4",
+     "slot": "table.cell:4:0",
+     "value": 143134.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w2",
+     "slot": "chart.annotation",
+     "value": 190956.0,
+     "text_template": "Total: {v} USD",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+  "task_id": "g20261241-probe0-line_series_colour",
+  "passed": true,
+  "checks": [
+    {
+      "name": "spec_valid",
+      "passed": true,
+      "severity": "error",
+      "detail": "clean spec: 0 invariant violations"
+    },
+    {
+      "name": "image_integrity",
+      "passed": true,
+      "severity": "error",
+      "detail": "sha256, pixel hash, size and content ok"
+    },
+    {
+      "name": "layout_legibility",
+      "passed": true,
+      "severity": "error",
+      "detail": "94 text items: inside canvas and panels, no overlaps, height >= 8 px, ink present, contrast >= 3:1"
+    },
+    {
+      "name": "text_layer_rederivation",
+      "passed": true,
+      "severity": "error",
+      "detail": "n/a: probe 'line_series_colour' is derived from pixels (see pixel_rederivation)"
+    },
+    {
+      "name": "pixel_rederivation",
+      "passed": true,
+      "severity": "error",
+      "detail": "re-derived 'blue' vs answer 'blue'; end label ink (18, 69, 209) -> blue (distance 10); spec geometry (bar heights, light states, legend and line colours, line points) matches the pixels"
+    },
+    {
+      "name": "evidence_sufficiency",
+      "passed": true,
+      "severity": "error",
+      "detail": "margin 50 (min 0)"
+    },
+    {
+      "name": "answer_format",
+      "passed": true,
+      "severity": "error",
+      "detail": "answer of kind choice is well-formed and consistent with the fault record"
+    },
+    {
+      "name": "blind_safety",
+      "passed": true,
+      "severity": "error",
+      "detail": "blind item shows only question, options and answer kind; no fault names, answer, metadata or variant words in them"
+    },
+    {
+      "name": "meta_consistency",
+      "passed": true,
+      "severity": "warn",
+      "detail": "meta axes, bars, lights, swatches and end-label colours match the pixels"
+    },
+    {
+      "name": "visual_dependence",
+      "passed": true,
+      "severity": "warn",
+      "detail": "colour / status probe: no printed numbers can reveal it"
+    }
+  ]
+}

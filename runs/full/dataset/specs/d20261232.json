@@ -1,0 +1,602 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261232",
+ "seed": 20261232,
+ "domain": "retail",
+ "title": "Merchandising Dashboard",
+ "subtitle": "Capital District | 15 Feb - 25 Feb 2026 | Updated 25 Feb 2026 17:15",
+ "theme": {
+  "name": "light",
+  "font_scale": 0.95,
+  "style_seed": 7534
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "units_sold",
+   "name": "Units sold",
+   "unit": "units",
+   "value": 18885.0
+  },
+  {
+   "id": "returns",
+   "name": "Returned units",
+   "unit": "units",
+   "value": 1122.0
+  },
+  {
+   "id": "conversion",
+   "name": "Conversion rate",
+   "unit": "%",
+   "value": 2.3
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Conversion rate",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 1
+   },
+   "kind": "kpi",
+   "metric_id": "conversion",
+   "value": 2.3,
+   "unit": "%",
+   "printed_text": "2.3",
+   "caption": "Period average",
+   "delta_text": "+5.5% vs prior day"
+  },
+  {
+   "id": "w2",
+   "title": "Units sold",
+   "grid": {
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "units_sold",
+   "value": 18885.0,
+   "unit": "units",
+   "printed_text": "18,885",
+   "caption": "Period total",
+   "delta_text": "+6.5% vs prior day"
+  },
+  {
+   "id": "w3",
+   "title": "Returned units",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "returns",
+   "value": 1122.0,
+   "unit": "units",
+   "printed_text": "1,122",
+   "caption": "Period total",
+   "delta_text": "+8.1% vs prior day"
+  },
+  {
+   "id": "w4",
+   "title": "Region stock cover monitor",
+   "grid": {
+    "row": 0,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "stock_cover_status",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "West",
+     "value": 3.9,
+     "unit": "days",
+     "threshold_warn": 14.0,
+     "threshold_alert": 7.0,
+     "higher_is_worse": false,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Central",
+     "value": 23.7,
+     "unit": "days",
+     "threshold_warn": 14.0,
+     "threshold_alert": 7.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Metro",
+     "value": 28.9,
+     "unit": "days",
+     "threshold_warn": 14.0,
+     "threshold_alert": 7.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Highlands",
+     "value": 11.7,
+     "unit": "days",
+     "threshold_warn": 14.0,
+     "threshold_alert": 7.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    }
+   ],
+   "rule_text": "green OK > 14 days | amber WARN 7-14 days | red ALERT < 7 days"
+  },
+  {
+   "id": "w5",
+   "title": "Returns per region",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "returns",
+    "content_also_in": [
+     "w3",
+     "w6",
+     "w7"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "North",
+    "East",
+    "Central",
+    "Coastal",
+    "Metro",
+    "Highlands"
+   ],
+   "drawn_values": [
+    345.0,
+    74.0,
+    164.0,
+    188.0,
+    136.0,
+    215.0
+   ],
+   "printed_labels": [
+    "345",
+    "74",
+    "164",
+    "188",
+    "136",
+    "215"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Returns (units)",
+   "unit": "units",
+   "y_max": 400.0,
+   "y_ticks": [
+    0.0,
+    100.0,
+    200.0,
+    300.0,
+    400.0
+   ],
+   "horizontal": false,
+   "metric_id": "returns",
+   "annotation_text": null,
+   "color_key": "s2"
+  },
+  {
+   "id": "w6",
+   "title": "Units sold and returns by category",
+   "grid": {
+    "row": 1,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100",
+     "sum"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "metric_ids": [
+     "units_sold",
+     "returns"
+    ],
+    "content_also_in": [
+     "w2",
+     "w3",
+     "w5",
+     "w7",
+     "w8"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Units sold",
+    "Returns (units)",
+    "Return rate (%)",
+    "Staff hours"
+   ],
+   "row_labels": [
+    "Grocery",
+    "Apparel",
+    "Home & Garden",
+    "Sports",
+    "Footwear",
+    "Total"
+   ],
+   "cells": [
+    [
+     "3,232",
+     "250",
+     "7.7",
+     "962"
+    ],
+    [
+     "2,306",
+     "133",
+     "5.8",
+     "1,407"
+    ],
+    [
+     "3,679",
+     "236",
+     "6.4",
+     "545"
+    ],
+    [
+     "4,358",
+     "219",
+     "5.0",
+     "308"
+    ],
+    [
+     "5,310",
+     "284",
+     "5.3",
+     "678"
+    ],
+    [
+     "18,885",
+     "1,122",
+     "5.9",
+     "3,900"
+    ]
+   ],
+   "cell_values": [
+    [
+     3232.0,
+     250.0,
+     7.7,
+     962.0
+    ],
+    [
+     2306.0,
+     133.0,
+     5.8,
+     1407.0
+    ],
+    [
+     3679.0,
+     236.0,
+     6.4,
+     545.0
+    ],
+    [
+     4358.0,
+     219.0,
+     5.0,
+     308.0
+    ],
+    [
+     5310.0,
+     284.0,
+     5.3,
+     678.0
+    ],
+    [
+     18885.0,
+     1122.0,
+     5.9,
+     3900.0
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w7",
+   "title": "Returns over time by daypart",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "returns",
+    "content_also_in": [
+     "w3",
+     "w5",
+     "w6"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "15 Feb",
+    "16 Feb",
+    "17 Feb",
+    "18 Feb",
+    "19 Feb",
+    "20 Feb",
+    "21 Feb",
+    "22 Feb",
+    "23 Feb",
+    "24 Feb",
+    "25 Feb"
+   ],
+   "series": [
+    {
+     "name": "Morning",
+     "color_key": "s1",
+     "drawn_values": [
+      32.0,
+      34.0,
+      34.0,
+      35.0,
+      36.0,
+      35.0,
+      35.0,
+      31.0,
+      33.0,
+      34.0,
+      40.0
+     ]
+    },
+    {
+     "name": "Afternoon",
+     "color_key": "s3",
+     "drawn_values": [
+      26.0,
+      29.0,
+      30.0,
+      31.0,
+      33.0,
+      31.0,
+      31.0,
+      31.0,
+      33.0,
+      35.0,
+      36.0
+     ]
+    },
+    {
+     "name": "Evening",
+     "color_key": "s2",
+     "drawn_values": [
+      19.0,
+      20.0,
+      21.0,
+      24.0,
+      25.0,
+      24.0,
+      25.0,
+      24.0,
+      25.0,
+      29.0,
+      31.0
+     ]
+    },
+    {
+     "name": "Late night",
+     "color_key": "s4",
+     "drawn_values": [
+      9.0,
+      10.0,
+      11.0,
+      12.0,
+      12.0,
+      12.0,
+      12.0,
+      12.0,
+      13.0,
+      13.0,
+      14.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "Morning",
+     "color_key": "s1"
+    },
+    {
+     "name": "Afternoon",
+     "color_key": "s3"
+    },
+    {
+     "name": "Evening",
+     "color_key": "s2"
+    },
+    {
+     "name": "Late night",
+     "color_key": "s4"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Returns (units)",
+   "unit": "units",
+   "y_min": 0.0,
+   "y_max": 50.0,
+   "y_ticks": [
+    0.0,
+    10.0,
+    20.0,
+    30.0,
+    40.0,
+    50.0
+   ],
+   "annotation_text": "Total: 1,122 units",
+   "metric_id": "returns"
+  },
+  {
+   "id": "w8",
+   "title": "Units sold by store",
+   "grid": {
+    "row": 2,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "units_sold",
+    "content_also_in": [
+     "w2",
+     "w6"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Downtown",
+    "Airport",
+    "Harbor Mall",
+    "Old Town",
+    "Lakeside",
+    "Hilltop"
+   ],
+   "drawn_values": [
+    4539.0,
+    4217.0,
+    3761.0,
+    3115.0,
+    2210.0,
+    1043.0
+   ],
+   "printed_labels": [
+    "4,539",
+    "4,217",
+    "3,761",
+    "3,115",
+    "2,210",
+    "1,043"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Units sold",
+   "unit": "units",
+   "y_max": 5000.0,
+   "y_ticks": [
+    0.0,
+    1000.0,
+    2000.0,
+    3000.0,
+    4000.0,
+    5000.0
+   ],
+   "horizontal": false,
+   "metric_id": "units_sold",
+   "annotation_text": "Total: 18,885 units",
+   "color_key": "s2"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "units_sold",
+   "reps": [
+    {
+     "widget_id": "w6",
+     "slot": "table.cell:5:0",
+     "value": 18885.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w2",
+     "slot": "kpi.value",
+     "value": 18885.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w8",
+     "slot": "chart.annotation",
+     "value": 18885.0,
+     "text_template": "Total: {v} units",
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "metric_id": "returns",
+   "reps": [
+    {
+     "widget_id": "w7",
+     "slot": "chart.annotation",
+     "value": 1122.0,
+     "text_template": "Total: {v} units",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w6",
+     "slot": "table.cell:5:1",
+     "value": 1122.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w3",
+     "slot": "kpi.value",
+     "value": 1122.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

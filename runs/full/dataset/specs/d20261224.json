@@ -1,0 +1,451 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261224",
+ "seed": 20261224,
+ "domain": "logistics",
+ "title": "Shipment Performance Overview",
+ "subtitle": "Mountain Network | 14 Mar - 21 Mar 2026 | Updated 21 Mar 2026 17:55",
+ "theme": {
+  "name": "light",
+  "font_scale": 0.95,
+  "style_seed": 2724
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "parcels",
+   "name": "Parcels handled",
+   "unit": "parcels",
+   "value": 164263.0
+  },
+  {
+   "id": "damaged",
+   "name": "Damaged parcels",
+   "unit": "parcels",
+   "value": 1562.0
+  },
+  {
+   "id": "backlog",
+   "name": "Orders in backlog",
+   "unit": "orders",
+   "value": 381.0
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Parcels handled",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "parcels",
+   "value": 164263.0,
+   "unit": "parcels",
+   "printed_text": "164,263",
+   "caption": "Period total",
+   "delta_text": "+7.1% vs prior day"
+  },
+  {
+   "id": "w2",
+   "title": "Orders in backlog",
+   "grid": {
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "backlog",
+   "value": 381.0,
+   "unit": "orders",
+   "printed_text": "381",
+   "caption": "Latest reading",
+   "delta_text": "+1.2% vs prior day"
+  },
+  {
+   "id": "w3",
+   "title": "Carrier on-time rate monitor",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "metric": "on_time_rate",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Apex Freight",
+     "value": 96.2,
+     "unit": "%",
+     "threshold_warn": 92.0,
+     "threshold_alert": 85.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "BlueLine",
+     "value": 74.2,
+     "unit": "%",
+     "threshold_warn": 92.0,
+     "threshold_alert": 85.0,
+     "higher_is_worse": false,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Delta Haul",
+     "value": 97.8,
+     "unit": "%",
+     "threshold_warn": 92.0,
+     "threshold_alert": 85.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Falcon Cargo",
+     "value": 90.9,
+     "unit": "%",
+     "threshold_warn": 92.0,
+     "threshold_alert": 85.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    }
+   ],
+   "rule_text": "green OK > 92% | amber WARN 85-92% | red ALERT < 85%"
+  },
+  {
+   "id": "w4",
+   "title": "Parcels and damage by lane",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1
+    ],
+    "metric_ids": [
+     "parcels",
+     "damaged"
+    ],
+    "content_also_in": [
+     "w1",
+     "w5",
+     "w6"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Parcels",
+    "Damaged",
+    "Damage rate (%)"
+   ],
+   "row_labels": [
+    "Atlanta-Newark",
+    "Denver-Phoenix",
+    "Seattle-Denver",
+    "Memphis-Atlanta",
+    "Dallas-Phoenix",
+    "Newark-Chicago",
+    "Total"
+   ],
+   "cells": [
+    [
+     "9,578",
+     "58",
+     "0.6"
+    ],
+    [
+     "20,351",
+     "286",
+     "1.4"
+    ],
+    [
+     "47,805",
+     "411",
+     "0.9"
+    ],
+    [
+     "42,428",
+     "520",
+     "1.2"
+    ],
+    [
+     "14,811",
+     "66",
+     "0.4"
+    ],
+    [
+     "29,290",
+     "221",
+     "0.8"
+    ],
+    [
+     "164,263",
+     "1,562",
+     "1.0"
+    ]
+   ],
+   "cell_values": [
+    [
+     9578.0,
+     58.0,
+     0.6
+    ],
+    [
+     20351.0,
+     286.0,
+     1.4
+    ],
+    [
+     47805.0,
+     411.0,
+     0.9
+    ],
+    [
+     42428.0,
+     520.0,
+     1.2
+    ],
+    [
+     14811.0,
+     66.0,
+     0.4
+    ],
+    [
+     29290.0,
+     221.0,
+     0.8
+    ],
+    [
+     164263.0,
+     1562.0,
+     1.0
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w5",
+   "title": "Daily damage by mode",
+   "grid": {
+    "row": 1,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "damaged",
+    "content_also_in": [
+     "w4"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "14 Mar",
+    "15 Mar",
+    "16 Mar",
+    "17 Mar",
+    "18 Mar",
+    "19 Mar",
+    "20 Mar",
+    "21 Mar"
+   ],
+   "series": [
+    {
+     "name": "Road",
+     "color_key": "s1",
+     "drawn_values": [
+      123.0,
+      121.0,
+      146.0,
+      140.0,
+      136.0,
+      120.0,
+      106.0,
+      112.0
+     ]
+    },
+    {
+     "name": "Air",
+     "color_key": "s3",
+     "drawn_values": [
+      46.0,
+      52.0,
+      54.0,
+      57.0,
+      43.0,
+      39.0,
+      33.0,
+      33.0
+     ]
+    },
+    {
+     "name": "Sea",
+     "color_key": "s4",
+     "drawn_values": [
+      26.0,
+      27.0,
+      29.0,
+      28.0,
+      26.0,
+      24.0,
+      20.0,
+      21.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "Road",
+     "color_key": "s1"
+    },
+    {
+     "name": "Air",
+     "color_key": "s3"
+    },
+    {
+     "name": "Sea",
+     "color_key": "s4"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Damage (parcels)",
+   "unit": "parcels",
+   "y_min": 0.0,
+   "y_max": 200.0,
+   "y_ticks": [
+    0.0,
+    50.0,
+    100.0,
+    150.0,
+    200.0
+   ],
+   "annotation_text": null,
+   "metric_id": "damaged"
+  },
+  {
+   "id": "w6",
+   "title": "Parcels by warehouse",
+   "grid": {
+    "row": 2,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "parcels",
+    "content_also_in": [
+     "w1",
+     "w4"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Dallas DC",
+    "Chicago Hub",
+    "Atlanta DC",
+    "Phoenix DC",
+    "Newark Hub"
+   ],
+   "drawn_values": [
+    47659.0,
+    43641.0,
+    31124.0,
+    22814.0,
+    19025.0
+   ],
+   "printed_labels": [
+    "47,659",
+    "43,641",
+    "31,124",
+    "22,814",
+    "19,025"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Parcels",
+   "unit": "parcels",
+   "y_max": 60000.0,
+   "y_ticks": [
+    0.0,
+    10000.0,
+    20000.0,
+    30000.0,
+    40000.0,
+    50000.0,
+    60000.0
+   ],
+   "horizontal": false,
+   "metric_id": "parcels",
+   "annotation_text": "Total: 164,263 parcels",
+   "color_key": "s1"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "parcels",
+   "reps": [
+    {
+     "widget_id": "w6",
+     "slot": "chart.annotation",
+     "value": 164263.0,
+     "text_template": "Total: {v} parcels",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w1",
+     "slot": "kpi.value",
+     "value": 164263.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w4",
+     "slot": "table.cell:6:0",
+     "value": 164263.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

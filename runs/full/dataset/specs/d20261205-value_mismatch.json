@@ -1,0 +1,396 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261205-value_mismatch",
+ "seed": 20261205,
+ "domain": "retail",
+ "title": "Sales and Inventory Monitor",
+ "subtitle": "Metro Region | 22 Aug - 30 Aug 2026 | Updated 30 Aug 2026 10:50",
+ "theme": {
+  "name": "contrast",
+  "font_scale": 1.0,
+  "style_seed": 5771
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 3,
+ "metrics": [
+  {
+   "id": "net_sales",
+   "name": "Net sales",
+   "unit": "USD",
+   "value": 169042.0
+  },
+  {
+   "id": "markdown_sales",
+   "name": "Markdown sales",
+   "unit": "USD",
+   "value": 19344.0
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Net sales",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "net_sales",
+   "value": 169042.0,
+   "unit": "USD",
+   "printed_text": "169,042",
+   "caption": "Period total",
+   "delta_text": "+2.8% vs prior day"
+  },
+  {
+   "id": "w2",
+   "title": "Net sales split by store",
+   "grid": {
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "net_sales",
+    "content_also_in": [
+     "w1",
+     "w5"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Downtown",
+    "Harbor Mall",
+    "Old Town",
+    "Lakeside",
+    "Hilltop"
+   ],
+   "drawn_values": [
+    55986.0,
+    50001.0,
+    24802.0,
+    21302.0,
+    16951.0
+   ],
+   "printed_labels": [
+    "55,986",
+    "50,001",
+    "24,802",
+    "21,302",
+    "16,951"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Net sales (USD)",
+   "unit": "USD",
+   "y_max": 80000.0,
+   "y_ticks": [
+    0.0,
+    20000.0,
+    40000.0,
+    60000.0,
+    80000.0
+   ],
+   "horizontal": false,
+   "metric_id": "net_sales",
+   "annotation_text": "Total: 113,778 USD",
+   "color_key": "s2"
+  },
+  {
+   "id": "w3",
+   "title": "Daily markdowns by channel",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 3
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "markdown_sales",
+    "content_also_in": [
+     "w5"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "22 Aug",
+    "23 Aug",
+    "24 Aug",
+    "25 Aug",
+    "26 Aug",
+    "27 Aug",
+    "28 Aug",
+    "29 Aug",
+    "30 Aug"
+   ],
+   "series": [
+    {
+     "name": "In-store",
+     "color_key": "s3",
+     "drawn_values": [
+      1497.0,
+      1344.0,
+      1315.0,
+      1267.0,
+      1233.0,
+      1260.0,
+      1336.0,
+      1171.0,
+      1131.0
+     ]
+    },
+    {
+     "name": "Online",
+     "color_key": "s4",
+     "drawn_values": [
+      887.0,
+      893.0,
+      896.0,
+      806.0,
+      843.0,
+      918.0,
+      789.0,
+      861.0,
+      897.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "In-store",
+     "color_key": "s3"
+    },
+    {
+     "name": "Online",
+     "color_key": "s4"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Markdowns (USD)",
+   "unit": "USD",
+   "y_min": 0.0,
+   "y_max": 2000.0,
+   "y_ticks": [
+    0.0,
+    500.0,
+    1000.0,
+    1500.0,
+    2000.0
+   ],
+   "annotation_text": null,
+   "metric_id": "markdown_sales"
+  },
+  {
+   "id": "w4",
+   "title": "Category return rate monitor",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "return_rate",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Electronics",
+     "value": 1.6,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 9.0,
+     "higher_is_worse": true,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Home & Garden",
+     "value": 7.5,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 9.0,
+     "higher_is_worse": true,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Toys",
+     "value": 13.9,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 9.0,
+     "higher_is_worse": true,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Footwear",
+     "value": 6.9,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 9.0,
+     "higher_is_worse": true,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    }
+   ],
+   "rule_text": "green OK < 6% | amber WARN 6-9% | red ALERT > 9%"
+  },
+  {
+   "id": "w5",
+   "title": "Category breakdown",
+   "grid": {
+    "row": 2,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1
+    ],
+    "metric_ids": [
+     "net_sales",
+     "markdown_sales"
+    ],
+    "content_also_in": [
+     "w1",
+     "w2",
+     "w3"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Net sales (USD)",
+    "Markdowns (USD)",
+    "Markdown share (%)"
+   ],
+   "row_labels": [
+    "Grocery",
+    "Apparel",
+    "Home & Garden",
+    "Toys",
+    "Footwear",
+    "Total"
+   ],
+   "cells": [
+    [
+     "48,868",
+     "4,840",
+     "9.9"
+    ],
+    [
+     "43,976",
+     "6,909",
+     "15.7"
+    ],
+    [
+     "31,967",
+     "2,913",
+     "9.1"
+    ],
+    [
+     "23,640",
+     "2,287",
+     "9.7"
+    ],
+    [
+     "20,591",
+     "2,395",
+     "11.6"
+    ],
+    [
+     "169,042",
+     "19,344",
+     "11.4"
+    ]
+   ],
+   "cell_values": [
+    [
+     48868.0,
+     4840.0,
+     9.9
+    ],
+    [
+     43976.0,
+     6909.0,
+     15.7
+    ],
+    [
+     31967.0,
+     2913.0,
+     9.1
+    ],
+    [
+     23640.0,
+     2287.0,
+     9.7
+    ],
+    [
+     20591.0,
+     2395.0,
+     11.6
+    ],
+    [
+     169042.0,
+     19344.0,
+     11.4
+    ]
+   ],
+   "total_row": true
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "net_sales",
+   "reps": [
+    {
+     "widget_id": "w1",
+     "slot": "kpi.value",
+     "value": 169042.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w5",
+     "slot": "table.cell:5:0",
+     "value": 169042.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w2",
+     "slot": "chart.annotation",
+     "value": 113778.0,
+     "text_template": "Total: {v} USD",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

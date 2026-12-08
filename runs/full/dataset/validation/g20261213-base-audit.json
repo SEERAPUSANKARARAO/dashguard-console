@@ -1,0 +1,66 @@
+{
+  "task_id": "g20261213-base-audit",
+  "passed": true,
+  "checks": [
+    {
+      "name": "spec_valid",
+      "passed": true,
+      "severity": "error",
+      "detail": "spec = clean + declared value_mismatch (1 violations, all of that kind)"
+    },
+    {
+      "name": "image_integrity",
+      "passed": true,
+      "severity": "error",
+      "detail": "sha256, pixel hash, size and content ok"
+    },
+    {
+      "name": "layout_legibility",
+      "passed": true,
+      "severity": "error",
+      "detail": "109 text items: inside canvas and panels, no overlaps, height >= 8 px, ink present, contrast >= 3:1"
+    },
+    {
+      "name": "text_layer_rederivation",
+      "passed": true,
+      "severity": "error",
+      "detail": "re-derived value_mismatch on 'Downtime trend by hall': annotation shows 2549 but the other copies / table rows give 2044 (relative difference 24.7%)"
+    },
+    {
+      "name": "pixel_rederivation",
+      "passed": true,
+      "severity": "error",
+      "detail": "no label_geometry_mismatch/status_threshold_mismatch/legend_swap found in the artifacts, as the answer implies; spec geometry (bar heights, light states, legend and line colours, line points) matches the pixels"
+    },
+    {
+      "name": "evidence_sufficiency",
+      "passed": true,
+      "severity": "error",
+      "detail": "printed copies differ by 24.7%"
+    },
+    {
+      "name": "answer_format",
+      "passed": true,
+      "severity": "error",
+      "detail": "answer of kind audit is well-formed and consistent with the fault record"
+    },
+    {
+      "name": "blind_safety",
+      "passed": true,
+      "severity": "error",
+      "detail": "blind item shows only question, options and answer kind; no fault names, answer, metadata or variant words in them"
+    },
+    {
+      "name": "meta_consistency",
+      "passed": true,
+      "severity": "warn",
+      "detail": "meta axes, bars, lights, swatches and end-label colours match the pixels"
+    },
+    {
+      "name": "visual_dependence",
+      "passed": true,
+      "severity": "warn",
+      "detail": "label 'text': nothing to confirm"
+    }
+  ]
+}

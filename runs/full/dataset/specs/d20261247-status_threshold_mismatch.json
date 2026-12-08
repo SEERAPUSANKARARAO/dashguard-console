@@ -1,0 +1,440 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261247-status_threshold_mismatch",
+ "seed": 20261247,
+ "domain": "retail",
+ "title": "Store Operations Dashboard",
+ "subtitle": "Metro Region | 08 Jun - 15 Jun 2026 | Updated 15 Jun 2026 18:55",
+ "theme": {
+  "name": "contrast",
+  "font_scale": 1.0,
+  "style_seed": 7257
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "net_sales",
+   "name": "Net sales",
+   "unit": "USD",
+   "value": 948812.0
+  },
+  {
+   "id": "markdown_sales",
+   "name": "Markdown sales",
+   "unit": "USD",
+   "value": 90351.0
+  },
+  {
+   "id": "conversion",
+   "name": "Conversion rate",
+   "unit": "%",
+   "value": 3.9
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Net sales split by region",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 3
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "net_sales",
+    "content_also_in": [
+     "w4",
+     "w6"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "South",
+    "East",
+    "West",
+    "Coastal",
+    "Metro"
+   ],
+   "drawn_values": [
+    250684.0,
+    265996.0,
+    76375.0,
+    193900.0,
+    161857.0
+   ],
+   "printed_labels": [
+    "250,684",
+    "265,996",
+    "76,375",
+    "193,900",
+    "161,857"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Net sales (USD)",
+   "unit": "USD",
+   "y_max": 300000.0,
+   "y_ticks": [
+    0.0,
+    50000.0,
+    100000.0,
+    150000.0,
+    200000.0,
+    250000.0,
+    300000.0
+   ],
+   "horizontal": false,
+   "metric_id": "net_sales",
+   "annotation_text": "Period total: 948,812 USD",
+   "color_key": "s1"
+  },
+  {
+   "id": "w2",
+   "title": "Conversion rate",
+   "grid": {
+    "row": 0,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 1
+   },
+   "kind": "kpi",
+   "metric_id": "conversion",
+   "value": 3.9,
+   "unit": "%",
+   "printed_text": "3.9",
+   "caption": "Period average",
+   "delta_text": "-3.3% vs prior day"
+  },
+  {
+   "id": "w3",
+   "title": "Markdowns over time by daypart",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "markdown_sales",
+    "content_also_in": [
+     "w4"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "08 Jun",
+    "09 Jun",
+    "10 Jun",
+    "11 Jun",
+    "12 Jun",
+    "13 Jun",
+    "14 Jun",
+    "15 Jun"
+   ],
+   "series": [
+    {
+     "name": "Morning",
+     "color_key": "s2",
+     "drawn_values": [
+      3368.0,
+      2843.0,
+      2689.0,
+      2373.0,
+      2017.0,
+      1963.0,
+      1793.0,
+      1506.0
+     ]
+    },
+    {
+     "name": "Afternoon",
+     "color_key": "s1",
+     "drawn_values": [
+      4523.0,
+      4414.0,
+      3647.0,
+      3564.0,
+      3511.0,
+      3845.0,
+      3519.0,
+      3002.0
+     ]
+    },
+    {
+     "name": "Evening",
+     "color_key": "s3",
+     "drawn_values": [
+      6479.0,
+      5844.0,
+      5062.0,
+      4931.0,
+      5306.0,
+      4918.0,
+      4973.0,
+      4261.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "Morning",
+     "color_key": "s2"
+    },
+    {
+     "name": "Afternoon",
+     "color_key": "s1"
+    },
+    {
+     "name": "Evening",
+     "color_key": "s3"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Markdowns (USD)",
+   "unit": "USD",
+   "y_min": 0.0,
+   "y_max": 8000.0,
+   "y_ticks": [
+    0.0,
+    2000.0,
+    4000.0,
+    6000.0,
+    8000.0
+   ],
+   "annotation_text": null,
+   "metric_id": "markdown_sales"
+  },
+  {
+   "id": "w4",
+   "title": "Net sales and markdowns by store",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1
+    ],
+    "metric_ids": [
+     "net_sales",
+     "markdown_sales"
+    ],
+    "content_also_in": [
+     "w1",
+     "w3",
+     "w6"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Net sales (USD)",
+    "Markdowns (USD)",
+    "Markdown share (%)"
+   ],
+   "row_labels": [
+    "Downtown",
+    "Airport",
+    "Harbor Mall",
+    "Lakeside",
+    "Hilltop",
+    "Total"
+   ],
+   "cells": [
+    [
+     "212,043",
+     "24,750",
+     "11.7"
+    ],
+    [
+     "135,232",
+     "11,547",
+     "8.5"
+    ],
+    [
+     "100,165",
+     "9,851",
+     "9.8"
+    ],
+    [
+     "179,780",
+     "14,275",
+     "7.9"
+    ],
+    [
+     "321,592",
+     "29,928",
+     "9.3"
+    ],
+    [
+     "948,812",
+     "90,351",
+     "9.5"
+    ]
+   ],
+   "cell_values": [
+    [
+     212043.0,
+     24750.0,
+     11.7
+    ],
+    [
+     135232.0,
+     11547.0,
+     8.5
+    ],
+    [
+     100165.0,
+     9851.0,
+     9.8
+    ],
+    [
+     179780.0,
+     14275.0,
+     7.9
+    ],
+    [
+     321592.0,
+     29928.0,
+     9.3
+    ],
+    [
+     948812.0,
+     90351.0,
+     9.5
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w5",
+   "title": "Region stock cover status",
+   "grid": {
+    "row": 2,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "stock_cover_status",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "West",
+     "value": 10.1,
+     "unit": "days",
+     "threshold_warn": 14.0,
+     "threshold_alert": 7.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Central",
+     "value": 4.9,
+     "unit": "days",
+     "threshold_warn": 14.0,
+     "threshold_alert": 7.0,
+     "higher_is_worse": false,
+     "true_state": "alert",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Metro",
+     "value": 38.6,
+     "unit": "days",
+     "threshold_warn": 14.0,
+     "threshold_alert": 7.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Highlands",
+     "value": 4.0,
+     "unit": "days",
+     "threshold_warn": 14.0,
+     "threshold_alert": 7.0,
+     "higher_is_worse": false,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    }
+   ],
+   "rule_text": "green OK > 14 days | amber WARN 7-14 days | red ALERT < 7 days"
+  },
+  {
+   "id": "w6",
+   "title": "Net sales",
+   "grid": {
+    "row": 2,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "net_sales",
+   "value": 948812.0,
+   "unit": "USD",
+   "printed_text": "948,812",
+   "caption": "Period total",
+   "delta_text": "+5.3% vs prior day"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "net_sales",
+   "reps": [
+    {
+     "widget_id": "w4",
+     "slot": "table.cell:5:0",
+     "value": 948812.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w1",
+     "slot": "chart.annotation",
+     "value": 948812.0,
+     "text_template": "Period total: {v} USD",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w6",
+     "slot": "kpi.value",
+     "value": 948812.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

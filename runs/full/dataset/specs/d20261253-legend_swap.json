@@ -1,0 +1,457 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261253-legend_swap",
+ "seed": 20261253,
+ "domain": "retail",
+ "title": "Retail Performance Overview",
+ "subtitle": "Valley Stores | W07-W15 2026 | Updated 09 Apr 2026 13:25",
+ "theme": {
+  "name": "contrast",
+  "font_scale": 1.0,
+  "style_seed": 5466
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "units_sold",
+   "name": "Units sold",
+   "unit": "units",
+   "value": 10945.0
+  },
+  {
+   "id": "returns",
+   "name": "Returned units",
+   "unit": "units",
+   "value": 846.0
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Units sold and returns by store",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:0:1:100"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1
+    ],
+    "metric_ids": [
+     "units_sold",
+     "returns"
+    ],
+    "content_also_in": [
+     "w2",
+     "w3",
+     "w5",
+     "w6"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Returns (units)",
+    "Units sold",
+    "Return rate (%)"
+   ],
+   "row_labels": [
+    "Downtown",
+    "Airport",
+    "Harbor Mall",
+    "Old Town",
+    "Hilltop",
+    "Total"
+   ],
+   "cells": [
+    [
+     "139",
+     "1,961",
+     "7.1"
+    ],
+    [
+     "124",
+     "1,617",
+     "7.7"
+    ],
+    [
+     "286",
+     "4,089",
+     "7.0"
+    ],
+    [
+     "236",
+     "2,532",
+     "9.3"
+    ],
+    [
+     "61",
+     "746",
+     "8.2"
+    ],
+    [
+     "846",
+     "10,945",
+     "7.7"
+    ]
+   ],
+   "cell_values": [
+    [
+     139.0,
+     1961.0,
+     7.1
+    ],
+    [
+     124.0,
+     1617.0,
+     7.7
+    ],
+    [
+     286.0,
+     4089.0,
+     7.0
+    ],
+    [
+     236.0,
+     2532.0,
+     9.3
+    ],
+    [
+     61.0,
+     746.0,
+     8.2
+    ],
+    [
+     846.0,
+     10945.0,
+     7.7
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w2",
+   "title": "Units sold",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "units_sold",
+   "value": 10945.0,
+   "unit": "units",
+   "printed_text": "10,945",
+   "caption": "Period total",
+   "delta_text": "+5.6% vs prior week"
+  },
+  {
+   "id": "w3",
+   "title": "Returned units",
+   "grid": {
+    "row": 0,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "returns",
+   "value": 846.0,
+   "unit": "units",
+   "printed_text": "846",
+   "caption": "Period total",
+   "delta_text": null
+  },
+  {
+   "id": "w4",
+   "title": "Region sell-through status",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "sell_through",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "North",
+     "value": 25.6,
+     "unit": "%",
+     "threshold_warn": 55.0,
+     "threshold_alert": 40.0,
+     "higher_is_worse": false,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "East",
+     "value": 75.3,
+     "unit": "%",
+     "threshold_warn": 55.0,
+     "threshold_alert": 40.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "West",
+     "value": 37.2,
+     "unit": "%",
+     "threshold_warn": 55.0,
+     "threshold_alert": 40.0,
+     "higher_is_worse": false,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Central",
+     "value": 80.1,
+     "unit": "%",
+     "threshold_warn": 55.0,
+     "threshold_alert": 40.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Coastal",
+     "value": 49.2,
+     "unit": "%",
+     "threshold_warn": 55.0,
+     "threshold_alert": 40.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    }
+   ],
+   "rule_text": "green OK > 55% | amber WARN 40-55% | red ALERT < 40%"
+  },
+  {
+   "id": "w5",
+   "title": "Returns over time by channel",
+   "grid": {
+    "row": 1,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 3
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "returns",
+    "content_also_in": [
+     "w1",
+     "w3"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "W07",
+    "W08",
+    "W09",
+    "W10",
+    "W11",
+    "W12",
+    "W13",
+    "W14",
+    "W15"
+   ],
+   "series": [
+    {
+     "name": "In-store",
+     "color_key": "s1",
+     "drawn_values": [
+      52.0,
+      55.0,
+      67.0,
+      68.0,
+      57.0,
+      69.0,
+      72.0,
+      71.0,
+      82.0
+     ]
+    },
+    {
+     "name": "Marketplace",
+     "color_key": "s2",
+     "drawn_values": [
+      24.0,
+      23.0,
+      27.0,
+      26.0,
+      27.0,
+      31.0,
+      31.0,
+      30.0,
+      34.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "In-store",
+     "color_key": "s2"
+    },
+    {
+     "name": "Marketplace",
+     "color_key": "s1"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Returns (units)",
+   "unit": "units",
+   "y_min": 0.0,
+   "y_max": 100.0,
+   "y_ticks": [
+    0.0,
+    20.0,
+    40.0,
+    60.0,
+    80.0,
+    100.0
+   ],
+   "annotation_text": "Total: 846 units",
+   "metric_id": "returns"
+  },
+  {
+   "id": "w6",
+   "title": "Units sold split by category",
+   "grid": {
+    "row": 2,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 3
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "units_sold",
+    "content_also_in": [
+     "w1",
+     "w2"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Grocery",
+    "Apparel",
+    "Beauty",
+    "Sports",
+    "Footwear"
+   ],
+   "drawn_values": [
+    3843.0,
+    2878.0,
+    2277.0,
+    1437.0,
+    510.0
+   ],
+   "printed_labels": [
+    "3,843",
+    "2,878",
+    "2,277",
+    "1,437",
+    "510"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Units sold",
+   "unit": "units",
+   "y_max": 5000.0,
+   "y_ticks": [
+    0.0,
+    1000.0,
+    2000.0,
+    3000.0,
+    4000.0,
+    5000.0
+   ],
+   "horizontal": false,
+   "metric_id": "units_sold",
+   "annotation_text": "Period total: 10,945 units",
+   "color_key": "s3"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "units_sold",
+   "reps": [
+    {
+     "widget_id": "w1",
+     "slot": "table.cell:5:1",
+     "value": 10945.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w2",
+     "slot": "kpi.value",
+     "value": 10945.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w6",
+     "slot": "chart.annotation",
+     "value": 10945.0,
+     "text_template": "Period total: {v} units",
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "metric_id": "returns",
+   "reps": [
+    {
+     "widget_id": "w1",
+     "slot": "table.cell:5:0",
+     "value": 846.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w3",
+     "slot": "kpi.value",
+     "value": 846.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w5",
+     "slot": "chart.annotation",
+     "value": 846.0,
+     "text_template": "Total: {v} units",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

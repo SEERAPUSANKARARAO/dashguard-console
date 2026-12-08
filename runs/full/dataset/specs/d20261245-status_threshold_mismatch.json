@@ -1,0 +1,573 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261245-status_threshold_mismatch",
+ "seed": 20261245,
+ "domain": "logistics",
+ "title": "Logistics Control Tower",
+ "subtitle": "Eastern Corridor | Jan 2026 - Nov 2026 | Updated 07 Nov 2026 18:55",
+ "theme": {
+  "name": "contrast",
+  "font_scale": 1.05,
+  "style_seed": 7140
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "parcels",
+   "name": "Parcels handled",
+   "unit": "parcels",
+   "value": 72658.0
+  },
+  {
+   "id": "damaged",
+   "name": "Damaged parcels",
+   "unit": "parcels",
+   "value": 1366.0
+  },
+  {
+   "id": "cost_ship",
+   "name": "Cost per shipment",
+   "unit": "USD",
+   "value": 9.28
+  },
+  {
+   "id": "dwell",
+   "name": "Avg dwell time",
+   "unit": "h",
+   "value": 3.7
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Parcels split by carrier",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "parcels",
+    "content_also_in": [
+     "w5",
+     "w7"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Apex Freight",
+    "BlueLine",
+    "Cargo One",
+    "Delta Haul",
+    "Eagle Express",
+    "Falcon Cargo",
+    "Globe Ship",
+    "Harbor Lines"
+   ],
+   "drawn_values": [
+    15754.0,
+    14243.0,
+    11040.0,
+    8644.0,
+    8039.0,
+    7416.0,
+    5309.0,
+    2213.0
+   ],
+   "printed_labels": [
+    "15,754",
+    "14,243",
+    "11,040",
+    "8,644",
+    "8,039",
+    "7,416",
+    "5,309",
+    "2,213"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Parcels",
+   "unit": "parcels",
+   "y_max": 20000.0,
+   "y_ticks": [
+    0.0,
+    5000.0,
+    10000.0,
+    15000.0,
+    20000.0
+   ],
+   "horizontal": false,
+   "metric_id": "parcels",
+   "annotation_text": "Total: 72,658 parcels",
+   "color_key": "s2"
+  },
+  {
+   "id": "w2",
+   "title": "Monthly damage by mode",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "damaged",
+    "content_also_in": [
+     "w3",
+     "w7"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov"
+   ],
+   "series": [
+    {
+     "name": "Road",
+     "color_key": "s2",
+     "drawn_values": [
+      37.0,
+      40.0,
+      47.0,
+      37.0,
+      41.0,
+      41.0,
+      44.0,
+      44.0,
+      39.0,
+      45.0,
+      50.0
+     ]
+    },
+    {
+     "name": "Rail",
+     "color_key": "s1",
+     "drawn_values": [
+      30.0,
+      35.0,
+      38.0,
+      35.0,
+      31.0,
+      39.0,
+      45.0,
+      42.0,
+      34.0,
+      41.0,
+      44.0
+     ]
+    },
+    {
+     "name": "Air",
+     "color_key": "s4",
+     "drawn_values": [
+      14.0,
+      15.0,
+      16.0,
+      16.0,
+      14.0,
+      17.0,
+      19.0,
+      18.0,
+      17.0,
+      19.0,
+      20.0
+     ]
+    },
+    {
+     "name": "Sea",
+     "color_key": "s3",
+     "drawn_values": [
+      16.0,
+      24.0,
+      23.0,
+      25.0,
+      26.0,
+      30.0,
+      33.0,
+      29.0,
+      27.0,
+      30.0,
+      39.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "Road",
+     "color_key": "s2"
+    },
+    {
+     "name": "Rail",
+     "color_key": "s1"
+    },
+    {
+     "name": "Air",
+     "color_key": "s4"
+    },
+    {
+     "name": "Sea",
+     "color_key": "s3"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Damage (parcels)",
+   "unit": "parcels",
+   "y_min": 0.0,
+   "y_max": 60.0,
+   "y_ticks": [
+    0.0,
+    10.0,
+    20.0,
+    30.0,
+    40.0,
+    50.0,
+    60.0
+   ],
+   "annotation_text": "Period total: 1,366 parcels",
+   "metric_id": "damaged"
+  },
+  {
+   "id": "w3",
+   "title": "Damaged parcels",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "damaged",
+   "value": 1366.0,
+   "unit": "parcels",
+   "printed_text": "1,366",
+   "caption": "Period total",
+   "delta_text": "-0.9% vs prior month"
+  },
+  {
+   "id": "w4",
+   "title": "Avg dwell time",
+   "grid": {
+    "row": 1,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 1
+   },
+   "kind": "kpi",
+   "metric_id": "dwell",
+   "value": 3.7,
+   "unit": "h",
+   "printed_text": "3.7",
+   "caption": "Period average",
+   "delta_text": "-3.2% vs prior month"
+  },
+  {
+   "id": "w5",
+   "title": "Parcels handled",
+   "grid": {
+    "row": 1,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "parcels",
+   "value": 72658.0,
+   "unit": "parcels",
+   "printed_text": "72,658",
+   "caption": "Period total",
+   "delta_text": "+5.4% vs prior month"
+  },
+  {
+   "id": "w6",
+   "title": "Cost per shipment",
+   "grid": {
+    "row": 1,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 2
+   },
+   "kind": "kpi",
+   "metric_id": "cost_ship",
+   "value": 9.28,
+   "unit": "USD",
+   "printed_text": "9.28",
+   "caption": "Period average",
+   "delta_text": "-6.0% vs prior month"
+  },
+  {
+   "id": "w7",
+   "title": "Parcels and damage by warehouse",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 3
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100",
+     "sum"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "metric_ids": [
+     "parcels",
+     "damaged"
+    ],
+    "content_also_in": [
+     "w1",
+     "w2",
+     "w3",
+     "w5"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Parcels",
+    "Damaged",
+    "Damage rate (%)",
+    "Staffed shifts"
+   ],
+   "row_labels": [
+    "Chicago Hub",
+    "Atlanta DC",
+    "Denver DC",
+    "Seattle DC",
+    "Newark Hub",
+    "Total"
+   ],
+   "cells": [
+    [
+     "5,204",
+     "103",
+     "2.0",
+     "11"
+    ],
+    [
+     "10,296",
+     "195",
+     "1.9",
+     "27"
+    ],
+    [
+     "23,872",
+     "500",
+     "2.1",
+     "17"
+    ],
+    [
+     "19,595",
+     "349",
+     "1.8",
+     "9"
+    ],
+    [
+     "13,691",
+     "219",
+     "1.6",
+     "16"
+    ],
+    [
+     "72,658",
+     "1,366",
+     "1.9",
+     "80"
+    ]
+   ],
+   "cell_values": [
+    [
+     5204.0,
+     103.0,
+     2.0,
+     11.0
+    ],
+    [
+     10296.0,
+     195.0,
+     1.9,
+     27.0
+    ],
+    [
+     23872.0,
+     500.0,
+     2.1,
+     17.0
+    ],
+    [
+     19595.0,
+     349.0,
+     1.8,
+     9.0
+    ],
+    [
+     13691.0,
+     219.0,
+     1.6,
+     16.0
+    ],
+    [
+     72658.0,
+     1366.0,
+     1.9,
+     80.0
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w8",
+   "title": "Warehouse on-time rate status",
+   "grid": {
+    "row": 2,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "on_time_rate",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Memphis Hub",
+     "value": 76.9,
+     "unit": "%",
+     "threshold_warn": 92.0,
+     "threshold_alert": 85.0,
+     "higher_is_worse": false,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Dallas DC",
+     "value": 89.5,
+     "unit": "%",
+     "threshold_warn": 92.0,
+     "threshold_alert": 85.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Phoenix DC",
+     "value": 90.1,
+     "unit": "%",
+     "threshold_warn": 92.0,
+     "threshold_alert": 85.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Seattle DC",
+     "value": 94.9,
+     "unit": "%",
+     "threshold_warn": 92.0,
+     "threshold_alert": 85.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "alert"
+    }
+   ],
+   "rule_text": "green OK > 92% | amber WARN 85-92% | red ALERT < 85%"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "parcels",
+   "reps": [
+    {
+     "widget_id": "w5",
+     "slot": "kpi.value",
+     "value": 72658.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w7",
+     "slot": "table.cell:5:0",
+     "value": 72658.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w1",
+     "slot": "chart.annotation",
+     "value": 72658.0,
+     "text_template": "Total: {v} parcels",
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "metric_id": "damaged",
+   "reps": [
+    {
+     "widget_id": "w2",
+     "slot": "chart.annotation",
+     "value": 1366.0,
+     "text_template": "Period total: {v} parcels",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w3",
+     "slot": "kpi.value",
+     "value": 1366.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w7",
+     "slot": "table.cell:5:1",
+     "value": 1366.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

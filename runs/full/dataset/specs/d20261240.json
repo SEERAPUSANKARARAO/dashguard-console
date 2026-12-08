@@ -1,0 +1,443 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261240",
+ "seed": 20261240,
+ "domain": "manufacturing",
+ "title": "Plant Operations Overview",
+ "subtitle": "Eastgate Factory | W33-W40 2026 | Updated 04 Oct 2026 18:25",
+ "theme": {
+  "name": "light",
+  "font_scale": 0.95,
+  "style_seed": 8060
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "production",
+   "name": "Total production",
+   "unit": "units",
+   "value": 117837.0
+  },
+  {
+   "id": "scrap",
+   "name": "Scrap units",
+   "unit": "units",
+   "value": 4481.0
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Product family summary",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1
+    ],
+    "metric_ids": [
+     "production",
+     "scrap"
+    ],
+    "content_also_in": [
+     "w2",
+     "w3",
+     "w4",
+     "w5"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Output (units)",
+    "Scrap (units)",
+    "Scrap rate (%)"
+   ],
+   "row_labels": [
+    "Brackets",
+    "Valves",
+    "Shafts",
+    "Fasteners",
+    "Connectors",
+    "Total"
+   ],
+   "cells": [
+    [
+     "48,502",
+     "1,363",
+     "2.8"
+    ],
+    [
+     "27,775",
+     "862",
+     "3.1"
+    ],
+    [
+     "19,148",
+     "919",
+     "4.8"
+    ],
+    [
+     "15,039",
+     "979",
+     "6.5"
+    ],
+    [
+     "7,373",
+     "358",
+     "4.9"
+    ],
+    [
+     "117,837",
+     "4,481",
+     "3.8"
+    ]
+   ],
+   "cell_values": [
+    [
+     48502.0,
+     1363.0,
+     2.8
+    ],
+    [
+     27775.0,
+     862.0,
+     3.1
+    ],
+    [
+     19148.0,
+     919.0,
+     4.8
+    ],
+    [
+     15039.0,
+     979.0,
+     6.5
+    ],
+    [
+     7373.0,
+     358.0,
+     4.9
+    ],
+    [
+     117837.0,
+     4481.0,
+     3.8
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w2",
+   "title": "Total production",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "production",
+   "value": 117837.0,
+   "unit": "units",
+   "printed_text": "117,837",
+   "caption": "Period total",
+   "delta_text": "+7.0% vs prior week"
+  },
+  {
+   "id": "w3",
+   "title": "Scrap units",
+   "grid": {
+    "row": 0,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "scrap",
+   "value": 4481.0,
+   "unit": "units",
+   "printed_text": "4,481",
+   "caption": "Period total",
+   "delta_text": "-7.6% vs prior week"
+  },
+  {
+   "id": "w4",
+   "title": "Output by line",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "production",
+    "content_also_in": [
+     "w1",
+     "w2"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Line A",
+    "Line B",
+    "Line D",
+    "Line E",
+    "Line F"
+   ],
+   "drawn_values": [
+    40973.0,
+    30559.0,
+    20898.0,
+    14188.0,
+    11219.0
+   ],
+   "printed_labels": [
+    "40,973",
+    "30,559",
+    "20,898",
+    "14,188",
+    "11,219"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Output (units)",
+   "unit": "units",
+   "y_max": 50000.0,
+   "y_ticks": [
+    0.0,
+    10000.0,
+    20000.0,
+    30000.0,
+    40000.0,
+    50000.0
+   ],
+   "horizontal": false,
+   "metric_id": "production",
+   "annotation_text": "Total: 117,837 units",
+   "color_key": "s2"
+  },
+  {
+   "id": "w5",
+   "title": "Scrap trend by hall",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 3
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "scrap",
+    "content_also_in": [
+     "w1",
+     "w3"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "W33",
+    "W34",
+    "W35",
+    "W36",
+    "W37",
+    "W38",
+    "W39",
+    "W40"
+   ],
+   "series": [
+    {
+     "name": "North hall",
+     "color_key": "s4",
+     "drawn_values": [
+      354.0,
+      319.0,
+      341.0,
+      311.0,
+      285.0,
+      268.0,
+      281.0,
+      257.0
+     ]
+    },
+    {
+     "name": "East hall",
+     "color_key": "s3",
+     "drawn_values": [
+      244.0,
+      233.0,
+      288.0,
+      276.0,
+      239.0,
+      246.0,
+      274.0,
+      265.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "North hall",
+     "color_key": "s4"
+    },
+    {
+     "name": "East hall",
+     "color_key": "s3"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Scrap (units)",
+   "unit": "units",
+   "y_min": 0.0,
+   "y_max": 400.0,
+   "y_ticks": [
+    0.0,
+    100.0,
+    200.0,
+    300.0,
+    400.0
+   ],
+   "annotation_text": "Total: 4,481 units",
+   "metric_id": "scrap"
+  },
+  {
+   "id": "w6",
+   "title": "Line downtime monitor",
+   "grid": {
+    "row": 2,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "downtime_share",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Line C",
+     "value": 8.6,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 10.0,
+     "higher_is_worse": true,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Line F",
+     "value": 15.8,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 10.0,
+     "higher_is_worse": true,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Line G",
+     "value": 9.0,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 10.0,
+     "higher_is_worse": true,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Line H",
+     "value": 3.5,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 10.0,
+     "higher_is_worse": true,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    }
+   ],
+   "rule_text": "green OK < 6% | amber WARN 6-10% | red ALERT > 10%"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "production",
+   "reps": [
+    {
+     "widget_id": "w4",
+     "slot": "chart.annotation",
+     "value": 117837.0,
+     "text_template": "Total: {v} units",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w2",
+     "slot": "kpi.value",
+     "value": 117837.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w1",
+     "slot": "table.cell:5:0",
+     "value": 117837.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "metric_id": "scrap",
+   "reps": [
+    {
+     "widget_id": "w3",
+     "slot": "kpi.value",
+     "value": 4481.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w5",
+     "slot": "chart.annotation",
+     "value": 4481.0,
+     "text_template": "Total: {v} units",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w1",
+     "slot": "table.cell:5:1",
+     "value": 4481.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

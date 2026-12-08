@@ -1,0 +1,394 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261228-blank_panel-restyle-dark",
+ "seed": 20261228,
+ "domain": "manufacturing",
+ "title": "Shop Floor Dashboard",
+ "subtitle": "Northfield Plant | W24-W31 2026 | Updated 28 Jul 2026 06:30",
+ "theme": {
+  "name": "dark",
+  "font_scale": 1.0,
+  "style_seed": 5945
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "units_produced",
+   "name": "Units produced",
+   "unit": "units",
+   "value": 25404.0
+  },
+  {
+   "id": "defects",
+   "name": "Defective units",
+   "unit": "units",
+   "value": 1263.0
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Weekly defects by hall",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 3
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "defects",
+    "content_also_in": [
+     "w4"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "W24",
+    "W25",
+    "W26",
+    "W27",
+    "W28",
+    "W29",
+    "W30",
+    "W31"
+   ],
+   "series": [
+    {
+     "name": "North hall",
+     "color_key": "s2",
+     "drawn_values": [
+      52.0,
+      51.0,
+      48.0,
+      57.0,
+      68.0,
+      68.0,
+      69.0,
+      72.0
+     ]
+    },
+    {
+     "name": "East hall",
+     "color_key": "s3",
+     "drawn_values": [
+      79.0,
+      103.0,
+      88.0,
+      97.0,
+      104.0,
+      91.0,
+      101.0,
+      115.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "North hall",
+     "color_key": "s2"
+    },
+    {
+     "name": "East hall",
+     "color_key": "s3"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Defects (units)",
+   "unit": "units",
+   "y_min": 0.0,
+   "y_max": 150.0,
+   "y_ticks": [
+    0.0,
+    50.0,
+    100.0,
+    150.0
+   ],
+   "annotation_text": null,
+   "metric_id": "defects"
+  },
+  {
+   "id": "w2",
+   "title": "Units produced",
+   "grid": {
+    "row": 0,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "units_produced",
+   "value": 25404.0,
+   "unit": "units",
+   "printed_text": "25,404",
+   "caption": "Period total",
+   "delta_text": "+3.6% vs prior week"
+  },
+  {
+   "id": "w3",
+   "title": "Department downtime status",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "downtime_share",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Assembly",
+     "value": 4.1,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 10.0,
+     "higher_is_worse": true,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Packaging",
+     "value": 15.4,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 10.0,
+     "higher_is_worse": true,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Machining",
+     "value": 8.4,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 10.0,
+     "higher_is_worse": true,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Finishing",
+     "value": 3.9,
+     "unit": "%",
+     "threshold_warn": 6.0,
+     "threshold_alert": 10.0,
+     "higher_is_worse": true,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    }
+   ],
+   "rule_text": "green OK < 6% | amber WARN 6-10% | red ALERT > 10%"
+  },
+  {
+   "id": "w4",
+   "title": "Production and defects by department",
+   "grid": {
+    "row": 1,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 3
+   },
+   "blank": true,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1
+    ],
+    "metric_ids": [
+     "units_produced",
+     "defects"
+    ],
+    "content_also_in": [
+     "w1",
+     "w2",
+     "w5"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Produced (units)",
+    "Defects (units)",
+    "Defect rate (%)"
+   ],
+   "row_labels": [
+    "Welding",
+    "Assembly",
+    "Painting",
+    "Molding",
+    "Finishing",
+    "Total"
+   ],
+   "cells": [
+    [
+     "8,894",
+     "452",
+     "5.1"
+    ],
+    [
+     "5,870",
+     "257",
+     "4.4"
+    ],
+    [
+     "4,352",
+     "246",
+     "5.7"
+    ],
+    [
+     "3,615",
+     "209",
+     "5.8"
+    ],
+    [
+     "2,673",
+     "99",
+     "3.7"
+    ],
+    [
+     "25,404",
+     "1,263",
+     "5.0"
+    ]
+   ],
+   "cell_values": [
+    [
+     8894.0,
+     452.0,
+     5.1
+    ],
+    [
+     5870.0,
+     257.0,
+     4.4
+    ],
+    [
+     4352.0,
+     246.0,
+     5.7
+    ],
+    [
+     3615.0,
+     209.0,
+     5.8
+    ],
+    [
+     2673.0,
+     99.0,
+     3.7
+    ],
+    [
+     25404.0,
+     1263.0,
+     5.0
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w5",
+   "title": "Production by machine",
+   "grid": {
+    "row": 2,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 3
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "units_produced",
+    "content_also_in": [
+     "w2",
+     "w4"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Press 2",
+    "Lathe 1",
+    "Lathe 2",
+    "Mill 2",
+    "Welder 2"
+   ],
+   "drawn_values": [
+    9264.0,
+    6270.0,
+    4315.0,
+    3576.0,
+    1979.0
+   ],
+   "printed_labels": [
+    "9,264",
+    "6,270",
+    "4,315",
+    "3,576",
+    "1,979"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Production (units)",
+   "unit": "units",
+   "y_max": 12000.0,
+   "y_ticks": [
+    0.0,
+    2000.0,
+    4000.0,
+    6000.0,
+    8000.0,
+    10000.0,
+    12000.0
+   ],
+   "horizontal": false,
+   "metric_id": "units_produced",
+   "annotation_text": "Period total: 25,404 units",
+   "color_key": "s3"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "units_produced",
+   "reps": [
+    {
+     "widget_id": "w2",
+     "slot": "kpi.value",
+     "value": 25404.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w4",
+     "slot": "table.cell:5:0",
+     "value": 25404.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w5",
+     "slot": "chart.annotation",
+     "value": 25404.0,
+     "text_template": "Period total: {v} units",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

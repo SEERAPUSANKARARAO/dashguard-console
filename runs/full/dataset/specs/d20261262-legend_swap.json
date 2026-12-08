@@ -1,0 +1,525 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261262-legend_swap",
+ "seed": 20261262,
+ "domain": "retail",
+ "title": "Store Operations Dashboard",
+ "subtitle": "Capital District | 01 May - 12 May 2026 | Updated 12 May 2026 13:55",
+ "theme": {
+  "name": "light",
+  "font_scale": 0.95,
+  "style_seed": 2018
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "units_sold",
+   "name": "Units sold",
+   "unit": "units",
+   "value": 155019.0
+  },
+  {
+   "id": "returns",
+   "name": "Returned units",
+   "unit": "units",
+   "value": 2423.0
+  },
+  {
+   "id": "promos",
+   "name": "Active promotions",
+   "unit": "promos",
+   "value": 34.0
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Units sold",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "units_sold",
+   "value": 155019.0,
+   "unit": "units",
+   "printed_text": "155,019",
+   "caption": "Period total",
+   "delta_text": "+2.9% vs prior day"
+  },
+  {
+   "id": "w2",
+   "title": "Store breakdown",
+   "grid": {
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 3
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100",
+     "sum"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "metric_ids": [
+     "units_sold",
+     "returns"
+    ],
+    "content_also_in": [
+     "w1",
+     "w3",
+     "w5",
+     "w7"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Units sold",
+    "Returns (units)",
+    "Return rate (%)",
+    "Promo items"
+   ],
+   "row_labels": [
+    "Riverside",
+    "Airport",
+    "Harbor Mall",
+    "Westfield",
+    "Hilltop",
+    "Total"
+   ],
+   "cells": [
+    [
+     "52,645",
+     "768",
+     "1.5",
+     "265"
+    ],
+    [
+     "36,568",
+     "408",
+     "1.1",
+     "169"
+    ],
+    [
+     "28,530",
+     "706",
+     "2.5",
+     "210"
+    ],
+    [
+     "22,319",
+     "305",
+     "1.4",
+     "192"
+    ],
+    [
+     "14,957",
+     "236",
+     "1.6",
+     "314"
+    ],
+    [
+     "155,019",
+     "2,423",
+     "1.6",
+     "1,150"
+    ]
+   ],
+   "cell_values": [
+    [
+     52645.0,
+     768.0,
+     1.5,
+     265.0
+    ],
+    [
+     36568.0,
+     408.0,
+     1.1,
+     169.0
+    ],
+    [
+     28530.0,
+     706.0,
+     2.5,
+     210.0
+    ],
+    [
+     22319.0,
+     305.0,
+     1.4,
+     192.0
+    ],
+    [
+     14957.0,
+     236.0,
+     1.6,
+     314.0
+    ],
+    [
+     155019.0,
+     2423.0,
+     1.6,
+     1150.0
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w3",
+   "title": "Returned units",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "returns",
+   "value": 2423.0,
+   "unit": "units",
+   "printed_text": "2,423",
+   "caption": "Period total",
+   "delta_text": null
+  },
+  {
+   "id": "w4",
+   "title": "Store stock cover monitor",
+   "grid": {
+    "row": 1,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "stock_cover_status",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Riverside",
+     "value": 19.1,
+     "unit": "days",
+     "threshold_warn": 14.0,
+     "threshold_alert": 7.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Westfield",
+     "value": 9.2,
+     "unit": "days",
+     "threshold_warn": 14.0,
+     "threshold_alert": 7.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Old Town",
+     "value": 4.2,
+     "unit": "days",
+     "threshold_warn": 14.0,
+     "threshold_alert": 7.0,
+     "higher_is_worse": false,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Lakeside",
+     "value": 9.4,
+     "unit": "days",
+     "threshold_warn": 14.0,
+     "threshold_alert": 7.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    }
+   ],
+   "rule_text": "green OK > 14 days | amber WARN 7-14 days | red ALERT < 7 days"
+  },
+  {
+   "id": "w5",
+   "title": "Units sold per category",
+   "grid": {
+    "row": 1,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "units_sold",
+    "content_also_in": [
+     "w1",
+     "w2"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Grocery",
+    "Apparel",
+    "Electronics",
+    "Beauty",
+    "Toys",
+    "Sports",
+    "Footwear"
+   ],
+   "drawn_values": [
+    35113.0,
+    31019.0,
+    3749.0,
+    16319.0,
+    12715.0,
+    18090.0,
+    38014.0
+   ],
+   "printed_labels": [
+    "35,113",
+    "31,019",
+    "3,749",
+    "16,319",
+    "12,715",
+    "18,090",
+    "38,014"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Units sold",
+   "unit": "units",
+   "y_max": 50000.0,
+   "y_ticks": [
+    0.0,
+    10000.0,
+    20000.0,
+    30000.0,
+    40000.0,
+    50000.0
+   ],
+   "horizontal": false,
+   "metric_id": "units_sold",
+   "annotation_text": "Period total: 155,019 units",
+   "color_key": "s2"
+  },
+  {
+   "id": "w6",
+   "title": "Active promotions",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "promos",
+   "value": 34.0,
+   "unit": "promos",
+   "printed_text": "34",
+   "caption": "Latest reading",
+   "delta_text": "+1.9% vs prior day"
+  },
+  {
+   "id": "w7",
+   "title": "Returns over time by daypart",
+   "grid": {
+    "row": 2,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 3
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "returns",
+    "content_also_in": [
+     "w2",
+     "w3"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "01 May",
+    "02 May",
+    "03 May",
+    "04 May",
+    "05 May",
+    "06 May",
+    "07 May",
+    "08 May",
+    "09 May",
+    "10 May",
+    "11 May",
+    "12 May"
+   ],
+   "series": [
+    {
+     "name": "Afternoon",
+     "color_key": "s4",
+     "drawn_values": [
+      95.0,
+      84.0,
+      73.0,
+      75.0,
+      70.0,
+      78.0,
+      76.0,
+      68.0,
+      58.0,
+      51.0,
+      51.0,
+      44.0
+     ]
+    },
+    {
+     "name": "Evening",
+     "color_key": "s3",
+     "drawn_values": [
+      137.0,
+      121.0,
+      114.0,
+      113.0,
+      125.0,
+      116.0,
+      124.0,
+      120.0,
+      114.0,
+      96.0,
+      86.0,
+      97.0
+     ]
+    },
+    {
+     "name": "Late night",
+     "color_key": "s1",
+     "drawn_values": [
+      24.0,
+      22.0,
+      20.0,
+      20.0,
+      21.0,
+      21.0,
+      23.0,
+      21.0,
+      19.0,
+      15.0,
+      15.0,
+      16.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "Afternoon",
+     "color_key": "s3"
+    },
+    {
+     "name": "Evening",
+     "color_key": "s4"
+    },
+    {
+     "name": "Late night",
+     "color_key": "s1"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Returns (units)",
+   "unit": "units",
+   "y_min": 0.0,
+   "y_max": 200.0,
+   "y_ticks": [
+    0.0,
+    50.0,
+    100.0,
+    150.0,
+    200.0
+   ],
+   "annotation_text": "Total: 2,423 units",
+   "metric_id": "returns"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "units_sold",
+   "reps": [
+    {
+     "widget_id": "w5",
+     "slot": "chart.annotation",
+     "value": 155019.0,
+     "text_template": "Period total: {v} units",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w1",
+     "slot": "kpi.value",
+     "value": 155019.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w2",
+     "slot": "table.cell:5:0",
+     "value": 155019.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "metric_id": "returns",
+   "reps": [
+    {
+     "widget_id": "w3",
+     "slot": "kpi.value",
+     "value": 2423.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w7",
+     "slot": "chart.annotation",
+     "value": 2423.0,
+     "text_template": "Total: {v} units",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w2",
+     "slot": "table.cell:5:1",
+     "value": 2423.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

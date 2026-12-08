@@ -1,0 +1,618 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261217",
+ "seed": 20261217,
+ "domain": "manufacturing",
+ "title": "Plant Operations Overview",
+ "subtitle": "Northfield Plant | 12 May - 23 May 2026 | Updated 23 May 2026 17:25",
+ "theme": {
+  "name": "light",
+  "font_scale": 1.05,
+  "style_seed": 7885
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "run_hours",
+   "name": "Machine run time",
+   "unit": "h",
+   "value": 28237.0
+  },
+  {
+   "id": "downtime_h",
+   "name": "Unplanned downtime",
+   "unit": "h",
+   "value": 1149.0
+  },
+  {
+   "id": "cycle_time",
+   "name": "Avg cycle time",
+   "unit": "s",
+   "value": 67.9
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Department OEE status",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "oee_status",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Stamping",
+     "value": 66.3,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Painting",
+     "value": 64.7,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Molding",
+     "value": 75.3,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Finishing",
+     "value": 74.5,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    }
+   ],
+   "rule_text": "green OK > 75% | amber WARN 65-75% | red ALERT < 65%"
+  },
+  {
+   "id": "w2",
+   "title": "Machine run time",
+   "grid": {
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "run_hours",
+   "value": 28237.0,
+   "unit": "h",
+   "printed_text": "28,237",
+   "caption": "Period total",
+   "delta_text": "-6.0% vs prior day"
+  },
+  {
+   "id": "w3",
+   "title": "Unplanned downtime",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "downtime_h",
+   "value": 1149.0,
+   "unit": "h",
+   "printed_text": "1,149",
+   "caption": "Period total",
+   "delta_text": "-5.8% vs prior day"
+  },
+  {
+   "id": "w4",
+   "title": "Avg cycle time",
+   "grid": {
+    "row": 0,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 1
+   },
+   "kind": "kpi",
+   "metric_id": "cycle_time",
+   "value": 67.9,
+   "unit": "s",
+   "printed_text": "67.9",
+   "caption": "Period average",
+   "delta_text": null
+  },
+  {
+   "id": "w5",
+   "title": "Run time and downtime per line",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100",
+     "sum"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "metric_ids": [
+     "run_hours",
+     "downtime_h"
+    ],
+    "content_also_in": [
+     "w2",
+     "w3",
+     "w6",
+     "w7",
+     "w8"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Run time (h)",
+    "Downtime (h)",
+    "Downtime rate (%)",
+    "Headcount"
+   ],
+   "row_labels": [
+    "Line A",
+    "Line B",
+    "Line C",
+    "Line E",
+    "Line F",
+    "Total"
+   ],
+   "cells": [
+    [
+     "8,918",
+     "281",
+     "3.2",
+     "165"
+    ],
+    [
+     "2,525",
+     "99",
+     "3.9",
+     "153"
+    ],
+    [
+     "3,812",
+     "185",
+     "4.9",
+     "107"
+    ],
+    [
+     "5,457",
+     "249",
+     "4.6",
+     "94"
+    ],
+    [
+     "7,525",
+     "335",
+     "4.5",
+     "131"
+    ],
+    [
+     "28,237",
+     "1,149",
+     "4.1",
+     "650"
+    ]
+   ],
+   "cell_values": [
+    [
+     8918.0,
+     281.0,
+     3.2,
+     165.0
+    ],
+    [
+     2525.0,
+     99.0,
+     3.9,
+     153.0
+    ],
+    [
+     3812.0,
+     185.0,
+     4.9,
+     107.0
+    ],
+    [
+     5457.0,
+     249.0,
+     4.6,
+     94.0
+    ],
+    [
+     7525.0,
+     335.0,
+     4.5,
+     131.0
+    ],
+    [
+     28237.0,
+     1149.0,
+     4.1,
+     650.0
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w6",
+   "title": "Downtime per machine",
+   "grid": {
+    "row": 1,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "downtime_h",
+    "content_also_in": [
+     "w3",
+     "w5",
+     "w8"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Press 1",
+    "Press 2",
+    "Lathe 1",
+    "Lathe 2",
+    "Mill 1",
+    "Mill 2",
+    "Welder 1",
+    "Welder 2"
+   ],
+   "drawn_values": [
+    314.0,
+    233.0,
+    163.0,
+    131.0,
+    110.0,
+    84.0,
+    65.0,
+    49.0
+   ],
+   "printed_labels": [
+    "314",
+    "233",
+    "163",
+    "131",
+    "110",
+    "84",
+    "65",
+    "49"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Downtime (h)",
+   "unit": "h",
+   "y_max": 400.0,
+   "y_ticks": [
+    0.0,
+    100.0,
+    200.0,
+    300.0,
+    400.0
+   ],
+   "horizontal": false,
+   "metric_id": "downtime_h",
+   "annotation_text": null,
+   "color_key": "s3"
+  },
+  {
+   "id": "w7",
+   "title": "Run time split by department",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "run_hours",
+    "content_also_in": [
+     "w2",
+     "w5"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Stamping",
+    "Welding",
+    "Assembly",
+    "Painting",
+    "Packaging",
+    "Machining",
+    "Molding",
+    "Finishing"
+   ],
+   "drawn_values": [
+    4431.0,
+    6011.0,
+    3793.0,
+    4062.0,
+    1951.0,
+    2542.0,
+    2206.0,
+    3241.0
+   ],
+   "printed_labels": [
+    "4,431",
+    "6,011",
+    "3,793",
+    "4,062",
+    "1,951",
+    "2,542",
+    "2,206",
+    "3,241"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Run time (h)",
+   "unit": "h",
+   "y_max": 8000.0,
+   "y_ticks": [
+    0.0,
+    2000.0,
+    4000.0,
+    6000.0,
+    8000.0
+   ],
+   "horizontal": false,
+   "metric_id": "run_hours",
+   "annotation_text": "Total: 28,237 h",
+   "color_key": "s4"
+  },
+  {
+   "id": "w8",
+   "title": "Downtime over time by hall",
+   "grid": {
+    "row": 2,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "downtime_h",
+    "content_also_in": [
+     "w3",
+     "w5",
+     "w6"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "12 May",
+    "13 May",
+    "14 May",
+    "15 May",
+    "16 May",
+    "17 May",
+    "18 May",
+    "19 May",
+    "20 May",
+    "21 May",
+    "22 May",
+    "23 May"
+   ],
+   "series": [
+    {
+     "name": "North hall",
+     "color_key": "s1",
+     "drawn_values": [
+      31.0,
+      30.0,
+      32.0,
+      32.0,
+      32.0,
+      34.0,
+      31.0,
+      25.0,
+      25.0,
+      25.0,
+      25.0,
+      26.0
+     ]
+    },
+    {
+     "name": "South hall",
+     "color_key": "s4",
+     "drawn_values": [
+      21.0,
+      24.0,
+      28.0,
+      30.0,
+      31.0,
+      40.0,
+      32.0,
+      33.0,
+      34.0,
+      34.0,
+      36.0,
+      44.0
+     ]
+    },
+    {
+     "name": "East hall",
+     "color_key": "s2",
+     "drawn_values": [
+      20.0,
+      20.0,
+      21.0,
+      23.0,
+      22.0,
+      25.0,
+      21.0,
+      17.0,
+      19.0,
+      19.0,
+      18.0,
+      21.0
+     ]
+    },
+    {
+     "name": "West hall",
+     "color_key": "s3",
+     "drawn_values": [
+      12.0,
+      12.0,
+      12.0,
+      14.0,
+      14.0,
+      14.0,
+      16.0,
+      14.0,
+      14.0,
+      14.0,
+      15.0,
+      17.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "North hall",
+     "color_key": "s1"
+    },
+    {
+     "name": "South hall",
+     "color_key": "s4"
+    },
+    {
+     "name": "East hall",
+     "color_key": "s2"
+    },
+    {
+     "name": "West hall",
+     "color_key": "s3"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Downtime (h)",
+   "unit": "h",
+   "y_min": 0.0,
+   "y_max": 50.0,
+   "y_ticks": [
+    0.0,
+    10.0,
+    20.0,
+    30.0,
+    40.0,
+    50.0
+   ],
+   "annotation_text": "Total: 1,149 h",
+   "metric_id": "downtime_h"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "run_hours",
+   "reps": [
+    {
+     "widget_id": "w2",
+     "slot": "kpi.value",
+     "value": 28237.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w5",
+     "slot": "table.cell:5:0",
+     "value": 28237.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w7",
+     "slot": "chart.annotation",
+     "value": 28237.0,
+     "text_template": "Total: {v} h",
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "metric_id": "downtime_h",
+   "reps": [
+    {
+     "widget_id": "w8",
+     "slot": "chart.annotation",
+     "value": 1149.0,
+     "text_template": "Total: {v} h",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w3",
+     "slot": "kpi.value",
+     "value": 1149.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w5",
+     "slot": "table.cell:5:1",
+     "value": 1149.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

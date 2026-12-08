@@ -1,0 +1,578 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261238-nolabels",
+ "seed": 20261238,
+ "domain": "manufacturing",
+ "title": "Factory Control Room",
+ "subtitle": "Eastgate Factory | W18-W29 2026 | Updated 20 Jul 2026 11:35",
+ "theme": {
+  "name": "dark",
+  "font_scale": 0.95,
+  "style_seed": 4446
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "run_hours",
+   "name": "Machine run time",
+   "unit": "h",
+   "value": 46254.0
+  },
+  {
+   "id": "downtime_h",
+   "name": "Unplanned downtime",
+   "unit": "h",
+   "value": 5143.0
+  },
+  {
+   "id": "open_wo",
+   "name": "Open work orders",
+   "unit": "orders",
+   "value": 77.0
+  },
+  {
+   "id": "fpy",
+   "name": "First-pass yield",
+   "unit": "%",
+   "value": 98.6
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Machine run time",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "run_hours",
+   "value": 46254.0,
+   "unit": "h",
+   "printed_text": "46,254",
+   "caption": "Period total",
+   "delta_text": "+6.6% vs prior week"
+  },
+  {
+   "id": "w2",
+   "title": "Unplanned downtime",
+   "grid": {
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "downtime_h",
+   "value": 5143.0,
+   "unit": "h",
+   "printed_text": "5,143",
+   "caption": "Period total",
+   "delta_text": "+7.2% vs prior week"
+  },
+  {
+   "id": "w3",
+   "title": "Open work orders",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "open_wo",
+   "value": 77.0,
+   "unit": "orders",
+   "printed_text": "77",
+   "caption": "Latest reading",
+   "delta_text": "+9.3% vs prior week"
+  },
+  {
+   "id": "w4",
+   "title": "First-pass yield",
+   "grid": {
+    "row": 0,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 1
+   },
+   "kind": "kpi",
+   "metric_id": "fpy",
+   "value": 98.6,
+   "unit": "%",
+   "printed_text": "98.6",
+   "caption": "Period average",
+   "delta_text": "+1.4% vs prior week"
+  },
+  {
+   "id": "w5",
+   "title": "Run time split by department",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 3
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "run_hours",
+    "content_also_in": [
+     "w1",
+     "w7"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Stamping",
+    "Welding",
+    "Assembly",
+    "Painting",
+    "Packaging",
+    "Machining",
+    "Molding",
+    "Finishing"
+   ],
+   "drawn_values": [
+    5148.0,
+    7422.0,
+    3892.0,
+    6095.0,
+    3068.0,
+    5623.0,
+    6504.0,
+    8502.0
+   ],
+   "printed_labels": [
+    "5,148",
+    "7,422",
+    "3,892",
+    "6,095",
+    "3,068",
+    "5,623",
+    "6,504",
+    "8,502"
+   ],
+   "show_value_labels": false,
+   "label_decimals": 0,
+   "y_label": "Run time (h)",
+   "unit": "h",
+   "y_max": 10000.0,
+   "y_ticks": [
+    0.0,
+    2000.0,
+    4000.0,
+    6000.0,
+    8000.0,
+    10000.0
+   ],
+   "horizontal": false,
+   "metric_id": "run_hours",
+   "annotation_text": "Total: 46,254 h",
+   "color_key": "s1"
+  },
+  {
+   "id": "w6",
+   "title": "Machine OEE status",
+   "grid": {
+    "row": 1,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "oee_status",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Press 1",
+     "value": 76.3,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Press 2",
+     "value": 67.2,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Lathe 2",
+     "value": 72.5,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Welder 1",
+     "value": 62.7,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    }
+   ],
+   "rule_text": "green OK > 75% | amber WARN 65-75% | red ALERT < 65%"
+  },
+  {
+   "id": "w7",
+   "title": "Run time and downtime by machine",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100",
+     "sum"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "metric_ids": [
+     "run_hours",
+     "downtime_h"
+    ],
+    "content_also_in": [
+     "w1",
+     "w2",
+     "w5",
+     "w8"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Run time (h)",
+    "Downtime (h)",
+    "Downtime rate (%)",
+    "Headcount"
+   ],
+   "row_labels": [
+    "Lathe 1",
+    "Lathe 2",
+    "Mill 2",
+    "Welder 1",
+    "Welder 2",
+    "Total"
+   ],
+   "cells": [
+    [
+     "15,222",
+     "1,607",
+     "10.6",
+     "152"
+    ],
+    [
+     "11,357",
+     "985",
+     "8.7",
+     "227"
+    ],
+    [
+     "10,290",
+     "1,575",
+     "15.3",
+     "106"
+    ],
+    [
+     "5,547",
+     "473",
+     "8.5",
+     "116"
+    ],
+    [
+     "3,838",
+     "503",
+     "13.1",
+     "139"
+    ],
+    [
+     "46,254",
+     "5,143",
+     "11.1",
+     "740"
+    ]
+   ],
+   "cell_values": [
+    [
+     15222.0,
+     1607.0,
+     10.6,
+     152.0
+    ],
+    [
+     11357.0,
+     985.0,
+     8.7,
+     227.0
+    ],
+    [
+     10290.0,
+     1575.0,
+     15.3,
+     106.0
+    ],
+    [
+     5547.0,
+     473.0,
+     8.5,
+     116.0
+    ],
+    [
+     3838.0,
+     503.0,
+     13.1,
+     139.0
+    ],
+    [
+     46254.0,
+     5143.0,
+     11.1,
+     740.0
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w8",
+   "title": "Weekly downtime by shift",
+   "grid": {
+    "row": 2,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "downtime_h",
+    "content_also_in": [
+     "w2",
+     "w7"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "W18",
+    "W19",
+    "W20",
+    "W21",
+    "W22",
+    "W23",
+    "W24",
+    "W25",
+    "W26",
+    "W27",
+    "W28",
+    "W29"
+   ],
+   "series": [
+    {
+     "name": "Day shift",
+     "color_key": "s4",
+     "drawn_values": [
+      92.0,
+      119.0,
+      148.0,
+      138.0,
+      131.0,
+      133.0,
+      165.0,
+      193.0,
+      186.0,
+      179.0,
+      185.0,
+      210.0
+     ]
+    },
+    {
+     "name": "Evening shift",
+     "color_key": "s1",
+     "drawn_values": [
+      96.0,
+      119.0,
+      131.0,
+      121.0,
+      106.0,
+      107.0,
+      121.0,
+      148.0,
+      126.0,
+      122.0,
+      112.0,
+      130.0
+     ]
+    },
+    {
+     "name": "Night shift",
+     "color_key": "s3",
+     "drawn_values": [
+      79.0,
+      104.0,
+      107.0,
+      106.0,
+      91.0,
+      91.0,
+      110.0,
+      124.0,
+      110.0,
+      103.0,
+      92.0,
+      115.0
+     ]
+    },
+    {
+     "name": "Weekend shift",
+     "color_key": "s2",
+     "drawn_values": [
+      40.0,
+      48.0,
+      55.0,
+      50.0,
+      45.0,
+      42.0,
+      53.0,
+      58.0,
+      55.0,
+      47.0,
+      45.0,
+      55.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "Day shift",
+     "color_key": "s4"
+    },
+    {
+     "name": "Evening shift",
+     "color_key": "s1"
+    },
+    {
+     "name": "Night shift",
+     "color_key": "s3"
+    },
+    {
+     "name": "Weekend shift",
+     "color_key": "s2"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Downtime (h)",
+   "unit": "h",
+   "y_min": 0.0,
+   "y_max": 250.0,
+   "y_ticks": [
+    0.0,
+    50.0,
+    100.0,
+    150.0,
+    200.0,
+    250.0
+   ],
+   "annotation_text": "Period total: 5,143 h",
+   "metric_id": "downtime_h"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "run_hours",
+   "reps": [
+    {
+     "widget_id": "w7",
+     "slot": "table.cell:5:0",
+     "value": 46254.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w1",
+     "slot": "kpi.value",
+     "value": 46254.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w5",
+     "slot": "chart.annotation",
+     "value": 46254.0,
+     "text_template": "Total: {v} h",
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "metric_id": "downtime_h",
+   "reps": [
+    {
+     "widget_id": "w8",
+     "slot": "chart.annotation",
+     "value": 5143.0,
+     "text_template": "Period total: {v} h",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w2",
+     "slot": "kpi.value",
+     "value": 5143.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w7",
+     "slot": "table.cell:5:1",
+     "value": 5143.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

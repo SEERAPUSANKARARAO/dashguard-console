@@ -1,0 +1,619 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261233",
+ "seed": 20261233,
+ "domain": "retail",
+ "title": "Store Operations Dashboard",
+ "subtitle": "Capital District | 20 Jul - 31 Jul 2026 | Updated 31 Jul 2026 09:30",
+ "theme": {
+  "name": "light",
+  "font_scale": 0.95,
+  "style_seed": 9033
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "units_sold",
+   "name": "Units sold",
+   "unit": "units",
+   "value": 47771.0
+  },
+  {
+   "id": "returns",
+   "name": "Returned units",
+   "unit": "units",
+   "value": 3872.0
+  },
+  {
+   "id": "basket",
+   "name": "Average basket",
+   "unit": "USD",
+   "value": 85.21
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Category stock cover alerts",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "stock_cover_status",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Apparel",
+     "value": 6.7,
+     "unit": "days",
+     "threshold_warn": 14.0,
+     "threshold_alert": 7.0,
+     "higher_is_worse": false,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Electronics",
+     "value": 14.7,
+     "unit": "days",
+     "threshold_warn": 14.0,
+     "threshold_alert": 7.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Beauty",
+     "value": 7.4,
+     "unit": "days",
+     "threshold_warn": 14.0,
+     "threshold_alert": 7.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Footwear",
+     "value": 14.5,
+     "unit": "days",
+     "threshold_warn": 14.0,
+     "threshold_alert": 7.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    }
+   ],
+   "rule_text": "green OK > 14 days | amber WARN 7-14 days | red ALERT < 7 days"
+  },
+  {
+   "id": "w2",
+   "title": "Units sold",
+   "grid": {
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "units_sold",
+   "value": 47771.0,
+   "unit": "units",
+   "printed_text": "47,771",
+   "caption": "Period total",
+   "delta_text": "+3.8% vs prior day"
+  },
+  {
+   "id": "w3",
+   "title": "Returned units",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "returns",
+   "value": 3872.0,
+   "unit": "units",
+   "printed_text": "3,872",
+   "caption": "Period total",
+   "delta_text": "+8.1% vs prior day"
+  },
+  {
+   "id": "w4",
+   "title": "Average basket",
+   "grid": {
+    "row": 0,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 2
+   },
+   "kind": "kpi",
+   "metric_id": "basket",
+   "value": 85.21,
+   "unit": "USD",
+   "printed_text": "85.21",
+   "caption": "Period average",
+   "delta_text": "+7.7% vs prior day"
+  },
+  {
+   "id": "w5",
+   "title": "Returns over time by daypart",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "returns",
+    "content_also_in": [
+     "w3",
+     "w7",
+     "w8"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "20 Jul",
+    "21 Jul",
+    "22 Jul",
+    "23 Jul",
+    "24 Jul",
+    "25 Jul",
+    "26 Jul",
+    "27 Jul",
+    "28 Jul",
+    "29 Jul",
+    "30 Jul",
+    "31 Jul"
+   ],
+   "series": [
+    {
+     "name": "Morning",
+     "color_key": "s2",
+     "drawn_values": [
+      95.0,
+      102.0,
+      107.0,
+      114.0,
+      118.0,
+      117.0,
+      114.0,
+      117.0,
+      118.0,
+      120.0,
+      125.0,
+      135.0
+     ]
+    },
+    {
+     "name": "Afternoon",
+     "color_key": "s4",
+     "drawn_values": [
+      91.0,
+      101.0,
+      106.0,
+      108.0,
+      118.0,
+      107.0,
+      100.0,
+      99.0,
+      94.0,
+      105.0,
+      101.0,
+      107.0
+     ]
+    },
+    {
+     "name": "Evening",
+     "color_key": "s1",
+     "drawn_values": [
+      60.0,
+      60.0,
+      62.0,
+      70.0,
+      69.0,
+      73.0,
+      69.0,
+      68.0,
+      67.0,
+      70.0,
+      75.0,
+      85.0
+     ]
+    },
+    {
+     "name": "Late night",
+     "color_key": "s3",
+     "drawn_values": [
+      34.0,
+      34.0,
+      35.0,
+      36.0,
+      36.0,
+      37.0,
+      35.0,
+      35.0,
+      33.0,
+      35.0,
+      36.0,
+      39.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "Morning",
+     "color_key": "s2"
+    },
+    {
+     "name": "Afternoon",
+     "color_key": "s4"
+    },
+    {
+     "name": "Evening",
+     "color_key": "s1"
+    },
+    {
+     "name": "Late night",
+     "color_key": "s3"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Returns (units)",
+   "unit": "units",
+   "y_min": 0.0,
+   "y_max": 150.0,
+   "y_ticks": [
+    0.0,
+    50.0,
+    100.0,
+    150.0
+   ],
+   "annotation_text": "Period total: 3,872 units",
+   "metric_id": "returns"
+  },
+  {
+   "id": "w6",
+   "title": "Units sold per store",
+   "grid": {
+    "row": 1,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "units_sold",
+    "content_also_in": [
+     "w2",
+     "w8"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Downtown",
+    "Riverside",
+    "Airport",
+    "Harbor Mall",
+    "Westfield",
+    "Old Town",
+    "Lakeside",
+    "Hilltop"
+   ],
+   "drawn_values": [
+    10761.0,
+    1352.0,
+    5612.0,
+    6940.0,
+    3485.0,
+    7994.0,
+    8875.0,
+    2752.0
+   ],
+   "printed_labels": [
+    "10,761",
+    "1,352",
+    "5,612",
+    "6,940",
+    "3,485",
+    "7,994",
+    "8,875",
+    "2,752"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Units sold",
+   "unit": "units",
+   "y_max": 12000.0,
+   "y_ticks": [
+    0.0,
+    2000.0,
+    4000.0,
+    6000.0,
+    8000.0,
+    10000.0,
+    12000.0
+   ],
+   "horizontal": false,
+   "metric_id": "units_sold",
+   "annotation_text": "Total: 47,771 units",
+   "color_key": "s4"
+  },
+  {
+   "id": "w7",
+   "title": "Returns split by region",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "returns",
+    "content_also_in": [
+     "w3",
+     "w5",
+     "w8"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "North",
+    "South",
+    "East",
+    "West",
+    "Central",
+    "Coastal",
+    "Metro",
+    "Highlands"
+   ],
+   "drawn_values": [
+    204.0,
+    495.0,
+    530.0,
+    384.0,
+    351.0,
+    697.0,
+    459.0,
+    752.0
+   ],
+   "printed_labels": [
+    "204",
+    "495",
+    "530",
+    "384",
+    "351",
+    "697",
+    "459",
+    "752"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Returns (units)",
+   "unit": "units",
+   "y_max": 1000.0,
+   "y_ticks": [
+    0.0,
+    200.0,
+    400.0,
+    600.0,
+    800.0,
+    1000.0
+   ],
+   "horizontal": false,
+   "metric_id": "returns",
+   "annotation_text": null,
+   "color_key": "s3"
+  },
+  {
+   "id": "w8",
+   "title": "Category summary",
+   "grid": {
+    "row": 2,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100",
+     "sum"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "metric_ids": [
+     "units_sold",
+     "returns"
+    ],
+    "content_also_in": [
+     "w2",
+     "w3",
+     "w5",
+     "w6",
+     "w7"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Units sold",
+    "Returns (units)",
+    "Return rate (%)",
+    "Promo items"
+   ],
+   "row_labels": [
+    "Grocery",
+    "Apparel",
+    "Electronics",
+    "Beauty",
+    "Sports",
+    "Total"
+   ],
+   "cells": [
+    [
+     "20,534",
+     "1,305",
+     "6.4",
+     "148"
+    ],
+    [
+     "10,271",
+     "1,064",
+     "10.4",
+     "128"
+    ],
+    [
+     "7,629",
+     "662",
+     "8.7",
+     "173"
+    ],
+    [
+     "5,454",
+     "646",
+     "11.8",
+     "115"
+    ],
+    [
+     "3,883",
+     "195",
+     "5.0",
+     "166"
+    ],
+    [
+     "47,771",
+     "3,872",
+     "8.1",
+     "730"
+    ]
+   ],
+   "cell_values": [
+    [
+     20534.0,
+     1305.0,
+     6.4,
+     148.0
+    ],
+    [
+     10271.0,
+     1064.0,
+     10.4,
+     128.0
+    ],
+    [
+     7629.0,
+     662.0,
+     8.7,
+     173.0
+    ],
+    [
+     5454.0,
+     646.0,
+     11.8,
+     115.0
+    ],
+    [
+     3883.0,
+     195.0,
+     5.0,
+     166.0
+    ],
+    [
+     47771.0,
+     3872.0,
+     8.1,
+     730.0
+    ]
+   ],
+   "total_row": true
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "units_sold",
+   "reps": [
+    {
+     "widget_id": "w8",
+     "slot": "table.cell:5:0",
+     "value": 47771.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w2",
+     "slot": "kpi.value",
+     "value": 47771.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w6",
+     "slot": "chart.annotation",
+     "value": 47771.0,
+     "text_template": "Total: {v} units",
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "metric_id": "returns",
+   "reps": [
+    {
+     "widget_id": "w8",
+     "slot": "table.cell:5:1",
+     "value": 3872.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w5",
+     "slot": "chart.annotation",
+     "value": 3872.0,
+     "text_template": "Period total: {v} units",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w3",
+     "slot": "kpi.value",
+     "value": 3872.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

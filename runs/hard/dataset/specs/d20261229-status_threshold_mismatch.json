@@ -1,0 +1,618 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261229-status_threshold_mismatch",
+ "seed": 20261229,
+ "domain": "manufacturing",
+ "title": "Plant Operations Overview",
+ "subtitle": "Summit Plant | Nov 2025 - Oct 2026 | Updated 16 Oct 2026 09:15",
+ "theme": {
+  "name": "light",
+  "font_scale": 1.05,
+  "style_seed": 8706
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "units_produced",
+   "name": "Units produced",
+   "unit": "units",
+   "value": 112165.0
+  },
+  {
+   "id": "defects",
+   "name": "Defective units",
+   "unit": "units",
+   "value": 4331.0
+  },
+  {
+   "id": "cycle_time",
+   "name": "Avg cycle time",
+   "unit": "s",
+   "value": 90.1
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Defects split by machine",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "defects",
+    "content_also_in": [
+     "w3",
+     "w5",
+     "w7"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Press 1",
+    "Press 2",
+    "Lathe 1",
+    "Lathe 2",
+    "Mill 1",
+    "Mill 2",
+    "Welder 1",
+    "Welder 2"
+   ],
+   "drawn_values": [
+    764.0,
+    702.0,
+    656.0,
+    620.0,
+    492.0,
+    459.0,
+    419.0,
+    219.0
+   ],
+   "printed_labels": [
+    "764",
+    "702",
+    "656",
+    "620",
+    "492",
+    "459",
+    "419",
+    "219"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Defects (units)",
+   "unit": "units",
+   "y_max": 1000.0,
+   "y_ticks": [
+    0.0,
+    200.0,
+    400.0,
+    600.0,
+    800.0,
+    1000.0
+   ],
+   "horizontal": false,
+   "metric_id": "defects",
+   "annotation_text": null,
+   "color_key": "s2"
+  },
+  {
+   "id": "w2",
+   "title": "Production per product family",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "units_produced",
+    "content_also_in": [
+     "w4",
+     "w7"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Gearboxes",
+    "Brackets",
+    "Housings",
+    "Valves",
+    "Pumps",
+    "Shafts",
+    "Fasteners",
+    "Connectors"
+   ],
+   "drawn_values": [
+    29462.0,
+    8168.0,
+    14768.0,
+    19874.0,
+    5501.0,
+    4552.0,
+    17054.0,
+    12786.0
+   ],
+   "printed_labels": [
+    "29,462",
+    "8,168",
+    "14,768",
+    "19,874",
+    "5,501",
+    "4,552",
+    "17,054",
+    "12,786"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Production (units)",
+   "unit": "units",
+   "y_max": 40000.0,
+   "y_ticks": [
+    0.0,
+    10000.0,
+    20000.0,
+    30000.0,
+    40000.0
+   ],
+   "horizontal": false,
+   "metric_id": "units_produced",
+   "annotation_text": "Total: 112,165 units",
+   "color_key": "s1"
+  },
+  {
+   "id": "w3",
+   "title": "Defective units",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "defects",
+   "value": 4331.0,
+   "unit": "units",
+   "printed_text": "4,331",
+   "caption": "Period total",
+   "delta_text": "-8.7% vs prior month"
+  },
+  {
+   "id": "w4",
+   "title": "Units produced",
+   "grid": {
+    "row": 1,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "units_produced",
+   "value": 112165.0,
+   "unit": "units",
+   "printed_text": "112,165",
+   "caption": "Period total",
+   "delta_text": "+6.0% vs prior month"
+  },
+  {
+   "id": "w5",
+   "title": "Defects trend by hall",
+   "grid": {
+    "row": 1,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "defects",
+    "content_also_in": [
+     "w1",
+     "w3",
+     "w7"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "Nov",
+    "Dec",
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct"
+   ],
+   "series": [
+    {
+     "name": "North hall",
+     "color_key": "s4",
+     "drawn_values": [
+      57.0,
+      60.0,
+      51.0,
+      68.0,
+      64.0,
+      65.0,
+      80.0,
+      64.0,
+      79.0,
+      78.0,
+      76.0,
+      89.0
+     ]
+    },
+    {
+     "name": "South hall",
+     "color_key": "s2",
+     "drawn_values": [
+      90.0,
+      108.0,
+      97.0,
+      104.0,
+      104.0,
+      109.0,
+      126.0,
+      109.0,
+      133.0,
+      124.0,
+      110.0,
+      123.0
+     ]
+    },
+    {
+     "name": "East hall",
+     "color_key": "s1",
+     "drawn_values": [
+      38.0,
+      42.0,
+      43.0,
+      55.0,
+      49.0,
+      55.0,
+      64.0,
+      57.0,
+      67.0,
+      68.0,
+      67.0,
+      82.0
+     ]
+    },
+    {
+     "name": "West hall",
+     "color_key": "s3",
+     "drawn_values": [
+      77.0,
+      97.0,
+      87.0,
+      112.0,
+      108.0,
+      107.0,
+      134.0,
+      125.0,
+      151.0,
+      162.0,
+      146.0,
+      170.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "North hall",
+     "color_key": "s4"
+    },
+    {
+     "name": "South hall",
+     "color_key": "s2"
+    },
+    {
+     "name": "East hall",
+     "color_key": "s1"
+    },
+    {
+     "name": "West hall",
+     "color_key": "s3"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Defects (units)",
+   "unit": "units",
+   "y_min": 0.0,
+   "y_max": 200.0,
+   "y_ticks": [
+    0.0,
+    50.0,
+    100.0,
+    150.0,
+    200.0
+   ],
+   "annotation_text": "Period total: 4,331 units",
+   "metric_id": "defects"
+  },
+  {
+   "id": "w6",
+   "title": "Avg cycle time",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 1
+   },
+   "kind": "kpi",
+   "metric_id": "cycle_time",
+   "value": 90.1,
+   "unit": "s",
+   "printed_text": "90.1",
+   "caption": "Period average",
+   "delta_text": "+8.9% vs prior month"
+  },
+  {
+   "id": "w7",
+   "title": "Production and defects by department",
+   "grid": {
+    "row": 2,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100",
+     "sum"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "metric_ids": [
+     "units_produced",
+     "defects"
+    ],
+    "content_also_in": [
+     "w1",
+     "w2",
+     "w3",
+     "w4",
+     "w5"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Produced (units)",
+    "Defects (units)",
+    "Defect rate (%)",
+    "Changeovers"
+   ],
+   "row_labels": [
+    "Stamping",
+    "Painting",
+    "Machining",
+    "Molding",
+    "Finishing",
+    "Total"
+   ],
+   "cells": [
+    [
+     "22,647",
+     "995",
+     "4.4",
+     "21"
+    ],
+    [
+     "16,366",
+     "532",
+     "3.3",
+     "14"
+    ],
+    [
+     "28,797",
+     "1,202",
+     "4.2",
+     "23"
+    ],
+    [
+     "11,127",
+     "337",
+     "3.0",
+     "41"
+    ],
+    [
+     "33,228",
+     "1,265",
+     "3.8",
+     "26"
+    ],
+    [
+     "112,165",
+     "4,331",
+     "3.9",
+     "125"
+    ]
+   ],
+   "cell_values": [
+    [
+     22647.0,
+     995.0,
+     4.4,
+     21.0
+    ],
+    [
+     16366.0,
+     532.0,
+     3.3,
+     14.0
+    ],
+    [
+     28797.0,
+     1202.0,
+     4.2,
+     23.0
+    ],
+    [
+     11127.0,
+     337.0,
+     3.0,
+     41.0
+    ],
+    [
+     33228.0,
+     1265.0,
+     3.8,
+     26.0
+    ],
+    [
+     112165.0,
+     4331.0,
+     3.9,
+     125.0
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w8",
+   "title": "Department OEE alerts",
+   "grid": {
+    "row": 2,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "oee_status",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Stamping",
+     "value": 76.7,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Welding",
+     "value": 73.0,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Machining",
+     "value": 75.7,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Molding",
+     "value": 62.4,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    }
+   ],
+   "rule_text": "green OK > 75% | amber WARN 65-75% | red ALERT < 65%"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "units_produced",
+   "reps": [
+    {
+     "widget_id": "w2",
+     "slot": "chart.annotation",
+     "value": 112165.0,
+     "text_template": "Total: {v} units",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w7",
+     "slot": "table.cell:5:0",
+     "value": 112165.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w4",
+     "slot": "kpi.value",
+     "value": 112165.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "metric_id": "defects",
+   "reps": [
+    {
+     "widget_id": "w3",
+     "slot": "kpi.value",
+     "value": 4331.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w7",
+     "slot": "table.cell:5:1",
+     "value": 4331.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w5",
+     "slot": "chart.annotation",
+     "value": 4331.0,
+     "text_template": "Period total: {v} units",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

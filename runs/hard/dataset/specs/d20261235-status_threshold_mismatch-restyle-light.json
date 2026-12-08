@@ -1,0 +1,620 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261235-status_threshold_mismatch-restyle-light",
+ "seed": 20261235,
+ "domain": "manufacturing",
+ "title": "Factory Control Room",
+ "subtitle": "Summit Plant | 03 Jul - 14 Jul 2026 | Updated 14 Jul 2026 18:15",
+ "theme": {
+  "name": "light",
+  "font_scale": 1.0,
+  "style_seed": 5283
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "units_produced",
+   "name": "Units produced",
+   "unit": "units",
+   "value": 253939.0
+  },
+  {
+   "id": "defects",
+   "name": "Defective units",
+   "unit": "units",
+   "value": 5933.0
+  },
+  {
+   "id": "operators",
+   "name": "Active operators",
+   "unit": "people",
+   "value": 90.0
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Units produced",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "units_produced",
+   "value": 253939.0,
+   "unit": "units",
+   "printed_text": "253,939",
+   "caption": "Period total",
+   "delta_text": "+6.3% vs prior day"
+  },
+  {
+   "id": "w2",
+   "title": "Defective units",
+   "grid": {
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "defects",
+   "value": 5933.0,
+   "unit": "units",
+   "printed_text": "5,933",
+   "caption": "Period total",
+   "delta_text": "+2.0% vs prior day"
+  },
+  {
+   "id": "w3",
+   "title": "Active operators",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "operators",
+   "value": 90.0,
+   "unit": "people",
+   "printed_text": "90",
+   "caption": "Latest reading",
+   "delta_text": "-3.6% vs prior day"
+  },
+  {
+   "id": "w4",
+   "title": "Line OEE monitor",
+   "grid": {
+    "row": 0,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "oee_status",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Line D",
+     "value": 75.6,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Line E",
+     "value": 64.5,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Line G",
+     "value": 76.9,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Line H",
+     "value": 73.6,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    }
+   ],
+   "rule_text": "green OK > 75% | amber WARN 65-75% | red ALERT < 65%"
+  },
+  {
+   "id": "w5",
+   "title": "Production per department",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "units_produced",
+    "content_also_in": [
+     "w1",
+     "w8"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Stamping",
+    "Welding",
+    "Assembly",
+    "Painting",
+    "Packaging",
+    "Machining",
+    "Molding",
+    "Finishing"
+   ],
+   "drawn_values": [
+    51628.0,
+    42374.0,
+    37201.0,
+    34997.0,
+    29532.0,
+    22782.0,
+    20484.0,
+    14941.0
+   ],
+   "printed_labels": [
+    "51,628",
+    "42,374",
+    "37,201",
+    "34,997",
+    "29,532",
+    "22,782",
+    "20,484",
+    "14,941"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Production (units)",
+   "unit": "units",
+   "y_max": 60000.0,
+   "y_ticks": [
+    0.0,
+    10000.0,
+    20000.0,
+    30000.0,
+    40000.0,
+    50000.0,
+    60000.0
+   ],
+   "horizontal": false,
+   "metric_id": "units_produced",
+   "annotation_text": "Total: 253,939 units",
+   "color_key": "s1"
+  },
+  {
+   "id": "w6",
+   "title": "Defects by machine",
+   "grid": {
+    "row": 1,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "defects",
+    "content_also_in": [
+     "w2",
+     "w7",
+     "w8"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Press 1",
+    "Press 2",
+    "Lathe 1",
+    "Lathe 2",
+    "Mill 1",
+    "Mill 2",
+    "Welder 1",
+    "Welder 2"
+   ],
+   "drawn_values": [
+    1217.0,
+    1083.0,
+    836.0,
+    785.0,
+    630.0,
+    552.0,
+    453.0,
+    377.0
+   ],
+   "printed_labels": [
+    "1,217",
+    "1,083",
+    "836",
+    "785",
+    "630",
+    "552",
+    "453",
+    "377"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Defects (units)",
+   "unit": "units",
+   "y_max": 1500.0,
+   "y_ticks": [
+    0.0,
+    500.0,
+    1000.0,
+    1500.0
+   ],
+   "horizontal": false,
+   "metric_id": "defects",
+   "annotation_text": null,
+   "color_key": "s1"
+  },
+  {
+   "id": "w7",
+   "title": "Daily defects by shift",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "defects",
+    "content_also_in": [
+     "w2",
+     "w6",
+     "w8"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "03 Jul",
+    "04 Jul",
+    "05 Jul",
+    "06 Jul",
+    "07 Jul",
+    "08 Jul",
+    "09 Jul",
+    "10 Jul",
+    "11 Jul",
+    "12 Jul",
+    "13 Jul",
+    "14 Jul"
+   ],
+   "series": [
+    {
+     "name": "Day shift",
+     "color_key": "s2",
+     "drawn_values": [
+      118.0,
+      112.0,
+      124.0,
+      126.0,
+      155.0,
+      167.0,
+      176.0,
+      180.0,
+      177.0,
+      200.0,
+      230.0,
+      255.0
+     ]
+    },
+    {
+     "name": "Evening shift",
+     "color_key": "s1",
+     "drawn_values": [
+      94.0,
+      101.0,
+      105.0,
+      119.0,
+      137.0,
+      140.0,
+      151.0,
+      154.0,
+      165.0,
+      190.0,
+      203.0,
+      218.0
+     ]
+    },
+    {
+     "name": "Night shift",
+     "color_key": "s3",
+     "drawn_values": [
+      106.0,
+      114.0,
+      110.0,
+      111.0,
+      124.0,
+      120.0,
+      120.0,
+      122.0,
+      121.0,
+      123.0,
+      125.0,
+      130.0
+     ]
+    },
+    {
+     "name": "Weekend shift",
+     "color_key": "s4",
+     "drawn_values": [
+      40.0,
+      42.0,
+      42.0,
+      49.0,
+      53.0,
+      60.0,
+      62.0,
+      62.0,
+      67.0,
+      74.0,
+      78.0,
+      81.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "Day shift",
+     "color_key": "s2"
+    },
+    {
+     "name": "Evening shift",
+     "color_key": "s1"
+    },
+    {
+     "name": "Night shift",
+     "color_key": "s3"
+    },
+    {
+     "name": "Weekend shift",
+     "color_key": "s4"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Defects (units)",
+   "unit": "units",
+   "y_min": 0.0,
+   "y_max": 300.0,
+   "y_ticks": [
+    0.0,
+    50.0,
+    100.0,
+    150.0,
+    200.0,
+    250.0,
+    300.0
+   ],
+   "annotation_text": "Total: 5,933 units",
+   "metric_id": "defects"
+  },
+  {
+   "id": "w8",
+   "title": "Product family summary",
+   "grid": {
+    "row": 2,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:0:1:100",
+     "sum"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "metric_ids": [
+     "units_produced",
+     "defects"
+    ],
+    "content_also_in": [
+     "w1",
+     "w2",
+     "w5",
+     "w6",
+     "w7"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Defects (units)",
+    "Produced (units)",
+    "Defect rate (%)",
+    "Changeovers"
+   ],
+   "row_labels": [
+    "Gearboxes",
+    "Brackets",
+    "Pumps",
+    "Shafts",
+    "Connectors",
+    "Total"
+   ],
+   "cells": [
+    [
+     "1,124",
+     "49,918",
+     "2.3",
+     "23"
+    ],
+    [
+     "469",
+     "28,644",
+     "1.6",
+     "36"
+    ],
+    [
+     "2,131",
+     "96,630",
+     "2.2",
+     "61"
+    ],
+    [
+     "662",
+     "20,028",
+     "3.3",
+     "47"
+    ],
+    [
+     "1,547",
+     "58,719",
+     "2.6",
+     "18"
+    ],
+    [
+     "5,933",
+     "253,939",
+     "2.3",
+     "185"
+    ]
+   ],
+   "cell_values": [
+    [
+     1124.0,
+     49918.0,
+     2.3,
+     23.0
+    ],
+    [
+     469.0,
+     28644.0,
+     1.6,
+     36.0
+    ],
+    [
+     2131.0,
+     96630.0,
+     2.2,
+     61.0
+    ],
+    [
+     662.0,
+     20028.0,
+     3.3,
+     47.0
+    ],
+    [
+     1547.0,
+     58719.0,
+     2.6,
+     18.0
+    ],
+    [
+     5933.0,
+     253939.0,
+     2.3,
+     185.0
+    ]
+   ],
+   "total_row": true
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "units_produced",
+   "reps": [
+    {
+     "widget_id": "w1",
+     "slot": "kpi.value",
+     "value": 253939.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w5",
+     "slot": "chart.annotation",
+     "value": 253939.0,
+     "text_template": "Total: {v} units",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w8",
+     "slot": "table.cell:5:1",
+     "value": 253939.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "metric_id": "defects",
+   "reps": [
+    {
+     "widget_id": "w2",
+     "slot": "kpi.value",
+     "value": 5933.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w8",
+     "slot": "table.cell:5:0",
+     "value": 5933.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w7",
+     "slot": "chart.annotation",
+     "value": 5933.0,
+     "text_template": "Total: {v} units",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

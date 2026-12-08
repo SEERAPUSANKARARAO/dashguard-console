@@ -1,0 +1,620 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261220-nolabels",
+ "seed": 20261220,
+ "domain": "manufacturing",
+ "title": "Production Performance",
+ "subtitle": "Riverside Works | 15 Jun - 26 Jun 2026 | Updated 26 Jun 2026 07:30",
+ "theme": {
+  "name": "warm",
+  "font_scale": 0.95,
+  "style_seed": 5733
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "production",
+   "name": "Total production",
+   "unit": "units",
+   "value": 41844.0
+  },
+  {
+   "id": "scrap",
+   "name": "Scrap units",
+   "unit": "units",
+   "value": 1148.0
+  },
+  {
+   "id": "fpy",
+   "name": "First-pass yield",
+   "unit": "%",
+   "value": 92.1
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Machine OEE monitor",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "oee_status",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Press 1",
+     "value": 64.5,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Lathe 2",
+     "value": 73.0,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Mill 1",
+     "value": 75.9,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Mill 2",
+     "value": 75.3,
+     "unit": "%",
+     "threshold_warn": 75.0,
+     "threshold_alert": 65.0,
+     "higher_is_worse": false,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    }
+   ],
+   "rule_text": "green OK > 75% | amber WARN 65-75% | red ALERT < 65%"
+  },
+  {
+   "id": "w2",
+   "title": "Scrap units",
+   "grid": {
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "scrap",
+   "value": 1148.0,
+   "unit": "units",
+   "printed_text": "1,148",
+   "caption": "Period total",
+   "delta_text": "+4.4% vs prior day"
+  },
+  {
+   "id": "w3",
+   "title": "First-pass yield",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 1
+   },
+   "kind": "kpi",
+   "metric_id": "fpy",
+   "value": 92.1,
+   "unit": "%",
+   "printed_text": "92.1",
+   "caption": "Period average",
+   "delta_text": "-3.6% vs prior day"
+  },
+  {
+   "id": "w4",
+   "title": "Total production",
+   "grid": {
+    "row": 0,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "production",
+   "value": 41844.0,
+   "unit": "units",
+   "printed_text": "41,844",
+   "caption": "Period total",
+   "delta_text": "+2.8% vs prior day"
+  },
+  {
+   "id": "w5",
+   "title": "Scrap trend by shift",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "scrap",
+    "content_also_in": [
+     "w2",
+     "w7",
+     "w8"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "15 Jun",
+    "16 Jun",
+    "17 Jun",
+    "18 Jun",
+    "19 Jun",
+    "20 Jun",
+    "21 Jun",
+    "22 Jun",
+    "23 Jun",
+    "24 Jun",
+    "25 Jun",
+    "26 Jun"
+   ],
+   "series": [
+    {
+     "name": "Day shift",
+     "color_key": "s2",
+     "drawn_values": [
+      27.0,
+      26.0,
+      26.0,
+      25.0,
+      28.0,
+      29.0,
+      32.0,
+      36.0,
+      38.0,
+      33.0,
+      36.0,
+      33.0
+     ]
+    },
+    {
+     "name": "Evening shift",
+     "color_key": "s4",
+     "drawn_values": [
+      19.0,
+      20.0,
+      20.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      31.0,
+      34.0,
+      34.0,
+      36.0,
+      34.0
+     ]
+    },
+    {
+     "name": "Night shift",
+     "color_key": "s1",
+     "drawn_values": [
+      20.0,
+      19.0,
+      19.0,
+      19.0,
+      19.0,
+      20.0,
+      22.0,
+      24.0,
+      25.0,
+      24.0,
+      23.0,
+      22.0
+     ]
+    },
+    {
+     "name": "Weekend shift",
+     "color_key": "s3",
+     "drawn_values": [
+      15.0,
+      14.0,
+      14.0,
+      14.0,
+      14.0,
+      17.0,
+      18.0,
+      18.0,
+      20.0,
+      19.0,
+      19.0,
+      18.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "Day shift",
+     "color_key": "s2"
+    },
+    {
+     "name": "Evening shift",
+     "color_key": "s4"
+    },
+    {
+     "name": "Night shift",
+     "color_key": "s1"
+    },
+    {
+     "name": "Weekend shift",
+     "color_key": "s3"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Scrap (units)",
+   "unit": "units",
+   "y_min": 0.0,
+   "y_max": 50.0,
+   "y_ticks": [
+    0.0,
+    10.0,
+    20.0,
+    30.0,
+    40.0,
+    50.0
+   ],
+   "annotation_text": "Total: 1,148 units",
+   "metric_id": "scrap"
+  },
+  {
+   "id": "w6",
+   "title": "Output split by machine",
+   "grid": {
+    "row": 1,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "production",
+    "content_also_in": [
+     "w4",
+     "w7"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Press 1",
+    "Press 2",
+    "Lathe 1",
+    "Lathe 2",
+    "Mill 1",
+    "Mill 2",
+    "Welder 1",
+    "Welder 2"
+   ],
+   "drawn_values": [
+    7502.0,
+    7109.0,
+    6498.0,
+    6107.0,
+    5729.0,
+    3578.0,
+    3005.0,
+    2316.0
+   ],
+   "printed_labels": [
+    "7,502",
+    "7,109",
+    "6,498",
+    "6,107",
+    "5,729",
+    "3,578",
+    "3,005",
+    "2,316"
+   ],
+   "show_value_labels": false,
+   "label_decimals": 0,
+   "y_label": "Output (units)",
+   "unit": "units",
+   "y_max": 10000.0,
+   "y_ticks": [
+    0.0,
+    2000.0,
+    4000.0,
+    6000.0,
+    8000.0,
+    10000.0
+   ],
+   "horizontal": false,
+   "metric_id": "production",
+   "annotation_text": "Total: 41,844 units",
+   "color_key": "s2"
+  },
+  {
+   "id": "w7",
+   "title": "Output and scrap by department",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:0:1:100",
+     "sum"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "metric_ids": [
+     "production",
+     "scrap"
+    ],
+    "content_also_in": [
+     "w2",
+     "w4",
+     "w5",
+     "w6",
+     "w8"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Scrap (units)",
+    "Output (units)",
+    "Scrap rate (%)",
+    "Changeovers"
+   ],
+   "row_labels": [
+    "Stamping",
+    "Packaging",
+    "Machining",
+    "Molding",
+    "Finishing",
+    "Total"
+   ],
+   "cells": [
+    [
+     "272",
+     "13,465",
+     "2.0",
+     "30"
+    ],
+    [
+     "260",
+     "10,466",
+     "2.5",
+     "42"
+    ],
+    [
+     "268",
+     "7,328",
+     "3.7",
+     "65"
+    ],
+    [
+     "167",
+     "6,110",
+     "2.7",
+     "83"
+    ],
+    [
+     "181",
+     "4,475",
+     "4.0",
+     "20"
+    ],
+    [
+     "1,148",
+     "41,844",
+     "2.7",
+     "240"
+    ]
+   ],
+   "cell_values": [
+    [
+     272.0,
+     13465.0,
+     2.0,
+     30.0
+    ],
+    [
+     260.0,
+     10466.0,
+     2.5,
+     42.0
+    ],
+    [
+     268.0,
+     7328.0,
+     3.7,
+     65.0
+    ],
+    [
+     167.0,
+     6110.0,
+     2.7,
+     83.0
+    ],
+    [
+     181.0,
+     4475.0,
+     4.0,
+     20.0
+    ],
+    [
+     1148.0,
+     41844.0,
+     2.7,
+     240.0
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w8",
+   "title": "Scrap per line",
+   "grid": {
+    "row": 2,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "scrap",
+    "content_also_in": [
+     "w2",
+     "w5",
+     "w7"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Line A",
+    "Line B",
+    "Line C",
+    "Line D",
+    "Line E",
+    "Line F",
+    "Line G",
+    "Line H"
+   ],
+   "drawn_values": [
+    171.0,
+    102.0,
+    154.0,
+    218.0,
+    75.0,
+    206.0,
+    92.0,
+    130.0
+   ],
+   "printed_labels": [
+    "171",
+    "102",
+    "154",
+    "218",
+    "75",
+    "206",
+    "92",
+    "130"
+   ],
+   "show_value_labels": false,
+   "label_decimals": 0,
+   "y_label": "Scrap (units)",
+   "unit": "units",
+   "y_max": 250.0,
+   "y_ticks": [
+    0.0,
+    50.0,
+    100.0,
+    150.0,
+    200.0,
+    250.0
+   ],
+   "horizontal": false,
+   "metric_id": "scrap",
+   "annotation_text": null,
+   "color_key": "s1"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "production",
+   "reps": [
+    {
+     "widget_id": "w7",
+     "slot": "table.cell:5:1",
+     "value": 41844.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w4",
+     "slot": "kpi.value",
+     "value": 41844.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w6",
+     "slot": "chart.annotation",
+     "value": 41844.0,
+     "text_template": "Total: {v} units",
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "metric_id": "scrap",
+   "reps": [
+    {
+     "widget_id": "w2",
+     "slot": "kpi.value",
+     "value": 1148.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w5",
+     "slot": "chart.annotation",
+     "value": 1148.0,
+     "text_template": "Total: {v} units",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w7",
+     "slot": "table.cell:5:0",
+     "value": 1148.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

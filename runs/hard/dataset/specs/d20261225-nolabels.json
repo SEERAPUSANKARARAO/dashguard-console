@@ -1,0 +1,577 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261225-nolabels",
+ "seed": 20261225,
+ "domain": "logistics",
+ "title": "Fulfilment Operations Dashboard",
+ "subtitle": "Mountain Network | Nov 2025 - Oct 2026 | Updated 22 Oct 2026 11:50",
+ "theme": {
+  "name": "light",
+  "font_scale": 1.0,
+  "style_seed": 7712
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "pallets",
+   "name": "Pallets received",
+   "unit": "pallets",
+   "value": 14632.0
+  },
+  {
+   "id": "held_pallets",
+   "name": "Pallets on hold",
+   "unit": "pallets",
+   "value": 1000.0
+  },
+  {
+   "id": "otd",
+   "name": "On-time delivery",
+   "unit": "%",
+   "value": 96.2
+  },
+  {
+   "id": "dock_util",
+   "name": "Dock utilisation",
+   "unit": "%",
+   "value": 56.3
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Pallets received",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "pallets",
+   "value": 14632.0,
+   "unit": "pallets",
+   "printed_text": "14,632",
+   "caption": "Period total",
+   "delta_text": "-3.3% vs prior month"
+  },
+  {
+   "id": "w2",
+   "title": "Pallets on hold",
+   "grid": {
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "held_pallets",
+   "value": 1000.0,
+   "unit": "pallets",
+   "printed_text": "1,000",
+   "caption": "Period total",
+   "delta_text": "-5.1% vs prior month"
+  },
+  {
+   "id": "w3",
+   "title": "On-time delivery",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 1
+   },
+   "kind": "kpi",
+   "metric_id": "otd",
+   "value": 96.2,
+   "unit": "%",
+   "printed_text": "96.2",
+   "caption": "Period average",
+   "delta_text": "+1.1% vs prior month"
+  },
+  {
+   "id": "w4",
+   "title": "Dock utilisation",
+   "grid": {
+    "row": 0,
+    "col": 3,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 1
+   },
+   "kind": "kpi",
+   "metric_id": "dock_util",
+   "value": 56.3,
+   "unit": "%",
+   "printed_text": "56.3",
+   "caption": "Latest reading",
+   "delta_text": "-4.3% vs prior month"
+  },
+  {
+   "id": "w5",
+   "title": "Holds trend by service level",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "held_pallets",
+    "content_also_in": [
+     "w2",
+     "w6"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "Nov",
+    "Dec",
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct"
+   ],
+   "series": [
+    {
+     "name": "Standard",
+     "color_key": "s1",
+     "drawn_values": [
+      39.0,
+      41.0,
+      37.0,
+      32.0,
+      40.0,
+      39.0,
+      35.0,
+      40.0,
+      44.0,
+      35.0,
+      35.0,
+      42.0
+     ]
+    },
+    {
+     "name": "Express",
+     "color_key": "s3",
+     "drawn_values": [
+      18.0,
+      19.0,
+      17.0,
+      17.0,
+      24.0,
+      21.0,
+      21.0,
+      23.0,
+      26.0,
+      25.0,
+      25.0,
+      29.0
+     ]
+    },
+    {
+     "name": "Economy",
+     "color_key": "s2",
+     "drawn_values": [
+      14.0,
+      15.0,
+      12.0,
+      14.0,
+      16.0,
+      17.0,
+      14.0,
+      15.0,
+      19.0,
+      16.0,
+      15.0,
+      18.0
+     ]
+    },
+    {
+     "name": "Same-day",
+     "color_key": "s4",
+     "drawn_values": [
+      7.0,
+      8.0,
+      6.0,
+      7.0,
+      8.0,
+      8.0,
+      7.0,
+      8.0,
+      8.0,
+      7.0,
+      8.0,
+      9.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "Standard",
+     "color_key": "s1"
+    },
+    {
+     "name": "Express",
+     "color_key": "s3"
+    },
+    {
+     "name": "Economy",
+     "color_key": "s2"
+    },
+    {
+     "name": "Same-day",
+     "color_key": "s4"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Holds (pallets)",
+   "unit": "pallets",
+   "y_min": 0.0,
+   "y_max": 50.0,
+   "y_ticks": [
+    0.0,
+    10.0,
+    20.0,
+    30.0,
+    40.0,
+    50.0
+   ],
+   "annotation_text": "Total: 1,000 pallets",
+   "metric_id": "held_pallets"
+  },
+  {
+   "id": "w6",
+   "title": "Carrier summary",
+   "grid": {
+    "row": 1,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:0:1:100",
+     "sum"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "metric_ids": [
+     "pallets",
+     "held_pallets"
+    ],
+    "content_also_in": [
+     "w1",
+     "w2",
+     "w5",
+     "w8"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "On hold",
+    "Pallets",
+    "Hold rate (%)",
+    "Dock appointments"
+   ],
+   "row_labels": [
+    "BlueLine",
+    "Cargo One",
+    "Delta Haul",
+    "Eagle Express",
+    "Globe Ship",
+    "Total"
+   ],
+   "cells": [
+    [
+     "157",
+     "1,739",
+     "9.0",
+     "230"
+    ],
+    [
+     "158",
+     "2,905",
+     "5.4",
+     "132"
+    ],
+    [
+     "307",
+     "3,481",
+     "8.8",
+     "119"
+    ],
+    [
+     "85",
+     "1,318",
+     "6.4",
+     "377"
+    ],
+    [
+     "293",
+     "5,189",
+     "5.6",
+     "292"
+    ],
+    [
+     "1,000",
+     "14,632",
+     "6.8",
+     "1,150"
+    ]
+   ],
+   "cell_values": [
+    [
+     157.0,
+     1739.0,
+     9.0,
+     230.0
+    ],
+    [
+     158.0,
+     2905.0,
+     5.4,
+     132.0
+    ],
+    [
+     307.0,
+     3481.0,
+     8.8,
+     119.0
+    ],
+    [
+     85.0,
+     1318.0,
+     6.4,
+     377.0
+    ],
+    [
+     293.0,
+     5189.0,
+     5.6,
+     292.0
+    ],
+    [
+     1000.0,
+     14632.0,
+     6.8,
+     1150.0
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w7",
+   "title": "Lane dwell time alerts",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "metric": "dwell_status",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Chicago-Dallas",
+     "value": 6.3,
+     "unit": "h",
+     "threshold_warn": 6.0,
+     "threshold_alert": 9.0,
+     "higher_is_worse": true,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Atlanta-Newark",
+     "value": 8.7,
+     "unit": "h",
+     "threshold_warn": 6.0,
+     "threshold_alert": 9.0,
+     "higher_is_worse": true,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    },
+    {
+     "name": "Denver-Phoenix",
+     "value": 5.8,
+     "unit": "h",
+     "threshold_warn": 6.0,
+     "threshold_alert": 9.0,
+     "higher_is_worse": true,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Seattle-Denver",
+     "value": 9.5,
+     "unit": "h",
+     "threshold_warn": 6.0,
+     "threshold_alert": 9.0,
+     "higher_is_worse": true,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    }
+   ],
+   "rule_text": "green OK < 6 h | amber WARN 6-9 h | red ALERT > 9 h"
+  },
+  {
+   "id": "w8",
+   "title": "Pallets split by warehouse",
+   "grid": {
+    "row": 2,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "pallets",
+    "content_also_in": [
+     "w1",
+     "w6"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Memphis Hub",
+    "Dallas DC",
+    "Chicago Hub",
+    "Atlanta DC",
+    "Denver DC",
+    "Phoenix DC",
+    "Seattle DC",
+    "Newark Hub"
+   ],
+   "drawn_values": [
+    1646.0,
+    1337.0,
+    2190.0,
+    2501.0,
+    2676.0,
+    2758.0,
+    1225.0,
+    299.0
+   ],
+   "printed_labels": [
+    "1,646",
+    "1,337",
+    "2,190",
+    "2,501",
+    "2,676",
+    "2,758",
+    "1,225",
+    "299"
+   ],
+   "show_value_labels": false,
+   "label_decimals": 0,
+   "y_label": "Pallets",
+   "unit": "pallets",
+   "y_max": 4000.0,
+   "y_ticks": [
+    0.0,
+    1000.0,
+    2000.0,
+    3000.0,
+    4000.0
+   ],
+   "horizontal": false,
+   "metric_id": "pallets",
+   "annotation_text": "Period total: 14,632 pallets",
+   "color_key": "s2"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "pallets",
+   "reps": [
+    {
+     "widget_id": "w8",
+     "slot": "chart.annotation",
+     "value": 14632.0,
+     "text_template": "Period total: {v} pallets",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w1",
+     "slot": "kpi.value",
+     "value": 14632.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w6",
+     "slot": "table.cell:5:1",
+     "value": 14632.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "metric_id": "held_pallets",
+   "reps": [
+    {
+     "widget_id": "w5",
+     "slot": "chart.annotation",
+     "value": 1000.0,
+     "text_template": "Total: {v} pallets",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w2",
+     "slot": "kpi.value",
+     "value": 1000.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w6",
+     "slot": "table.cell:5:0",
+     "value": 1000.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

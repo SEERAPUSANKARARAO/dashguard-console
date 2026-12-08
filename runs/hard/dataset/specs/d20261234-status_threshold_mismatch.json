@@ -1,0 +1,597 @@
+{
+ "schema_version": "1.0",
+ "spec_id": "d20261234-status_threshold_mismatch",
+ "seed": 20261234,
+ "domain": "logistics",
+ "title": "Distribution Network Monitor",
+ "subtitle": "Pacific Network | Aug 2025 - Jul 2026 | Updated 29 Jul 2026 14:05",
+ "theme": {
+  "name": "dark",
+  "font_scale": 1.05,
+  "style_seed": 9427
+ },
+ "canvas": {
+  "width": 1600,
+  "height": 1000,
+  "dpi": 100
+ },
+ "grid_rows": 3,
+ "grid_cols": 4,
+ "metrics": [
+  {
+   "id": "pallets",
+   "name": "Pallets received",
+   "unit": "pallets",
+   "value": 35492.0
+  },
+  {
+   "id": "held_pallets",
+   "name": "Pallets on hold",
+   "unit": "pallets",
+   "value": 1169.0
+  },
+  {
+   "id": "fill_rate",
+   "name": "Fill rate",
+   "unit": "%",
+   "value": 94.8
+  },
+  {
+   "id": "otd",
+   "name": "On-time delivery",
+   "unit": "%",
+   "value": 92.4
+  }
+ ],
+ "widgets": [
+  {
+   "id": "w1",
+   "title": "Pallets split by lane",
+   "grid": {
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "pallets",
+    "content_also_in": [
+     "w2",
+     "w7"
+    ]
+   },
+   "kind": "bar",
+   "categories": [
+    "Chicago-Dallas",
+    "Atlanta-Newark",
+    "Denver-Phoenix",
+    "Seattle-Denver",
+    "Memphis-Atlanta",
+    "Dallas-Phoenix",
+    "Newark-Chicago",
+    "Memphis-Dallas"
+   ],
+   "drawn_values": [
+    6299.0,
+    5809.0,
+    5271.0,
+    4974.0,
+    4607.0,
+    3992.0,
+    3081.0,
+    1459.0
+   ],
+   "printed_labels": [
+    "6,299",
+    "5,809",
+    "5,271",
+    "4,974",
+    "4,607",
+    "3,992",
+    "3,081",
+    "1,459"
+   ],
+   "show_value_labels": true,
+   "label_decimals": 0,
+   "y_label": "Pallets",
+   "unit": "pallets",
+   "y_max": 8000.0,
+   "y_ticks": [
+    0.0,
+    2000.0,
+    4000.0,
+    6000.0,
+    8000.0
+   ],
+   "horizontal": false,
+   "metric_id": "pallets",
+   "annotation_text": "Total: 35,492 pallets",
+   "color_key": "s4"
+  },
+  {
+   "id": "w2",
+   "title": "Carrier breakdown",
+   "grid": {
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "col_agg": [
+     "sum",
+     "sum",
+     "ratio:1:0:100",
+     "sum"
+    ],
+    "col_decimals": [
+     0,
+     0,
+     1,
+     0
+    ],
+    "metric_ids": [
+     "pallets",
+     "held_pallets"
+    ],
+    "content_also_in": [
+     "w1",
+     "w5",
+     "w7",
+     "w8"
+    ]
+   },
+   "kind": "table",
+   "columns": [
+    "Pallets",
+    "On hold",
+    "Hold rate (%)",
+    "Dock appointments"
+   ],
+   "row_labels": [
+    "BlueLine",
+    "Cargo One",
+    "Eagle Express",
+    "Falcon Cargo",
+    "Globe Ship",
+    "Total"
+   ],
+   "cells": [
+    [
+     "8,148",
+     "257",
+     "3.2",
+     "130"
+    ],
+    [
+     "9,685",
+     "284",
+     "2.9",
+     "333"
+    ],
+    [
+     "5,936",
+     "194",
+     "3.3",
+     "253"
+    ],
+    [
+     "2,818",
+     "102",
+     "3.6",
+     "392"
+    ],
+    [
+     "8,905",
+     "332",
+     "3.7",
+     "347"
+    ],
+    [
+     "35,492",
+     "1,169",
+     "3.3",
+     "1,455"
+    ]
+   ],
+   "cell_values": [
+    [
+     8148.0,
+     257.0,
+     3.2,
+     130.0
+    ],
+    [
+     9685.0,
+     284.0,
+     2.9,
+     333.0
+    ],
+    [
+     5936.0,
+     194.0,
+     3.3,
+     253.0
+    ],
+    [
+     2818.0,
+     102.0,
+     3.6,
+     392.0
+    ],
+    [
+     8905.0,
+     332.0,
+     3.7,
+     347.0
+    ],
+    [
+     35492.0,
+     1169.0,
+     3.3,
+     1455.0
+    ]
+   ],
+   "total_row": true
+  },
+  {
+   "id": "w3",
+   "title": "Fill rate",
+   "grid": {
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 1
+   },
+   "kind": "kpi",
+   "metric_id": "fill_rate",
+   "value": 94.8,
+   "unit": "%",
+   "printed_text": "94.8",
+   "caption": "Period average",
+   "delta_text": "-0.4% vs prior month"
+  },
+  {
+   "id": "w4",
+   "title": "On-time delivery",
+   "grid": {
+    "row": 1,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 1
+   },
+   "kind": "kpi",
+   "metric_id": "otd",
+   "value": 92.4,
+   "unit": "%",
+   "printed_text": "92.4",
+   "caption": "Period average",
+   "delta_text": "+5.8% vs prior month"
+  },
+  {
+   "id": "w5",
+   "title": "Pallets on hold",
+   "grid": {
+    "row": 1,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "held_pallets",
+   "value": 1169.0,
+   "unit": "pallets",
+   "printed_text": "1,169",
+   "caption": "Period total",
+   "delta_text": "+8.5% vs prior month"
+  },
+  {
+   "id": "w6",
+   "title": "Warehouse damage rate alerts",
+   "grid": {
+    "row": 1,
+    "col": 3,
+    "row_span": 2,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "metric": "damage_status",
+    "decimals": 1
+   },
+   "kind": "status",
+   "items": [
+    {
+     "name": "Memphis Hub",
+     "value": 0.8,
+     "unit": "%",
+     "threshold_warn": 1.0,
+     "threshold_alert": 2.0,
+     "higher_is_worse": true,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Chicago Hub",
+     "value": 0.8,
+     "unit": "%",
+     "threshold_warn": 1.0,
+     "threshold_alert": 2.0,
+     "higher_is_worse": true,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Atlanta DC",
+     "value": 0.8,
+     "unit": "%",
+     "threshold_warn": 1.0,
+     "threshold_alert": 2.0,
+     "higher_is_worse": true,
+     "true_state": "ok",
+     "drawn_state": "ok"
+    },
+    {
+     "name": "Phoenix DC",
+     "value": 2.2,
+     "unit": "%",
+     "threshold_warn": 1.0,
+     "threshold_alert": 2.0,
+     "higher_is_worse": true,
+     "true_state": "alert",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Seattle DC",
+     "value": 1.7,
+     "unit": "%",
+     "threshold_warn": 1.0,
+     "threshold_alert": 2.0,
+     "higher_is_worse": true,
+     "true_state": "warn",
+     "drawn_state": "alert"
+    },
+    {
+     "name": "Newark Hub",
+     "value": 1.2,
+     "unit": "%",
+     "threshold_warn": 1.0,
+     "threshold_alert": 2.0,
+     "higher_is_worse": true,
+     "true_state": "warn",
+     "drawn_state": "warn"
+    }
+   ],
+   "rule_text": "green OK < 1% | amber WARN 1-2% | red ALERT > 2%"
+  },
+  {
+   "id": "w7",
+   "title": "Pallets received",
+   "grid": {
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 1
+   },
+   "blank": false,
+   "ext": {
+    "decimals": 0
+   },
+   "kind": "kpi",
+   "metric_id": "pallets",
+   "value": 35492.0,
+   "unit": "pallets",
+   "printed_text": "35,492",
+   "caption": "Period total",
+   "delta_text": "-7.6% vs prior month"
+  },
+  {
+   "id": "w8",
+   "title": "Monthly holds by mode",
+   "grid": {
+    "row": 2,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 2
+   },
+   "blank": false,
+   "ext": {
+    "total_metric": "held_pallets",
+    "content_also_in": [
+     "w2",
+     "w5"
+    ]
+   },
+   "kind": "line",
+   "x_labels": [
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec",
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul"
+   ],
+   "series": [
+    {
+     "name": "Road",
+     "color_key": "s2",
+     "drawn_values": [
+      21.0,
+      23.0,
+      24.0,
+      23.0,
+      25.0,
+      29.0,
+      33.0,
+      32.0,
+      30.0,
+      33.0,
+      37.0,
+      39.0
+     ]
+    },
+    {
+     "name": "Rail",
+     "color_key": "s3",
+     "drawn_values": [
+      26.0,
+      29.0,
+      29.0,
+      29.0,
+      27.0,
+      32.0,
+      34.0,
+      32.0,
+      31.0,
+      34.0,
+      38.0,
+      40.0
+     ]
+    },
+    {
+     "name": "Air",
+     "color_key": "s1",
+     "drawn_values": [
+      15.0,
+      16.0,
+      16.0,
+      15.0,
+      15.0,
+      17.0,
+      17.0,
+      16.0,
+      15.0,
+      16.0,
+      17.0,
+      18.0
+     ]
+    },
+    {
+     "name": "Sea",
+     "color_key": "s4",
+     "drawn_values": [
+      13.0,
+      15.0,
+      16.0,
+      16.0,
+      17.0,
+      19.0,
+      22.0,
+      23.0,
+      22.0,
+      25.0,
+      28.0,
+      30.0
+     ]
+    }
+   ],
+   "legend": [
+    {
+     "name": "Road",
+     "color_key": "s2"
+    },
+    {
+     "name": "Rail",
+     "color_key": "s3"
+    },
+    {
+     "name": "Air",
+     "color_key": "s1"
+    },
+    {
+     "name": "Sea",
+     "color_key": "s4"
+    }
+   ],
+   "end_labels": true,
+   "y_label": "Holds (pallets)",
+   "unit": "pallets",
+   "y_min": 0.0,
+   "y_max": 50.0,
+   "y_ticks": [
+    0.0,
+    10.0,
+    20.0,
+    30.0,
+    40.0,
+    50.0
+   ],
+   "annotation_text": "Total: 1,169 pallets",
+   "metric_id": "held_pallets"
+  }
+ ],
+ "redundancy_groups": [
+  {
+   "metric_id": "pallets",
+   "reps": [
+    {
+     "widget_id": "w7",
+     "slot": "kpi.value",
+     "value": 35492.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w1",
+     "slot": "chart.annotation",
+     "value": 35492.0,
+     "text_template": "Total: {v} pallets",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w2",
+     "slot": "table.cell:5:0",
+     "value": 35492.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  },
+  {
+   "metric_id": "held_pallets",
+   "reps": [
+    {
+     "widget_id": "w5",
+     "slot": "kpi.value",
+     "value": 1169.0,
+     "text_template": "{v}",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w8",
+     "slot": "chart.annotation",
+     "value": 1169.0,
+     "text_template": "Total: {v} pallets",
+     "decimals": 0
+    },
+    {
+     "widget_id": "w2",
+     "slot": "table.cell:5:1",
+     "value": 1169.0,
+     "text_template": "{v}",
+     "decimals": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DashGuard Console</title>
+  <meta name="description" content="Inspect the DashGuard Bench dataset, model results and validation evidence.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230e1a33'/%3E%3Cpath d='M16 6v20M6 16h20' stroke='%23f2a900' stroke-width='2.4'/%3E%3Crect x='11' y='11' width='10' height='10' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+  <div class="shell">
+    <aside class="rail" id="rail" aria-label="Console">
+      <a class="brand" href="#/overview" aria-label="DashGuard Console, overview">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="6" fill="#16264a"/>
+          <path d="M16 5v22M5 16h22" stroke="#f2a900" stroke-width="2"/>
+          <rect x="10.5" y="10.5" width="11" height="11" fill="none" stroke="#fff" stroke-width="2"/>
+        </svg>
+        <span class="brand-text"><b>DashGuard</b><i>Console</i></span>
+      </a>
+      <nav class="nav" aria-label="Sections" id="nav"></nav>
+      <section class="rail-block" aria-labelledby="ds-label">
+        <h2 id="ds-label" class="rail-label">Dataset</h2>
+        <div class="runs" id="runs" role="radiogroup" aria-label="Dataset"></div>
+        <p class="rail-meta" id="run-meta"></p>
+      </section>
+      <section class="rail-block" aria-labelledby="key-label">
+        <h2 id="key-label" class="rail-label">Answer key</h2>
+        <button class="switch" id="spoilers" role="switch" aria-checked="false">
+          <span class="switch-track"><span class="switch-knob"></span></span>
+          <span class="switch-text" id="spoilers-text">Hidden</span>
+        </button>
+        <p class="rail-hint">Hidden by default so you can try to spot each fault yourself.</p>
+      </section>
+      <p class="rail-foot"><span class="dot" aria-hidden="true"></span>Local and read-only. No network calls.</p>
+    </aside>
+    <main class="main" id="view" tabindex="-1" aria-live="polite"></main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>
